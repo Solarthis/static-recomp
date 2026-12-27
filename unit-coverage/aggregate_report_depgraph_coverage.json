@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "report_kind": "imports_program_dependency_graph_coverage",
+  "metric_separation_warning": "SEPARATE from strict full-closure coverage and independent unit compilation. NEVER sum these figures with strict coverage.",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "stack": {
+    "imports_api_version": "1.0",
+    "modules_api_version": "1.0",
+    "modules_abi_version": 1,
+    "backend_filename": "vector_extra.py",
+    "backend_api_version": "1.0",
+    "atomics_api_version": "1.1",
+    "unproven_proxy_shim_used": false,
+    "unproven_matches_dp_ct_jump_tables": true,
+    "conditional_rules_used": false,
+    "max_graph_nodes_per_root": 4096,
+    "max_total_unique_nodes": 120000,
+    "arg_limit_bytes": 72,
+    "wrapper_args_max": 8
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835
+  },
+  "dependency_graph_partition": {
+    "static_complete_depgraph_ranges": 843,
+    "static_complete_depgraph_pct": 16.86,
+    "static_complete_depgraph_bytes": 187716,
+    "static_complete_depgraph_bytes_pct": 11.1217,
+    "self_refused_ranges": 1571,
+    "self_refused_bytes": 910443,
+    "dep_refused_ranges": 2586,
+    "dep_refused_bytes": 589676,
+    "over_graph_node_limit_ranges": 0,
+    "over_graph_node_limit_bytes": 0,
+    "over_total_node_cap_ranges": 0,
+    "over_total_node_cap_bytes": 0
+  },
+  "static_complete_graph_details": {
+    "linkable_entry_signature_ranges": 837,
+    "linkable_entry_signature_bytes": 183590,
+    "non_linkable_entry_signature_gt_8_args_ranges": 6,
+    "non_linkable_entry_signature_gt_8_args_bytes": 4126,
+    "with_supported_imports_ranges": 76,
+    "with_supported_imports_bytes": 54899,
+    "without_imports_ranges": 767,
+    "without_imports_bytes": 132817,
+    "with_cycles_ranges": 25,
+    "conditional_ranges": 0,
+    "unique_code_nodes_in_complete_graphs": 2716,
+    "unique_supported_import_slots_in_complete_graphs": 15,
+    "graph_size_median_nodes": 3,
+    "graph_size_max_nodes": 49,
+    "graph_size_buckets": {
+      "1": 91,
+      "2-4": 491,
+      "5-16": 236,
+      "17-64": 25
+    },
+    "emission_check_on_complete_graph_nodes": {
+      "emit_ok_unique_nodes": 2716,
+      "emit_fail_unique_nodes": 0,
+      "emit_fail_codes": {},
+      "roots_all_nodes_emit_ok": 843,
+      "roots_all_nodes_emit_ok_bytes": 187716,
+      "roots_with_emit_failure": 0,
+      "roots_with_emit_failure_bytes": 0
+    }
+  },
+  "unresolved_and_import_reachability": {
+    "total_unique_nodes_analyzed": 23457,
+    "roots_with_any_supported_import_in_graph": 751,
+    "roots_with_any_unknown_import_in_graph": 220,
+    "roots_with_impossible_target_in_graph": 0,
+    "unique_blocked_nodes_referenced_by_dep_refused": 3337,
+    "top_10_blocking_node_fanin_counts_no_ids": [
+      919,
+      857,
+      692,
+      666,
+      79,
+      79,
+      69,
+      62,
+      62,
+      61
+    ]
+  },
+  "blocker_opportunities_upper_bounds": {
+    "note": "Upper bounds over observed refused nodes inside non-over-limit graphs; fixing a refused node may reveal hidden unanalyzed callees behind it.",
+    "roots_by_any_observed_blocker_code": {
+      "indirect_or_unproven_call_or_switch": 2623,
+      "unsupported": 2425,
+      "absolute_address": 2158,
+      "code_address": 1098,
+      "unknown_import": 220,
+      "stack_abi": 114,
+      "stack_mismatch": 110,
+      "bad_flow": 91,
+      "loader_reloc": 54,
+      "loader_data": 35,
+      "exception_handler": 13,
+      "chained_unwind": 9,
+      "no_unwind": 4,
+      "dynamic_stack": 2,
+      "unknown_data": 1
+    },
+    "single_blocker_code_only_roots": {
+      "indirect_or_unproven_call_or_switch": 972,
+      "code_address": 439,
+      "unsupported": 171,
+      "unknown_import": 33,
+      "stack_mismatch": 27,
+      "stack_abi": 25,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 3,
+      "absolute_address": 1,
+      "bad_flow": 1
+    },
+    "single_blocker_code_only_bytes": {
+      "indirect_or_unproven_call_or_switch": 346656,
+      "code_address": 66021,
+      "unsupported": 58385,
+      "unknown_import": 6522,
+      "stack_mismatch": 23848,
+      "stack_abi": 19167,
+      "exception_handler": 4523,
+      "chained_unwind": 994,
+      "loader_reloc": 1332,
+      "absolute_address": 273,
+      "bad_flow": 104
+    },
+    "single_blocker_pair_only_roots_top12": {
+      "absolute_address + unsupported": 717,
+      "code_address + indirect_or_unproven_call_or_switch": 163,
+      "indirect_or_unproven_call_or_switch + unsupported": 59,
+      "indirect_or_unproven_call_or_switch + unknown_import": 11,
+      "bad_flow + unsupported": 9,
+      "indirect_or_unproven_call_or_switch + loader_reloc": 8,
+      "indirect_or_unproven_call_or_switch + stack_mismatch": 5,
+      "code_address + unsupported": 3,
+      "loader_reloc + unknown_import": 2,
+      "indirect_or_unproven_call_or_switch + stack_abi": 2,
+      "code_address + unknown_import": 2,
+      "code_address + loader_reloc": 1
+    },
+    "single_blocker_pair_only_bytes_top12": {
+      "absolute_address + unsupported": 215789,
+      "code_address + indirect_or_unproven_call_or_switch": 195862,
+      "indirect_or_unproven_call_or_switch + unsupported": 27887,
+      "indirect_or_unproven_call_or_switch + unknown_import": 3006,
+      "bad_flow + unsupported": 3359,
+      "indirect_or_unproven_call_or_switch + loader_reloc": 1450,
+      "indirect_or_unproven_call_or_switch + stack_mismatch": 803,
+      "code_address + unsupported": 3106,
+      "loader_reloc + unknown_import": 618,
+      "indirect_or_unproven_call_or_switch + stack_abi": 802,
+      "code_address + unknown_import": 697,
+      "code_address + loader_reloc": 6370
+    },
+    "multi_blocker_3plus_roots": 1478,
+    "single_refused_node_in_entire_graph_roots": 2419,
+    "single_refused_node_single_code_roots": {
+      "indirect_or_unproven_call_or_switch": 886,
+      "code_address": 438,
+      "unsupported": 152,
+      "unknown_import": 30,
+      "stack_mismatch": 27,
+      "stack_abi": 25,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 3,
+      "absolute_address": 1,
+      "bad_flow": 1
+    },
+    "single_refused_node_single_code_bytes": {
+      "indirect_or_unproven_call_or_switch": 328383,
+      "code_address": 65801,
+      "unsupported": 51453,
+      "unknown_import": 5899,
+      "stack_mismatch": 23848,
+      "stack_abi": 19167,
+      "exception_handler": 4523,
+      "chained_unwind": 994,
+      "loader_reloc": 1332,
+      "absolute_address": 273,
+      "bad_flow": 104
+    },
+    "single_refused_node_unknown_import_only_roots": 30
+  },
+  "separate_reference_reports_never_summed": {
+    "independent_unit_coverage": {
+      "source_report": "aggregate_report_unit_coverage.json",
+      "verified_independent_compiled_units": 3429,
+      "verified_independent_compiled_bytes": 777392,
+      "compile_failed": 0,
+      "note": "SEPARATE METRIC \u2014 independent compiled object units with unresolved dependencies remaining."
+    },
+    "strict_full_closure_coverage": {
+      "source_report": "aggregate_report_vector_extra.json",
+      "strict_full_closure_static_ranges": 767,
+      "strict_full_closure_static_bytes": 132817,
+      "strict_compiled_total_ranges": 762,
+      "strict_compiled_total_bytes": 129585,
+      "note": "SEPARATE METRIC \u2014 NEVER sum with unit-coverage or depgraph-coverage counts."
+    }
+  },
+  "execution_metadata": {
+    "pe_load_seconds": 0.3,
+    "ro_cache_build_seconds": 0.0,
+    "program_init_seconds": 0.037,
+    "graph_walk_seconds": 169.517,
+    "complete_nodes_emit_seconds": 3.148,
+    "total_elapsed_seconds": 173.192,
+    "max_rss_bytes": 2974466048,
+    "max_rss_mib": 2836.67,
+    "threads": 1
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "linked_or_executed": false,
+    "retained_title_code_or_bytes_or_addresses": false,
+    "retained_symbols_or_import_names_or_per_root_details": false
+  },
+  "limitations": [
+    "Static complete dependency graphs are NOT linked or executed ARM64 binaries and are NOT summed with strict full-closure coverage.",
+    "C emission (prog._make) is verified on unique code nodes inside static complete graphs; ARM64 clang -c compilation was NOT re-run for all out-of-sample nodes (prior unit-coverage verified 3,429/3,429 sampled units compiled with 0 errors).",
+    "Single-blocker opportunity counts are upper bounds because refused nodes abort decoding of their own transitive callees.",
+    "No conditional rules supplied (rules=None); cross-caller argument-kind proofs remain refused under single-unit analysis.",
+    "Over-limit graphs (> 4,096 nodes) are counted separately and fail closed rather than approximated.",
+    "Non-linkable entry signatures (> 8 host arguments via tail-jump reach) are separated from linkable entry signatures."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

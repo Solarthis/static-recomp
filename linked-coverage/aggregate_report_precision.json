@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "report_kind": "precision_v1_0_estimates_off_and_on_vs_628_5000",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "baseline_carried_forward_NOT_recompiled": {
+    "source_report": "aggregate_report_call_targets.json",
+    "self_compatible_ranges": 3083,
+    "self_compatible_bytes": 549431,
+    "full_closure_static_ranges": 631,
+    "full_closure_static_bytes": 81028,
+    "compiled_ranges": 628,
+    "compiled_bytes": 80372,
+    "compiled_instructions": 21569
+  },
+  "estimates_false_exact_double_half_only": {
+    "estimates_enabled": false,
+    "precision_api_version": "1.0",
+    "precision_mnemonics_count": 186,
+    "estimate_mnemonics_count": 8,
+    "elapsed_seconds": 263.891,
+    "max_rss_bytes": 3192143872,
+    "max_rss_mib": 3044.27,
+    "memoized_functions_analyzed": 56465,
+    "parity_vs_unmodified": {
+      "subset_size": 10,
+      "mismatches": 0,
+      "exact_match": true
+    },
+    "sampling": {
+      "sampled_ranges": 5000,
+      "sampled_bytes": 1687835,
+      "sampled_instructions": 405211
+    },
+    "baseline_check": {
+      "unchanged_static_matches_631_exact": true,
+      "unchanged_static_ranges": 631,
+      "unchanged_static_bytes": 81028,
+      "regressions_ranges": 0,
+      "regressions_bytes": 0,
+      "carried_forward_compiled_ranges": 628,
+      "carried_forward_compiled_bytes": 80372
+    },
+    "static_compatibility": {
+      "self_compatible_ranges": 3102,
+      "self_compatible_pct": 62.04,
+      "self_compatible_bytes": 559201,
+      "self_compatible_bytes_pct": 33.1313,
+      "delta_self_ranges_vs_baseline": 19,
+      "delta_self_bytes_vs_baseline": 9770,
+      "full_closure_ranges": 637,
+      "full_closure_pct": 12.74,
+      "full_closure_bytes": 82779,
+      "full_closure_bytes_pct": 4.9044,
+      "delta_full_ranges_vs_baseline": 6,
+      "delta_full_bytes_vs_baseline": 1751,
+      "self_ok_but_callee_blocked_ranges": 2465,
+      "self_ok_but_callee_blocked_bytes": 476422,
+      "full_using_estimates_self_ranges": 0,
+      "full_using_estimates_self_bytes": 0,
+      "full_using_estimates_callee_only_ranges": 0,
+      "full_using_estimates_callee_only_bytes": 0
+    },
+    "fresh_compile_checks_changed_only": {
+      "attempted_ranges": 6,
+      "attempted_bytes": 1751,
+      "attempted_instructions": 450,
+      "lifted_ok": 6,
+      "lift_failed": 0,
+      "lift_failed_bytes": 0,
+      "lift_fail_codes": {},
+      "compiled_arm64_obj_ok": 6,
+      "compiled_arm64_obj_ok_bytes": 1751,
+      "compiled_arm64_obj_ok_instructions": 450,
+      "compiled_exact_only_ranges": 6,
+      "compiled_exact_only_bytes": 1751,
+      "compiled_using_estimates_self_ranges": 0,
+      "compiled_using_estimates_self_bytes": 0,
+      "compiled_using_estimates_callee_only_ranges": 0,
+      "compiled_using_estimates_callee_only_bytes": 0,
+      "arch_verified_arm64_mh_object": 6,
+      "arch_mismatch": 0,
+      "compile_failed": 0,
+      "compile_fail_reasons": {},
+      "manifest_zero_embedded_ok": 6,
+      "manifest_sha256_match_ok": 6,
+      "manifest_within_both_budgets_ok": 6
+    },
+    "combined_total_vs_628": {
+      "compiled_arm64_obj_ok_ranges": 634,
+      "compiled_arm64_obj_ok_pct_of_sampled_ranges": 12.68,
+      "compiled_arm64_obj_ok_bytes": 82123,
+      "compiled_arm64_obj_ok_pct_of_sampled_bytes": 4.8656,
+      "compiled_arm64_obj_ok_instructions": 22019,
+      "delta_compiled_ranges_vs_628": 6,
+      "delta_compiled_bytes_vs_80372": 1751,
+      "carried_forward_ranges_not_recompiled": 628,
+      "freshly_compiled_ranges": 6
+    },
+    "opcode_usage": {
+      "precision_self_accepted": {
+        "vcvtph2ps": 30,
+        "vucomisd": 11,
+        "vcvtps2ph": 8,
+        "vtestpd": 4,
+        "vcvtsd2ss": 4,
+        "vcvtss2sd": 2,
+        "vdivsd": 1,
+        "vaddpd": 1,
+        "vaddsd": 1
+      },
+      "precision_full_closure": {
+        "vcvtph2ps": 13,
+        "vcvtps2ph": 4,
+        "vtestpd": 1,
+        "vcvtss2sd": 1,
+        "vucomisd": 1
+      },
+      "estimate_full_closure": {}
+    },
+    "remaining_blockers_deduplicated": {
+      "self_ranges_any": {
+        "indirect_or_unproven_call_or_switch": 847,
+        "unsupported": 641,
+        "code_address": 560,
+        "absolute_address": 211,
+        "unsupported_precision": 185,
+        "stack_abi": 16,
+        "stack_mismatch": 13,
+        "bad_flow": 13,
+        "loader_data": 12,
+        "exception_handler": 11,
+        "chained_unwind": 9,
+        "loader_reloc": 8
+      },
+      "callee_on_self_ok_ranges_any": {
+        "indirect_or_unproven_call_or_switch": 2250,
+        "unsupported": 2094,
+        "absolute_address": 1965,
+        "loader_data": 1860,
+        "exception_handler": 1645,
+        "code_address": 834,
+        "unsupported_precision": 335,
+        "loader_reloc": 332,
+        "stack_mismatch": 292,
+        "stack_abi": 212,
+        "dynamic_stack": 158,
+        "no_unwind": 157,
+        "bad_flow": 152,
+        "closure_limit": 105,
+        "stack_access": 1,
+        "chained_unwind": 1,
+        "unknown_data": 1
+      }
+    }
+  },
+  "estimates_true_default_plus_rcp_rsqrt": {
+    "estimates_enabled": true,
+    "precision_api_version": "1.0",
+    "precision_mnemonics_count": 186,
+    "estimate_mnemonics_count": 8,
+    "elapsed_seconds": 276.223,
+    "max_rss_bytes": 3197140992,
+    "max_rss_mib": 3049.03,
+    "memoized_functions_analyzed": 56465,
+    "parity_vs_unmodified": {
+      "subset_size": 10,
+      "mismatches": 0,
+      "exact_match": true
+    },
+    "sampling": {
+      "sampled_ranges": 5000,
+      "sampled_bytes": 1687835,
+      "sampled_instructions": 405211
+    },
+    "baseline_check": {
+      "unchanged_static_matches_631_exact": true,
+      "unchanged_static_ranges": 631,
+      "unchanged_static_bytes": 81028,
+      "regressions_ranges": 0,
+      "regressions_bytes": 0,
+      "carried_forward_compiled_ranges": 628,
+      "carried_forward_compiled_bytes": 80372
+    },
+    "static_compatibility": {
+      "self_compatible_ranges": 3183,
+      "self_compatible_pct": 63.66,
+      "self_compatible_bytes": 630494,
+      "self_compatible_bytes_pct": 37.3552,
+      "delta_self_ranges_vs_baseline": 100,
+      "delta_self_bytes_vs_baseline": 81063,
+      "full_closure_ranges": 668,
+      "full_closure_pct": 13.36,
+      "full_closure_bytes": 103526,
+      "full_closure_bytes_pct": 6.1337,
+      "delta_full_ranges_vs_baseline": 37,
+      "delta_full_bytes_vs_baseline": 22498,
+      "self_ok_but_callee_blocked_ranges": 2515,
+      "self_ok_but_callee_blocked_bytes": 526968,
+      "full_using_estimates_self_ranges": 20,
+      "full_using_estimates_self_bytes": 17577,
+      "full_using_estimates_callee_only_ranges": 11,
+      "full_using_estimates_callee_only_bytes": 3170
+    },
+    "fresh_compile_checks_changed_only": {
+      "attempted_ranges": 37,
+      "attempted_bytes": 22498,
+      "attempted_instructions": 4523,
+      "lifted_ok": 35,
+      "lift_failed": 2,
+      "lift_failed_bytes": 2576,
+      "lift_fail_codes": {
+        "too_many_args": 2
+      },
+      "compiled_arm64_obj_ok": 35,
+      "compiled_arm64_obj_ok_bytes": 19922,
+      "compiled_arm64_obj_ok_instructions": 4024,
+      "compiled_exact_only_ranges": 6,
+      "compiled_exact_only_bytes": 1751,
+      "compiled_using_estimates_self_ranges": 19,
+      "compiled_using_estimates_self_bytes": 16118,
+      "compiled_using_estimates_callee_only_ranges": 10,
+      "compiled_using_estimates_callee_only_bytes": 2053,
+      "arch_verified_arm64_mh_object": 35,
+      "arch_mismatch": 0,
+      "compile_failed": 0,
+      "compile_fail_reasons": {},
+      "manifest_zero_embedded_ok": 35,
+      "manifest_sha256_match_ok": 35,
+      "manifest_within_both_budgets_ok": 35
+    },
+    "combined_total_vs_628": {
+      "compiled_arm64_obj_ok_ranges": 663,
+      "compiled_arm64_obj_ok_pct_of_sampled_ranges": 13.26,
+      "compiled_arm64_obj_ok_bytes": 100294,
+      "compiled_arm64_obj_ok_pct_of_sampled_bytes": 5.9422,
+      "compiled_arm64_obj_ok_instructions": 25593,
+      "delta_compiled_ranges_vs_628": 35,
+      "delta_compiled_bytes_vs_80372": 19922,
+      "carried_forward_ranges_not_recompiled": 628,
+      "freshly_compiled_ranges": 35
+    },
+    "opcode_usage": {
+      "precision_self_accepted": {
+        "vrsqrtps": 102,
+        "vrcpps": 64,
+        "vrsqrtss": 40,
+        "vcvtph2ps": 31,
+        "vucomisd": 11,
+        "vcvtps2ph": 10,
+        "vtestpd": 4,
+        "vcvtsd2ss": 4,
+        "vcvtss2sd": 2,
+        "vrcpss": 1,
+        "vdivsd": 1,
+        "vaddpd": 1,
+        "vaddsd": 1
+      },
+      "precision_full_closure": {
+        "vrsqrtps": 53,
+        "vrcpps": 42,
+        "vcvtph2ps": 13,
+        "vrsqrtss": 10,
+        "vcvtps2ph": 4,
+        "vrcpss": 1,
+        "vtestpd": 1,
+        "vcvtss2sd": 1,
+        "vucomisd": 1
+      },
+      "estimate_full_closure": {
+        "vrsqrtps": 53,
+        "vrcpps": 42,
+        "vrsqrtss": 10,
+        "vrcpss": 1
+      }
+    },
+    "remaining_blockers_deduplicated": {
+      "self_ranges_any": {
+        "indirect_or_unproven_call_or_switch": 847,
+        "unsupported": 641,
+        "code_address": 560,
+        "absolute_address": 211,
+        "stack_abi": 17,
+        "stack_mismatch": 15,
+        "bad_flow": 13,
+        "loader_data": 12,
+        "exception_handler": 11,
+        "chained_unwind": 9,
+        "loader_reloc": 8
+      },
+      "callee_on_self_ok_ranges_any": {
+        "indirect_or_unproven_call_or_switch": 2301,
+        "unsupported": 2144,
+        "absolute_address": 2003,
+        "loader_data": 1894,
+        "exception_handler": 1676,
+        "code_address": 856,
+        "loader_reloc": 342,
+        "stack_mismatch": 306,
+        "stack_abi": 222,
+        "dynamic_stack": 166,
+        "no_unwind": 165,
+        "bad_flow": 161,
+        "closure_limit": 107,
+        "stack_access": 2,
+        "chained_unwind": 1,
+        "unknown_data": 1
+      }
+    }
+  },
+  "delta_estimates_true_minus_false": {
+    "static_self_ranges": 81,
+    "static_self_bytes": 71293,
+    "static_full_ranges": 31,
+    "static_full_bytes": 20747,
+    "compiled_ranges": 29,
+    "compiled_bytes": 18171,
+    "compiled_requiring_estimates_self_ranges": 19,
+    "compiled_requiring_estimates_self_bytes": 16118,
+    "compiled_requiring_estimates_callee_only_ranges": 10,
+    "compiled_requiring_estimates_callee_only_bytes": 2053
+  },
+  "artifacts_policy": {
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_disassembly": false,
+    "retained_raw_diagnostics": false
+  },
+  "limitations": [
+    "628 baseline ranges (80,372 B) are carried forward from aggregate_report_call_targets.json and were not recompiled; unchanged static set match is verified in both modes.",
+    "With estimates=True, rcp/rsqrt instructions use approximate reciprocal semantics (x86 leaves exact bits to the CPU; not bit-exact to Zen 2).",
+    "Compile-only arm64 -c verification with Mach-O MH_OBJECT checks does NOT imply runtime correctness, linking, or Win64 OS/API behavior.",
+    "Only the 5,000-range deterministic .pdata sample is measured; leaf functions outside .pdata are excluded."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

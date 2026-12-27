@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "report_kind": "fast_coverage_strict_benchmark",
+  "adapter": {
+    "filename": "dispatch.py",
+    "api_version": "1.0",
+    "detected_new_mnems_attr": null,
+    "detected_new_mnems_count": 0,
+    "mode": "strict_only_no_conditional_rules"
+  },
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "benchmark": {
+    "pe_load_seconds": 0.292,
+    "ro_cache_build_seconds": 0.215,
+    "parity_check_seconds": 65.37,
+    "strict_pass_elapsed_seconds": 59.913,
+    "total_elapsed_seconds": 125.953,
+    "prior_dispatch_strict_seconds": 442.661,
+    "strict_speedup_vs_prior_dispatch": 7.39,
+    "max_rss_bytes": 3440590848,
+    "max_rss_mib": 3281.2,
+    "prior_dispatch_rss_mib": 3770.62,
+    "threads": 1,
+    "parity_vs_unmodified_check_ranges": {
+      "subset_size": 30,
+      "small_le_64b": 20,
+      "wide_65_512b": 10,
+      "mismatches": 0,
+      "exact_match": true
+    }
+  },
+  "optimization_counters": {
+    "memoized_functions_analyzed": 11247,
+    "known_hard_bad_functions": 4461,
+    "known_clean_roots": 673,
+    "blocked_roots_skipped_closure": 1802,
+    "short_circuit_callee_stops": 2316,
+    "closure_limit_stops": 0,
+    "dynamic_over_128_rejected": 0,
+    "exact_closure_calls": 882,
+    "clean_roots_fast_hit": 0,
+    "prover_calls_skipped_hard_blocked": 586
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 401569
+  },
+  "strict_static_compatibility": {
+    "self_compatible_ranges": 3198,
+    "self_compatible_pct": 63.96,
+    "self_compatible_bytes": 638341,
+    "self_compatible_bytes_pct": 37.8201,
+    "full_closure_ranges": 673,
+    "full_closure_pct": 13.46,
+    "full_closure_bytes": 103665,
+    "full_closure_bytes_pct": 6.1419,
+    "full_closure_instructions": 26297,
+    "self_ok_but_callee_blocked_ranges": 2525,
+    "self_ok_but_callee_blocked_bytes": 534676
+  },
+  "baseline_comparison": {
+    "baseline_report": "aggregate_report_dispatch.json",
+    "baseline_self_ranges": 3198,
+    "baseline_full_ranges": 673,
+    "baseline_full_bytes": 103665,
+    "baseline_compiled_carried_ranges": 668,
+    "baseline_compiled_carried_bytes": 100433,
+    "delta_self_ranges": 0,
+    "delta_full_ranges": 0,
+    "delta_full_bytes": 0,
+    "unchanged_static_ranges": 673,
+    "unchanged_static_bytes": 103665,
+    "exact_match_to_dispatch_baseline": true
+  },
+  "changed_only_compile_check": {
+    "status": "skipped_use_--compile-changed"
+  },
+  "remaining_blockers_witness_summary": {
+    "self_ranges_any_dedup": {
+      "indirect_or_unproven_call_or_switch": 850,
+      "unsupported": 639,
+      "code_address": 521,
+      "absolute_address": 210,
+      "stack_abi": 17,
+      "stack_mismatch": 15,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    },
+    "callee_first_witness_on_self_ok_ranges": {
+      "callee_hard_blocked": 1044,
+      "unsupported": 1014,
+      "indirect_or_unproven_call_or_switch": 261,
+      "code_address": 155,
+      "stack_abi": 15,
+      "loader_reloc": 14,
+      "stack_mismatch": 11,
+      "loader_data": 8,
+      "no_unwind": 1,
+      "exception_handler": 1,
+      "unknown_data": 1
+    },
+    "note": "Because DFS short-circuits at the first hard non-_DYNAMIC callee blocker, callee_first_witness counts reflect the stopping witness only (not full transitive blocker histograms)."
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "linked_or_executed": false,
+    "retained_title_code_or_bytes_or_addresses": false,
+    "retained_translated_units_or_objects": false
+  },
+  "limitations": [
+    "Short-circuit DFS records only the first non-_DYNAMIC callee blocker witness rather than exhaustive transitive callee issue histograms.",
+    "Skipping _Prover.run() on functions with hard non-_DYNAMIC, non-code_address blockers preserves exact self/full compatibility but omits speculative call/switch proof counts on those blocked functions.",
+    "Baseline 668 compiled ranges (100,433 B) are carried forward from aggregate_report_dispatch.json unless --compile-changed detects changed closures for a new adapter.",
+    "Compile-only arm64 -c verification with Mach-O MH_OBJECT checks does not verify runtime execution, linking, or Win64 OS/API behavior."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "report_kind": "mutable_view_incremental_over_linked_region_view",
+  "mutable_api_version": "1.0",
+  "max_mutable_bytes_cap": 16777216,
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "pe_image_load_seconds": 0.288,
+    "metadata_cache_build_seconds": 0.211,
+    "total_elapsed_seconds": 112.76,
+    "max_rss_bytes": 1371471872,
+    "max_rss_mib": 1307.94,
+    "threads": 1,
+    "memoized_functions_analyzed": 55073,
+    "bounded_parity_vs_unmodified_mutable_analyzer": {
+      "subset_size": 10,
+      "mismatches": 0,
+      "exact_match": true
+    }
+  },
+  "mutable_section_carved_topology": [
+    {
+      "section_name": ".data",
+      "virtual_bytes": 71222168,
+      "raw_backed_bytes": 6434304,
+      "unbacked_bss_bytes": 64787864,
+      "carved_slice_count": 43218,
+      "slices_over_16mib_cap": 1,
+      "max_slice_bytes": 64787984,
+      "slices_under_64kib": 43215
+    },
+    {
+      "section_name": ".tls",
+      "virtual_bytes": 5249,
+      "raw_backed_bytes": 5249,
+      "unbacked_bss_bytes": 0,
+      "carved_slice_count": 3,
+      "slices_over_16mib_cap": 0,
+      "max_slice_bytes": 4560,
+      "slices_under_64kib": 3
+    },
+    {
+      "section_name": ".xbld",
+      "virtual_bytes": 1721,
+      "raw_backed_bytes": 1721,
+      "unbacked_bss_bytes": 0,
+      "carved_slice_count": 1,
+      "slices_over_16mib_cap": 0,
+      "max_slice_bytes": 1721,
+      "slices_under_64kib": 1
+    }
+  ],
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 397906
+  },
+  "baseline_linked_plus_region_view": {
+    "self_compatible_ranges": 1609,
+    "self_compatible_bytes": 156458,
+    "full_closure_ranges": 117,
+    "full_closure_pct_of_sampled_ranges": 2.34,
+    "full_closure_bytes": 8649,
+    "full_closure_pct_of_sampled_bytes": 0.5124
+  },
+  "mutable_analyzer_compatibility": {
+    "self_compatible": {
+      "ranges": 2079,
+      "ranges_pct": 41.58,
+      "bytes": 226981,
+      "bytes_pct": 13.4481,
+      "instructions": 65644,
+      "incremental_over_baseline_ranges": 470,
+      "incremental_over_baseline_bytes": 70523
+    },
+    "full_closure_compatible": {
+      "ranges": 275,
+      "ranges_pct": 5.5,
+      "bytes": 20587,
+      "bytes_pct": 1.2197,
+      "instructions": 6301,
+      "incremental_over_baseline_ranges": 158,
+      "incremental_over_baseline_bytes": 11938,
+      "incremental_over_baseline_instructions": 3619,
+      "lost_vs_baseline_full_ranges": 0
+    },
+    "self_ok_but_callee_blocked": {
+      "ranges": 1804,
+      "ranges_pct": 36.08,
+      "bytes": 206394
+    }
+  },
+  "exact_new_full_candidates_mutable_limit_analysis": {
+    "total_new_full_candidates": 158,
+    "total_new_full_bytes": 11938,
+    "total_new_full_instructions": 3619,
+    "within_16mib_mutable_cap": {
+      "ranges": 36,
+      "bytes": 1204,
+      "instructions": 448
+    },
+    "exceeds_16mib_mutable_cap_mutable_limit": {
+      "ranges": 122,
+      "bytes": 10734,
+      "instructions": 3171,
+      "touches_unbacked_bss": 122,
+      "backed_data_only": 0
+    },
+    "mutable_ref_kind_breakdown": {
+      "backed_data_only": 36,
+      "unbacked_bss_only": 120,
+      "both_backed_and_bss": 2,
+      "no_mutable_ref_in_closure": 0
+    }
+  },
+  "new_candidate_compile_check": {
+    "cap_max_new_compiles": 200,
+    "is_sampled_subset": false,
+    "estimation_note": "Exact: all new full-closure candidates were individually compiled.",
+    "attempted_ranges": 158,
+    "attempted_bytes": 11938,
+    "attempted_instructions": 3619,
+    "lifted_ok_ranges": 36,
+    "lift_failed_ranges": 122,
+    "lift_failed_bytes": 10734,
+    "lift_failed_instructions": 3171,
+    "lift_fail_codes_ranges": {
+      "mutable_limit": 122
+    },
+    "lift_fail_codes_bytes": {
+      "mutable_limit": 10734
+    },
+    "compiled_arm64_obj_ok_ranges": 36,
+    "compiled_arm64_obj_ok_bytes": 1204,
+    "compiled_arm64_obj_ok_instructions": 448,
+    "compiled_ok_pct_of_attempted_ranges": 22.7848,
+    "compiled_ok_pct_of_attempted_bytes": 10.0854,
+    "arch_verified_arm64_mh_object": 36,
+    "arch_mismatch_ranges": 0,
+    "compile_failed_ranges": 0,
+    "compile_fail_reasons": {},
+    "manifest_embedded_data_bytes_zero_ok": 36,
+    "manifest_embedded_data_bytes_zero_fail": 0,
+    "manifest_sha256_match_ok": 36,
+    "c_source_no_embedded_ro_array_ok": 36,
+    "mutable_slice_count_min_max": {
+      "min": 1,
+      "max": 5
+    },
+    "mutable_virtual_bytes_min_median_max": {
+      "min": 16,
+      "median": 72,
+      "max": 242
+    },
+    "compiled_size_buckets": {
+      "1-15": 0,
+      "16-31": 22,
+      "32-63": 14,
+      "64-127": 0,
+      "128-255": 0,
+      "256-511": 0,
+      "512-1023": 0,
+      "1024-4095": 0,
+      "4096+": 0
+    },
+    "exact_combined_compiled_ranges_if_unsampled": 153,
+    "exact_combined_compiled_bytes_if_unsampled": 9853,
+    "exact_combined_pct_of_sampled_ranges_if_unsampled": 3.06,
+    "exact_combined_pct_of_sampled_bytes_if_unsampled": 0.5838
+  },
+  "self_issue_summary": {
+    "ranges_any_by_code": {
+      "unsupported": 2103,
+      "indirect_branch": 864,
+      "code_address": 559,
+      "absolute_address": 210,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "stack_abi": 11,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8,
+      "stack_mismatch": 4
+    },
+    "ranges_first_by_code": {
+      "unsupported": 1975,
+      "indirect_branch": 461,
+      "code_address": 444,
+      "stack_abi": 11,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "stack_mismatch": 4,
+      "loader_reloc": 2,
+      "loader_data": 2,
+      "absolute_address": 1,
+      "bad_flow": 1
+    },
+    "instances_by_code": {
+      "unsupported": 56601,
+      "code_address": 2559,
+      "indirect_branch": 2060,
+      "absolute_address": 1560,
+      "loader_reloc": 38,
+      "loader_data": 14,
+      "bad_flow": 13,
+      "stack_abi": 11,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "stack_mismatch": 4
+    }
+  },
+  "callee_issue_self_ok_ranges_any_by_code": {
+    "unsupported": 1676,
+    "indirect_branch": 1565,
+    "absolute_address": 1387,
+    "loader_data": 1314,
+    "exception_handler": 1188,
+    "code_address": 519,
+    "loader_reloc": 219,
+    "stack_mismatch": 158,
+    "stack_abi": 113,
+    "bad_flow": 93,
+    "closure_limit": 33,
+    "dynamic_stack": 5,
+    "no_unwind": 1,
+    "chained_unwind": 1,
+    "unknown_data": 1
+  },
+  "artifacts_policy": {
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_diagnostics": false
+  },
+  "limitations": [
+    "Read-only metadata caching (immutable_regions, mutable_regions, _carve_reloc_holes) is strictly in-process and preserves identical protection rules and limits (MAX_MUTABLE_BYTES = 16 MiB).",
+    "In this PE, .data contains a ~64.8 MiB unbacked BSS tail; any closure referencing that unbacked tail pulls in a slice exceeding MAX_MUTABLE_BYTES = 16 MiB and is refused with mutable_limit.",
+    "Compile-only arm64 -c success with verified Mach-O MH_OBJECT header and zero embedded payload does NOT verify runtime execution, linking, or full-title semantics.",
+    "Only the 5,000-range deterministic .pdata sample is measured; leaf functions outside .pdata are excluded.",
+    "Zero game bytes, addresses, RVAs, slice offsets, Issue.detail strings, disassembly, or translated code were retained."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

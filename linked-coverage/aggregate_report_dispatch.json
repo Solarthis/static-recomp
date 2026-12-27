@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "report_kind": "dispatch_strict_and_opportunities_vs_precision_663_5000",
+  "dispatch_api_version": "1.0",
+  "mode": "strict_only_no_conditional_rules",
+  "compile_flags": [
+    "-arch",
+    "arm64",
+    "-O2",
+    "-std=c11",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c"
+  ],
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "strict_pass_elapsed_seconds": 442.661,
+    "total_elapsed_seconds": 906.242,
+    "max_rss_bytes": 3953786880,
+    "max_rss_mib": 3770.62,
+    "threads": 1,
+    "memoized_functions_analyzed": 56465,
+    "bounded_parity_vs_unmodified_check_ranges": {
+      "subset_size": 10,
+      "mismatches": 0,
+      "exact_match": true
+    }
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 405211
+  },
+  "baseline_precision_estimates_on_carried_forward_NOT_recompiled": {
+    "source_report": "aggregate_report_precision.json",
+    "self_compatible_ranges": 3183,
+    "self_compatible_bytes": 630494,
+    "full_closure_static_ranges": 668,
+    "full_closure_static_bytes": 103526,
+    "compiled_ranges": 663,
+    "compiled_bytes": 100294,
+    "compiled_instructions": 25593,
+    "unchanged_static_matches_668_exact": true,
+    "unchanged_static_ranges_verified": 668,
+    "unchanged_static_bytes_verified": 103526,
+    "regressions_ranges": 0,
+    "regressions_bytes": 0
+  },
+  "dispatch_strict_static_compatibility": {
+    "self_compatible_ranges": 3198,
+    "self_compatible_pct": 63.96,
+    "self_compatible_bytes": 638341,
+    "self_compatible_bytes_pct": 37.8201,
+    "delta_self_ranges_vs_precision": 15,
+    "delta_self_bytes_vs_precision": 7847,
+    "full_closure_ranges": 673,
+    "full_closure_pct": 13.46,
+    "full_closure_bytes": 103665,
+    "full_closure_bytes_pct": 6.1419,
+    "delta_full_ranges_vs_precision": 5,
+    "delta_full_bytes_vs_precision": 139,
+    "self_ok_but_callee_blocked_ranges": 2525,
+    "self_ok_but_callee_blocked_bytes": 534676,
+    "self_ranges_with_lea_function_addr": 476,
+    "self_ranges_with_proven_call_or_tail": 0,
+    "self_proof_totals_by_kind": {}
+  },
+  "new_gain_classification_proof_vs_lea_only": {
+    "static_ranges_by_bucket": {
+      "known_address_lea_only_no_new_proof": 5
+    },
+    "static_bytes_by_bucket": {
+      "known_address_lea_only_no_new_proof": 139
+    },
+    "feature_totals_in_changed_closures": {
+      "pcall_argument": 0,
+      "pcall_checked": 0,
+      "pcall_constant": 0,
+      "pcall_table": 0,
+      "ptail_argument": 0,
+      "ptail_checked": 0,
+      "ptail_constant": 0,
+      "ptail_table": 0,
+      "lea_function_addresses": 5
+    }
+  },
+  "fresh_compile_checks_changed_strict_only": {
+    "total_changed_candidates": 5,
+    "is_tested_subset": false,
+    "attempted_ranges": 5,
+    "attempted_bytes": 139,
+    "attempted_instructions": 32,
+    "lifted_ok": 5,
+    "lift_failed": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok": 5,
+    "compiled_arm64_obj_ok_bytes": 139,
+    "compiled_arm64_obj_ok_instructions": 32,
+    "compiled_ranges_by_bucket": {
+      "known_address_lea_only_no_new_proof": 5
+    },
+    "compiled_bytes_by_bucket": {
+      "known_address_lea_only_no_new_proof": 139
+    },
+    "arch_verified_arm64_mh_object": 5,
+    "arch_mismatch": 0,
+    "compile_failed": 0,
+    "compile_fail_reasons": {},
+    "manifest_checks": {
+      "conditional_false_ok": 5,
+      "zero_embedded_ok": 5,
+      "pe_sha256_match_ok": 5,
+      "within_both_budgets_ok": 5
+    }
+  },
+  "combined_strict_total_vs_663": {
+    "compiled_arm64_obj_ok_ranges": 668,
+    "compiled_arm64_obj_ok_pct_of_sampled_ranges": 13.36,
+    "compiled_arm64_obj_ok_bytes": 100433,
+    "compiled_arm64_obj_ok_pct_of_sampled_bytes": 5.9504,
+    "compiled_arm64_obj_ok_instructions": 25625,
+    "delta_compiled_ranges_vs_663": 5,
+    "delta_compiled_bytes_vs_100294": 139,
+    "carried_forward_ranges_not_recompiled": 663,
+    "freshly_compiled_ranges": 5
+  },
+  "opportunities_upper_bounds_NOT_coverage": {
+    "status": "measured_upper_bounds_NOT_coverage",
+    "elapsed_seconds": 460.231,
+    "counts_ranges": {
+      "blocked": 4022,
+      "strict": 673,
+      "calls_only": 209,
+      "calls_and_jumps": 96
+    },
+    "counts_bytes": {
+      "blocked": 1528967,
+      "strict": 103665,
+      "calls_only": 40414,
+      "calls_and_jumps": 14789
+    },
+    "calls_only_pct_of_sampled_ranges": 4.18,
+    "calls_only_pct_of_sampled_bytes": 2.3944,
+    "calls_and_jumps_pct_of_sampled_ranges": 1.92,
+    "calls_and_jumps_pct_of_sampled_bytes": 0.8762,
+    "calls_only_sites_per_range_min_max": {
+      "min": 1,
+      "max": 79,
+      "total": 488
+    },
+    "calls_and_jumps_sites_per_range_min_max": {
+      "min": 1,
+      "max": 13,
+      "total": 236
+    },
+    "blocked_top_other_blockers": {
+      "unsupported": 3605,
+      "indirect_branch": 3368,
+      "unproven_switch": 3344,
+      "absolute_address": 3334,
+      "unproven_call": 3176,
+      "loader_data": 3087,
+      "exception_handler": 2859,
+      "code_address": 1681,
+      "stack_mismatch": 685,
+      "loader_reloc": 578,
+      "stack_abi": 424,
+      "bad_flow": 327,
+      "dynamic_stack": 293,
+      "no_unwind": 284,
+      "closure_limit": 162
+    },
+    "warning": "calls_only and calls_and_jumps are upper bounds ONLY (unknown callees are unexamined). Never add to strict coverage."
+  },
+  "remaining_strict_blockers_deduplicated": {
+    "self_ranges_any": {
+      "indirect_or_unproven_call_or_switch": 847,
+      "unsupported": 641,
+      "code_address": 521,
+      "absolute_address": 211,
+      "stack_abi": 17,
+      "stack_mismatch": 15,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    },
+    "callee_on_self_ok_ranges_any": {
+      "indirect_or_unproven_call_or_switch": 2311,
+      "unsupported": 2152,
+      "absolute_address": 2011,
+      "loader_data": 1902,
+      "exception_handler": 1684,
+      "code_address": 763,
+      "loader_reloc": 345,
+      "stack_mismatch": 309,
+      "stack_abi": 224,
+      "dynamic_stack": 168,
+      "no_unwind": 167,
+      "bad_flow": 163,
+      "closure_limit": 107,
+      "stack_access": 2,
+      "chained_unwind": 1,
+      "unknown_data": 1
+    }
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_disassembly": false
+  },
+  "limitations": [
+    "STRICT mode only: zero conditional dispatch rules or target lists were supplied or fabricated.",
+    "bo.opportunities() classes calls_only and calls_and_jumps are upper bounds ONLY (unknown callees are unexamined) and are NEVER added to strict coverage.",
+    "663 baseline ranges (100,294 B) are carried forward from aggregate_report_precision.json (estimates=True) and were not recompiled.",
+    "Compile-only arm64 -c verification with Mach-O MH_OBJECT checks does NOT verify runtime execution, linking, or Win64 OS/API behavior.",
+    "Only the 5,000-range deterministic .pdata sample is measured; leaf functions outside .pdata are excluded."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

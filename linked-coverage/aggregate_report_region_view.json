@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "report_kind": "linked_plus_region_view_data_limit_fallback",
+  "view_api_version": "1.0",
+  "linked_embedded_cap_bytes_unchanged": 8388608,
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "pe_image_load_seconds": 0.325,
+    "total_elapsed_seconds": 56.727,
+    "max_rss_bytes": 858685440,
+    "max_rss_mib": 818.91,
+    "threads": 1,
+    "memoized_functions_analyzed": 55073
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 397906,
+    "self_compatible_ranges": 1609,
+    "self_compatible_bytes": 156458,
+    "full_closure_candidates_ranges": 117,
+    "full_closure_candidates_bytes": 8649,
+    "full_closure_candidates_instructions": 2682
+  },
+  "original_lift_linked_only": {
+    "lifted_ok_ranges": 91,
+    "compiled_arm64_obj_ok_ranges": 91,
+    "compiled_arm64_obj_ok_pct_of_sampled_ranges": 1.82,
+    "compiled_arm64_obj_ok_bytes": 7333,
+    "compiled_arm64_obj_ok_pct_of_sampled_bytes": 0.4345,
+    "compiled_arm64_obj_ok_instructions": 2300,
+    "compiled_arm64_obj_ok_pct_of_sampled_instructions": 0.578,
+    "arch_verified_arm64_mh_object": 91,
+    "arch_mismatch_ranges": 0,
+    "compile_failed_ranges": 0,
+    "non_data_limit_refusals_ranges": 0,
+    "non_data_limit_refusals_bytes": 0,
+    "non_data_limit_refusal_codes": {}
+  },
+  "region_view_fallback_on_data_limit_only": {
+    "attempted_ranges": 26,
+    "attempted_bytes": 1316,
+    "attempted_instructions": 382,
+    "lifted_ok_ranges": 26,
+    "lift_failed_ranges": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok_ranges": 26,
+    "compiled_arm64_obj_ok_bytes": 1316,
+    "compiled_arm64_obj_ok_instructions": 382,
+    "arch_verified_arm64_mh_object": 26,
+    "arch_mismatch_ranges": 0,
+    "compile_failed_ranges": 0,
+    "compile_fail_reasons": {},
+    "manifest_checks": {
+      "embedded_data_bytes_zero_ok": 26,
+      "embedded_data_bytes_zero_fail": 0,
+      "c_source_no_embedded_ro_array_ok": 26,
+      "c_source_no_embedded_ro_array_fail": 0,
+      "mode_external_readonly_pe_view_ok": 26,
+      "pe_sha256_matches_target_ok": 26,
+      "linked_cap_8mib_preserved_ok": 26
+    },
+    "slice_count_min_max": {
+      "min": 1,
+      "max": 1
+    },
+    "immutable_virtual_bytes_min_max": {
+      "min": 8709712,
+      "max": 8709712
+    },
+    "generated_c_source_bytes_min_max": {
+      "min": 27898,
+      "max": 35925
+    },
+    "size_buckets": {
+      "1-15": 0,
+      "16-31": 0,
+      "32-63": 21,
+      "64-127": 5,
+      "128-255": 0,
+      "256-511": 0,
+      "512-1023": 0,
+      "1024-4095": 0,
+      "4096+": 0
+    }
+  },
+  "combined_with_fallback": {
+    "compiled_arm64_obj_ok_ranges": 117,
+    "compiled_arm64_obj_ok_pct_of_sampled_ranges": 2.34,
+    "compiled_arm64_obj_ok_pct_of_candidates_ranges": 100.0,
+    "compiled_arm64_obj_ok_bytes": 8649,
+    "compiled_arm64_obj_ok_pct_of_sampled_bytes": 0.5124,
+    "compiled_arm64_obj_ok_pct_of_candidates_bytes": 100.0,
+    "compiled_arm64_obj_ok_instructions": 2682,
+    "compiled_arm64_obj_ok_pct_of_sampled_instructions": 0.674,
+    "gain_ranges_over_original": 26,
+    "gain_bytes_over_original": 1316,
+    "gain_instructions_over_original": 382,
+    "remaining_refused_ranges": 0,
+    "remaining_refused_bytes": 0,
+    "size_buckets": {
+      "1-15": 0,
+      "16-31": 16,
+      "32-63": 57,
+      "64-127": 30,
+      "128-255": 10,
+      "256-511": 4,
+      "512-1023": 0,
+      "1024-4095": 0,
+      "4096+": 0
+    }
+  },
+  "artifacts_policy": {
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_diagnostics": false
+  },
+  "limitations": [
+    "region_view fallback is invoked strictly on pure data_limit refusals while keeping linked.MAX_DATA_BYTES = 8 MiB untouched.",
+    "Compile-only arm64 -c success with verified Mach-O MH_OBJECT header and zero embedded payload does NOT verify runtime view binding, execution, linking, or full-title semantics.",
+    "Only the 5,000-range deterministic .pdata sample is measured; leaf functions outside .pdata are excluded.",
+    "Zero game bytes, addresses, RVAs, slice offsets, Issue.detail strings, disassembly, or translated code were retained."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

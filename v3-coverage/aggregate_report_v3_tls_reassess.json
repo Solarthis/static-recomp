@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "report_kind": "registry_v3_tls_callbacks_init_tables_eh_model_reassessment",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "guarantees": {
+    "code_generation_performed": false,
+    "linking_performed": false,
+    "execution_performed": false,
+    "full_census_performed": false,
+    "conditional_rules_used": false,
+    "dynamic_dispatch_used": false,
+    "deferred_callbacks_used": false,
+    "ignored_exceptions_used": false,
+    "noop_hints_used": false,
+    "previous_report_preserved": "aggregate_report_v3_tls_callbacks.json"
+  },
+  "module_versions": {
+    "registry_v3": "1.0",
+    "init_tables": "1.0",
+    "eh_model": "1.0"
+  },
+  "summary": {
+    "baseline_v3_strict_compatible": false,
+    "init_tables_only_compatible": false,
+    "init_tables_only_alone_count": 0,
+    "eh_model_only_compatible": false,
+    "eh_model_only_alone_count": 0,
+    "combined_analysis_only_compatible": false,
+    "combined_analysis_only_alone_count": 0,
+    "combined_analysis_only_closure_count": 0,
+    "note_eh_model_requires_trap_insns": true
+  },
+  "configurations": {
+    "baseline_v3_strict": {
+      "configuration": "baseline_v3_strict",
+      "note": "Prior baseline configuration: registry-v3 strict non-deferred TLS (trap_insns=False).",
+      "options": {
+        "enable_tls": true,
+        "allow_callbacks_deferred": false,
+        "dynamic_calls": false,
+        "trap_insns": false,
+        "allow_eh_no_unwind": false,
+        "chained_unwind": true,
+        "noop_hints": false,
+        "eh_model": false,
+        "init_tables": false,
+        "rules": null
+      },
+      "both_callbacks_closure_compatible": false,
+      "callbacks_compatible_alone_count": 0,
+      "callbacks_closure_compatible_count": 0,
+      "combined_unique_nodes_visited": 4,
+      "combined_unique_refused_or_bad_nodes": 2,
+      "combined_over_graph_node_limit": false,
+      "combined_over_total_node_cap": false,
+      "callbacks": [
+        {
+          "callback_index": 1,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 0,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {},
+            "eh_model_accepted": false,
+            "eh_metadata_anon": null,
+            "eh_refusal_categories": {
+              "other_eh_refusal": 1
+            },
+            "direct_target_count": 0,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "exception_handler": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 0,
+            "max_depth_reached": 0,
+            "cycles_encountered": 0,
+            "unit_ok_count": 0,
+            "refused_unit_count": 0,
+            "supported_import_count": 0,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        },
+        {
+          "callback_index": 2,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 47,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {},
+            "eh_model_accepted": false,
+            "eh_metadata_anon": null,
+            "eh_refusal_categories": {},
+            "direct_target_count": 1,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "indirect_branch": 1,
+              "unproven_call": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 2,
+            "max_depth_reached": 2,
+            "cycles_encountered": 0,
+            "unit_ok_count": 1,
+            "refused_unit_count": 0,
+            "supported_import_count": 1,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        }
+      ],
+      "elapsed_seconds": 1.594
+    },
+    "init_tables_only": {
+      "configuration": "init_tables_only",
+      "note": "Individual init-tables assessment on strict non-deferred TLS (no eh-model, trap_insns=False).",
+      "options": {
+        "enable_tls": true,
+        "allow_callbacks_deferred": false,
+        "dynamic_calls": false,
+        "trap_insns": false,
+        "allow_eh_no_unwind": false,
+        "chained_unwind": true,
+        "noop_hints": false,
+        "eh_model": false,
+        "init_tables": true,
+        "rules": null
+      },
+      "both_callbacks_closure_compatible": false,
+      "callbacks_compatible_alone_count": 0,
+      "callbacks_closure_compatible_count": 0,
+      "combined_unique_nodes_visited": 4,
+      "combined_unique_refused_or_bad_nodes": 2,
+      "combined_over_graph_node_limit": false,
+      "combined_over_total_node_cap": false,
+      "callbacks": [
+        {
+          "callback_index": 1,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 0,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {},
+            "eh_model_accepted": false,
+            "eh_metadata_anon": null,
+            "eh_refusal_categories": {
+              "other_eh_refusal": 1
+            },
+            "direct_target_count": 0,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "exception_handler": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 0,
+            "max_depth_reached": 0,
+            "cycles_encountered": 0,
+            "unit_ok_count": 0,
+            "refused_unit_count": 0,
+            "supported_import_count": 0,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        },
+        {
+          "callback_index": 2,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 47,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {
+              "not_from_bounded_immutable_table": 1
+            },
+            "eh_model_accepted": false,
+            "eh_metadata_anon": null,
+            "eh_refusal_categories": {},
+            "direct_target_count": 1,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "indirect_branch": 1,
+              "unproven_call": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 2,
+            "max_depth_reached": 2,
+            "cycles_encountered": 0,
+            "unit_ok_count": 1,
+            "refused_unit_count": 0,
+            "supported_import_count": 1,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        }
+      ],
+      "elapsed_seconds": 1.919
+    },
+    "eh_model_only": {
+      "configuration": "eh_model_only",
+      "note": "Individual eh-model assessment (requires trap_insns=True; no init-tables, allow_eh_no_unwind=False).",
+      "options": {
+        "enable_tls": true,
+        "allow_callbacks_deferred": false,
+        "dynamic_calls": false,
+        "trap_insns": true,
+        "allow_eh_no_unwind": false,
+        "chained_unwind": true,
+        "noop_hints": false,
+        "eh_model": true,
+        "init_tables": false,
+        "rules": null
+      },
+      "both_callbacks_closure_compatible": false,
+      "callbacks_compatible_alone_count": 0,
+      "callbacks_closure_compatible_count": 0,
+      "combined_unique_nodes_visited": 4,
+      "combined_unique_refused_or_bad_nodes": 2,
+      "combined_over_graph_node_limit": false,
+      "combined_over_total_node_cap": false,
+      "callbacks": [
+        {
+          "callback_index": 1,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 0,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {},
+            "eh_model_accepted": false,
+            "eh_metadata_anon": {
+              "in_pdata": true,
+              "is_pdata_start": true,
+              "unwind_parse_ok": true,
+              "unwind_flags": 3,
+              "has_handler": true,
+              "handler_kind": "cxx_frame_handler4",
+              "eh_model_table_accepted": false,
+              "eh_model_refusal_category": "unsupported_handler_kind",
+              "eh_model_refusal_kind": "eh_unsupported"
+            },
+            "eh_refusal_categories": {
+              "unsupported_handler_kind": 1
+            },
+            "direct_target_count": 0,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "eh_unsupported": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 0,
+            "max_depth_reached": 0,
+            "cycles_encountered": 0,
+            "unit_ok_count": 0,
+            "refused_unit_count": 0,
+            "supported_import_count": 0,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        },
+        {
+          "callback_index": 2,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 47,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {},
+            "eh_model_accepted": false,
+            "eh_metadata_anon": {
+              "in_pdata": true,
+              "is_pdata_start": true,
+              "unwind_parse_ok": true,
+              "unwind_flags": 0,
+              "has_handler": false
+            },
+            "eh_refusal_categories": {},
+            "direct_target_count": 1,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "indirect_branch": 1,
+              "unproven_call": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 2,
+            "max_depth_reached": 2,
+            "cycles_encountered": 0,
+            "unit_ok_count": 1,
+            "refused_unit_count": 0,
+            "supported_import_count": 1,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        }
+      ],
+      "elapsed_seconds": 1.865
+    },
+    "combined_eh_model_plus_init_tables_analysis_only": {
+      "configuration": "combined_eh_model_plus_init_tables_analysis_only",
+      "note": "Analysis-only in-memory composition of eh-model + init-tables (trap_insns=True required by eh-model; eh_model.Program does not expose pluggable analyzer_class).",
+      "options": {
+        "enable_tls": true,
+        "allow_callbacks_deferred": false,
+        "dynamic_calls": false,
+        "trap_insns": true,
+        "allow_eh_no_unwind": false,
+        "chained_unwind": true,
+        "noop_hints": false,
+        "eh_model": true,
+        "init_tables": true,
+        "rules": null
+      },
+      "both_callbacks_closure_compatible": false,
+      "callbacks_compatible_alone_count": 0,
+      "callbacks_closure_compatible_count": 0,
+      "combined_unique_nodes_visited": 4,
+      "combined_unique_refused_or_bad_nodes": 2,
+      "combined_over_graph_node_limit": false,
+      "combined_over_total_node_cap": false,
+      "callbacks": [
+        {
+          "callback_index": 1,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 0,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {},
+            "eh_model_accepted": false,
+            "eh_metadata_anon": {
+              "in_pdata": true,
+              "is_pdata_start": true,
+              "unwind_parse_ok": true,
+              "unwind_flags": 3,
+              "has_handler": true,
+              "handler_kind": "cxx_frame_handler4",
+              "eh_model_table_accepted": false,
+              "eh_model_refusal_category": "unsupported_handler_kind",
+              "eh_model_refusal_kind": "eh_unsupported"
+            },
+            "eh_refusal_categories": {
+              "unsupported_handler_kind": 1
+            },
+            "direct_target_count": 0,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "eh_unsupported": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 0,
+            "max_depth_reached": 0,
+            "cycles_encountered": 0,
+            "unit_ok_count": 0,
+            "refused_unit_count": 0,
+            "supported_import_count": 0,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        },
+        {
+          "callback_index": 2,
+          "direct": {
+            "in_pdata": true,
+            "aligned_16": false,
+            "status": "refused",
+            "compatible_alone": false,
+            "instruction_count": 47,
+            "stack_reach_bytes": 8,
+            "exceeds_callback_reach_limit": false,
+            "init_tables_proven": 0,
+            "init_table_proofs_anon": [],
+            "init_table_refusal_categories": {
+              "not_from_bounded_immutable_table": 1
+            },
+            "eh_model_accepted": false,
+            "eh_metadata_anon": {
+              "in_pdata": true,
+              "is_pdata_start": true,
+              "unwind_parse_ok": true,
+              "unwind_flags": 0,
+              "has_handler": false
+            },
+            "eh_refusal_categories": {},
+            "direct_target_count": 1,
+            "cleanup_funclet_count": 0,
+            "issue_counts_by_code": {
+              "indirect_branch": 1,
+              "unproven_call": 1
+            },
+            "unsupported_non_seg_mnemonics": {},
+            "unsupported_seg_labels": {}
+          },
+          "downstream": {
+            "bounded_max_graph_nodes": 2048,
+            "over_graph_node_limit": false,
+            "over_total_node_cap": false,
+            "nodes_visited_excluding_self": 2,
+            "max_depth_reached": 2,
+            "cycles_encountered": 0,
+            "unit_ok_count": 1,
+            "refused_unit_count": 0,
+            "supported_import_count": 1,
+            "unsupported_import_count": 0,
+            "impossible_target_count": 0,
+            "init_tables_proven_count": 0,
+            "init_table_proofs_anon_sample": [],
+            "eh_model_accepted_count": 0,
+            "cleanup_funclets_encountered": 0,
+            "refused_unique_nodes_by_issue_code": {},
+            "issue_occurrences_by_code": {},
+            "eh_refusal_categories": {},
+            "init_table_refusal_categories": {},
+            "unsupported_non_seg_mnemonics_top20": {},
+            "unsupported_seg_labels": {}
+          },
+          "strict_closure_compatible": false
+        }
+      ],
+      "elapsed_seconds": 2.072
+    }
+  },
+  "execution_metadata": {
+    "total_elapsed_seconds": 8.148,
+    "max_rss_mib": 490.22,
+    "threads": 1
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

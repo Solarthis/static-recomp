@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "report_kind": "bitops_coverage_vs_combined_5000",
+  "bitops_api_version": "1.0",
+  "bitop_mnemonics_added": [
+    "andn",
+    "bextr",
+    "blsr",
+    "bswap",
+    "bt",
+    "movbe",
+    "popcnt",
+    "rorx",
+    "shlx",
+    "shrx",
+    "tzcnt"
+  ],
+  "compile_flags": [
+    "-arch",
+    "arm64",
+    "-O2",
+    "-std=c11",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c"
+  ],
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "pe_image_load_seconds": 0.616,
+    "total_elapsed_seconds": 231.964,
+    "max_rss_bytes": 1610498048,
+    "max_rss_mib": 1535.89,
+    "threads": 1,
+    "memoized_functions_analyzed": 55073,
+    "bounded_parity_vs_unmodified_bitops": {
+      "subset_size": 10,
+      "mismatches": 0,
+      "exact_match": true
+    }
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 397906
+  },
+  "prior_combined_baseline": {
+    "self_compatible_ranges": 2826,
+    "self_compatible_bytes": 435271,
+    "full_closure_static_ranges": 458,
+    "full_closure_static_bytes": 53805,
+    "prior_compiled_ranges_ref": 455,
+    "prior_compiled_bytes_ref": 53149
+  },
+  "bitops_compatibility": {
+    "self_compatible": {
+      "ranges": 3058,
+      "ranges_pct": 61.16,
+      "bytes": 534676,
+      "bytes_pct": 31.6782,
+      "instructions": 141487
+    },
+    "full_closure_compatible": {
+      "ranges": 622,
+      "ranges_pct": 12.44,
+      "bytes": 76827,
+      "bytes_pct": 4.5518,
+      "instructions": 20813
+    },
+    "self_ok_but_callee_blocked": {
+      "ranges": 2436,
+      "bytes": 457849
+    }
+  },
+  "overlap_and_delta_vs_combined": {
+    "self_overlap": {
+      "both": {
+        "ranges": 2826,
+        "bytes": 435271
+      },
+      "prior_only": {
+        "ranges": 0,
+        "bytes": 0
+      },
+      "bitops_only": {
+        "ranges": 232,
+        "bytes": 99405
+      },
+      "neither": {
+        "ranges": 1942,
+        "bytes": 1153159
+      }
+    },
+    "full_overlap": {
+      "both": {
+        "ranges": 458,
+        "bytes": 53805,
+        "insns": 14315
+      },
+      "prior_only": {
+        "ranges": 0,
+        "bytes": 0,
+        "insns": 0
+      },
+      "bitops_only": {
+        "ranges": 164,
+        "bytes": 23022,
+        "insns": 6498
+      },
+      "neither": {
+        "ranges": 4378,
+        "bytes": 1611008,
+        "insns": 377093
+      }
+    },
+    "prior_self_only_refusal_codes": {},
+    "prior_full_only_refusal_codes": {},
+    "incremental_compiled_ranges_vs_455": 164,
+    "incremental_compiled_bytes_vs_53149": 23022
+  },
+  "compile_only_check": {
+    "total_full_candidates": 622,
+    "is_tested_subset": false,
+    "subset_note": "All 622 full-closure candidates recompiled individually (0 carried forward).",
+    "all_tested": {
+      "attempted_ranges": 622,
+      "attempted_bytes": 76827,
+      "attempted_instructions": 20813,
+      "lifted_ok": 619,
+      "lift_failed": 3,
+      "lift_failed_bytes": 656,
+      "lift_fail_codes": {
+        "too_many_args": 3
+      },
+      "compiled_arm64_obj_ok": 619,
+      "compiled_arm64_obj_ok_bytes": 76171,
+      "compiled_arm64_obj_ok_instructions": 20640,
+      "compiled_with_bitops_ranges": 164,
+      "compiled_with_simd_ranges": 233,
+      "arch_verified_arm64_mh_object": 619,
+      "arch_mismatch": 0,
+      "compile_failed": 0,
+      "compile_fail_reasons": {},
+      "manifest_checks": {
+        "zero_embedded_ok": 619,
+        "zero_embedded_fail": 0,
+        "pe_sha256_match_ok": 619,
+        "within_both_budgets_ok": 619
+      }
+    },
+    "prior_458_subset": {
+      "attempted_ranges": 458,
+      "attempted_bytes": 53805,
+      "attempted_instructions": 14315,
+      "lifted_ok": 455,
+      "lift_failed": 3,
+      "lift_failed_bytes": 656,
+      "lift_fail_codes": {
+        "too_many_args": 3
+      },
+      "compiled_arm64_obj_ok": 455,
+      "compiled_arm64_obj_ok_bytes": 53149,
+      "compiled_arm64_obj_ok_instructions": 14142,
+      "compiled_with_bitops_ranges": 0,
+      "compiled_with_simd_ranges": 180,
+      "arch_verified_arm64_mh_object": 455,
+      "arch_mismatch": 0,
+      "compile_failed": 0,
+      "compile_fail_reasons": {},
+      "manifest_checks": {
+        "zero_embedded_ok": 455,
+        "zero_embedded_fail": 0,
+        "pe_sha256_match_ok": 455,
+        "within_both_budgets_ok": 455
+      }
+    },
+    "new_in_bitops_subset": {
+      "attempted_ranges": 164,
+      "attempted_bytes": 23022,
+      "attempted_instructions": 6498,
+      "lifted_ok": 164,
+      "lift_failed": 0,
+      "lift_failed_bytes": 0,
+      "lift_fail_codes": {},
+      "compiled_arm64_obj_ok": 164,
+      "compiled_arm64_obj_ok_bytes": 23022,
+      "compiled_arm64_obj_ok_instructions": 6498,
+      "compiled_with_bitops_ranges": 164,
+      "compiled_with_simd_ranges": 53,
+      "arch_verified_arm64_mh_object": 164,
+      "arch_mismatch": 0,
+      "compile_failed": 0,
+      "compile_fail_reasons": {},
+      "manifest_checks": {
+        "zero_embedded_ok": 164,
+        "zero_embedded_fail": 0,
+        "pe_sha256_match_ok": 164,
+        "within_both_budgets_ok": 164
+      }
+    },
+    "compiled_pct_of_sampled_ranges": 12.38,
+    "compiled_pct_of_sampled_bytes": 4.5129
+  },
+  "bitop_opcode_usage": {
+    "self_accepted": {
+      "andn": 170,
+      "bextr": 166,
+      "bt": 142,
+      "shlx": 26,
+      "shrx": 2,
+      "rorx": 2,
+      "blsr": 1,
+      "tzcnt": 1
+    },
+    "compiled_closure_total": {
+      "bextr": 126,
+      "bt": 108,
+      "andn": 88,
+      "rorx": 20,
+      "shlx": 13,
+      "blsr": 8,
+      "tzcnt": 8,
+      "shrx": 3,
+      "bswap": 3,
+      "popcnt": 2
+    }
+  },
+  "remaining_blockers": {
+    "self_issue_ranges_any_by_code": {
+      "indirect_branch": 864,
+      "unsupported": 657,
+      "code_address": 559,
+      "unsupported_precision": 213,
+      "absolute_address": 210,
+      "stack_abi": 16,
+      "bad_flow": 13,
+      "stack_mismatch": 12,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    },
+    "self_unsupported_family_instances": {
+      "unsup_seg_gs_tls_0x58": 1559,
+      "unsup_lock_atomic": 844,
+      "unsup_simd_vec_other": 318,
+      "unsup_trap_int3_ud2": 123,
+      "unsup_atomic_no_lock": 58,
+      "unsup_bmi_bitmanip": 55,
+      "unsup_fence_pause_prefetch_cache": 49,
+      "unsup_double_shift": 1,
+      "unsup_rep_string": 1
+    },
+    "self_unsupported_family_ranges_any": {
+      "unsup_lock_atomic": 264,
+      "unsup_seg_gs_tls_0x58": 209,
+      "unsup_simd_vec_other": 175,
+      "unsup_trap_int3_ud2": 94,
+      "unsup_bmi_bitmanip": 43,
+      "unsup_fence_pause_prefetch_cache": 39,
+      "unsup_atomic_no_lock": 35,
+      "unsup_double_shift": 1,
+      "unsup_rep_string": 1
+    },
+    "remaining_bitmanip_self_mnemonics": {
+      "mulx": 25,
+      "bzhi": 12,
+      "bts": 8,
+      "btr": 5,
+      "lzcnt": 3,
+      "blsi": 1,
+      "btc": 1
+    },
+    "remaining_other_int_self_mnemonics": {
+      "lock cmpxchg": 449,
+      "lock dec": 208,
+      "lock inc": 127,
+      "xchg": 58,
+      "lock xadd": 24,
+      "lock or": 23,
+      "lock and": 7,
+      "lock btr": 3,
+      "lock add": 3,
+      "shld": 1,
+      "rep stosw": 1
+    },
+    "callee_issue_self_ok_ranges_any_by_code": {
+      "indirect_branch": 2277,
+      "unsupported": 2120,
+      "absolute_address": 1987,
+      "loader_data": 1876,
+      "exception_handler": 1667,
+      "code_address": 862,
+      "unsupported_precision": 528,
+      "loader_reloc": 346,
+      "stack_mismatch": 327,
+      "stack_abi": 222,
+      "bad_flow": 166,
+      "closure_limit": 49,
+      "dynamic_stack": 12,
+      "no_unwind": 2,
+      "stack_access": 1,
+      "chained_unwind": 1,
+      "unknown_data": 1
+    }
+  },
+  "artifacts_policy": {
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_disassembly": false
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "report_kind": "fast_coverage_full_5000_root_validation",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "validation_summary": {
+    "roots_compared": 5000,
+    "roots_exact_match_all_fields": 5000,
+    "roots_with_any_mismatch": 0,
+    "mismatch_counts_by_field": {},
+    "sampled_instruction_delta_fast_minus_ref": 0,
+    "per_root_instruction_delta_sum": 0,
+    "self_issue_code_histograms_identical": true,
+    "all_5000_exact_match": true
+  },
+  "fast_pass_v2_provers_enabled": {
+    "elapsed_seconds": 97.051,
+    "sampled_instructions": 405211,
+    "self_compatible_ranges": 3198,
+    "self_compatible_bytes": 638341,
+    "full_closure_ranges": 673,
+    "full_closure_bytes": 103665,
+    "memoized_functions": 11242,
+    "self_ranges_any_dedup": {
+      "indirect_or_unproven_call_or_switch": 847,
+      "unsupported": 641,
+      "code_address": 521,
+      "absolute_address": 211,
+      "stack_abi": 17,
+      "stack_mismatch": 15,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    },
+    "optimization_counters": {
+      "short_circuit_callee_stops": 2319,
+      "exact_closure_calls": 879,
+      "blocked_roots_skipped_closure": 1802
+    }
+  },
+  "reference_bounded_dispatch_pass": {
+    "source_module": "linked-coverage/check_dispatch_coverage.py (unmodified)",
+    "elapsed_seconds": 438.631,
+    "sampled_instructions": 405211,
+    "self_compatible_ranges": 3198,
+    "self_compatible_bytes": 638341,
+    "full_closure_ranges": 673,
+    "full_closure_bytes": 103665,
+    "memoized_functions": 56465,
+    "self_ranges_any_dedup": {
+      "indirect_or_unproven_call_or_switch": 847,
+      "unsupported": 641,
+      "code_address": 521,
+      "absolute_address": 211,
+      "stack_abi": 17,
+      "stack_mismatch": 15,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    }
+  },
+  "speedup_comparison": {
+    "fast_v2_vs_same_session_ref": 4.52,
+    "fast_v2_vs_prior_442_661s": 4.56,
+    "functions_decoded_reduction_factor": 5.02
+  },
+  "fail_closed_guard_tests": {
+    "rejects_missing_baseline": true,
+    "rejects_bad_sha256": true,
+    "rejects_sample_mismatch": true,
+    "rejects_method_mismatch": true,
+    "rejects_unverified_sample_flag": true,
+    "all_passed": true
+  },
+  "execution_metadata": {
+    "total_elapsed_seconds": 537.525,
+    "max_rss_bytes": 3334586368,
+    "max_rss_mib": 3180.11,
+    "threads": 1
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "linked_or_executed": false,
+    "retained_addresses_or_per_range_details": false,
+    "retained_title_code_or_bytes": false
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

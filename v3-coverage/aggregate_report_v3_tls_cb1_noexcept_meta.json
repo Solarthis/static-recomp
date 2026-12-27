@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "report_kind": "registry_v3_tls_callback1_eh4_noexcept_metadata_recheck",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "guarantees": {
+    "scope": "first_required_tls_callback_metadata_only",
+    "metadata_only": true,
+    "program_instantiated": false,
+    "instruction_decoding_performed": false,
+    "downstream_closure_analyzed": false,
+    "full_scan_performed": false,
+    "code_generation_performed": false,
+    "compilation_performed": false,
+    "linking_performed": false,
+    "execution_performed": false,
+    "bypass_or_relaxed_assumptions": false,
+    "previous_reports_preserved": [
+      "aggregate_report_v3_tls_callbacks.json",
+      "aggregate_report_v3_tls_reassess.json",
+      "aggregate_report_v3_tls_cb1_eh4.json"
+    ]
+  },
+  "validation_scope": {
+    "eh4_model_api_version": "1.0",
+    "authentic_msvc_tested": false,
+    "model_validation_status": "synthetic_only_original_fixture"
+  },
+  "verdict_distinction": {
+    "default_noexcept_off_metadata_accepted": false,
+    "opt_in_noexcept_on_metadata_accepted": true,
+    "actual_direct_compatibility_checked": false,
+    "actual_closure_compatibility_checked": false,
+    "validated_authentic_msvc_behavior": false
+  },
+  "results": {
+    "default_eh4_noexcept_off": {
+      "eh4_model": true,
+      "eh4_noexcept": false,
+      "in_pdata": true,
+      "aligned_16": false,
+      "unwind_flags": 3,
+      "has_handler": true,
+      "handler_kind": "cxx_frame_handler4",
+      "metadata_accepted": false,
+      "metadata_refusal_kind": "eh_unsupported",
+      "metadata_refusal_category": "fh4_noexcept_flag"
+    },
+    "opt_in_eh4_noexcept_on": {
+      "eh4_model": true,
+      "eh4_noexcept": true,
+      "in_pdata": true,
+      "aligned_16": false,
+      "unwind_flags": 3,
+      "has_handler": true,
+      "handler_kind": "cxx_frame_handler4",
+      "header_anon": {
+        "readable": true,
+        "ip_map_disp_is_zero": false,
+        "is_catch": false,
+        "is_separated": false,
+        "has_bbt": false,
+        "has_unwind_map": false,
+        "has_try_block_map": false,
+        "is_ehs": true,
+        "is_noexcept": true,
+        "has_reserved_bit": false
+      },
+      "metadata_accepted": true,
+      "metadata_refusal_kind": null,
+      "metadata_refusal_category": null,
+      "format": "fh4",
+      "is_noexcept": true,
+      "frame_depth_bytes": 40,
+      "has_frame_register": false,
+      "unwind_state_count": 0,
+      "cleanup_funclet_count": 0,
+      "ip_map_entry_count": 1,
+      "ip_map_all_states_minus_one": true
+    }
+  },
+  "execution_metadata": {
+    "total_elapsed_seconds": 0.721,
+    "max_rss_mib": 270.88,
+    "threads": 1
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

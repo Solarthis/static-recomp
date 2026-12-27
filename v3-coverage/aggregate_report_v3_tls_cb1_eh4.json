@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "report_kind": "registry_v3_tls_callback1_eh4_reassessment",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "guarantees": {
+    "scope": "first_required_tls_callback_only",
+    "strict_defaults_preserved": true,
+    "handlers_skipped_or_weakened": false,
+    "code_generation_performed": false,
+    "linking_performed": false,
+    "execution_performed": false,
+    "previous_reports_preserved": [
+      "aggregate_report_v3_tls_callbacks.json",
+      "aggregate_report_v3_tls_reassess.json"
+    ]
+  },
+  "validation_scope": {
+    "eh4_model_api_version": "1.0",
+    "authentic_msvc_tested": false,
+    "model_validation_status": "synthetic_only_original_fixture",
+    "note": "eh4-model was verified strictly against original synthetic FH4 metadata on macOS ARM64; no authentic MSVC-emitted FH4 binary runtime behavior has been validated."
+  },
+  "verdict_distinction": {
+    "default_eh4_off_metadata_accepted": false,
+    "default_eh4_off_direct_compatible": false,
+    "eh4_on_metadata_accepted": false,
+    "eh4_on_direct_compatible": false,
+    "eh4_on_full_closure_compatible": false,
+    "validated_authentic_msvc_behavior": false
+  },
+  "configurations": {
+    "default_eh4_off": {
+      "configuration": "default_eh4_off",
+      "options": {
+        "enable_tls": true,
+        "allow_callbacks_deferred": false,
+        "dynamic_calls": false,
+        "trap_insns": true,
+        "allow_eh_no_unwind": false,
+        "chained_unwind": true,
+        "noop_hints": false,
+        "eh_model": true,
+        "eh4_model": false,
+        "rules": null
+      },
+      "metadata": {
+        "in_pdata": true,
+        "aligned_16": false,
+        "unwind_flags": 3,
+        "has_handler": true,
+        "handler_kind": "cxx_frame_handler4",
+        "metadata_accepted": false,
+        "metadata_refusal_kind": "eh_unsupported",
+        "metadata_refusal_category": "unsupported_handler_kind"
+      },
+      "direct": {
+        "status": "refused",
+        "compatible_alone": false,
+        "instruction_count": 0,
+        "stack_reach_bytes": 8,
+        "callback_reach_limit_bytes": 40,
+        "exceeds_callback_reach_limit": false,
+        "direct_target_count": 0,
+        "cleanup_funclet_count": 0,
+        "indirect_call_sites": 0,
+        "indirect_tail_sites": 0,
+        "switch_sites": 0,
+        "issue_counts_by_code": {
+          "eh_unsupported": 1
+        },
+        "eh_refusal_categories": {
+          "unsupported_handler_kind": 1
+        },
+        "unsupported_non_seg_mnemonics": {},
+        "unsupported_seg_labels": {}
+      },
+      "downstream": {
+        "bounded_max_graph_nodes": 2048,
+        "over_graph_node_limit": false,
+        "over_total_node_cap": false,
+        "nodes_visited_excluding_self": 0,
+        "max_depth_reached": 0,
+        "cycles_encountered": 0,
+        "unit_ok_count": 0,
+        "refused_unit_count": 0,
+        "supported_import_count": 0,
+        "unsupported_import_count": 0,
+        "impossible_target_count": 0,
+        "fh4_functions_seen": 0,
+        "fh3_functions_seen": 0,
+        "cleanup_funclets_encountered": 0,
+        "refused_unique_nodes_by_issue_code": {},
+        "issue_occurrences_by_code": {},
+        "eh_refusal_categories": {},
+        "unsupported_non_seg_mnemonics_top20": {},
+        "unsupported_seg_labels": {}
+      },
+      "strict_closure_compatible": false,
+      "elapsed_seconds": 0.911
+    },
+    "opt_in_eh4_model_on": {
+      "configuration": "opt_in_eh4_model_on",
+      "options": {
+        "enable_tls": true,
+        "allow_callbacks_deferred": false,
+        "dynamic_calls": false,
+        "trap_insns": true,
+        "allow_eh_no_unwind": false,
+        "chained_unwind": true,
+        "noop_hints": false,
+        "eh_model": true,
+        "eh4_model": true,
+        "rules": null
+      },
+      "metadata": {
+        "in_pdata": true,
+        "aligned_16": false,
+        "unwind_flags": 3,
+        "has_handler": true,
+        "handler_kind": "cxx_frame_handler4",
+        "fh4_header_flags_anon": {
+          "header_readable": true,
+          "is_catch": false,
+          "is_separated": false,
+          "has_bbt": false,
+          "has_unwind_map": false,
+          "has_try_block_map": false,
+          "is_ehs": true,
+          "is_noexcept": true,
+          "has_reserved_bit": false
+        },
+        "metadata_accepted": false,
+        "metadata_refusal_kind": "eh_unsupported",
+        "metadata_refusal_category": "fh4_noexcept_flag"
+      },
+      "direct": {
+        "status": "refused",
+        "compatible_alone": false,
+        "instruction_count": 0,
+        "stack_reach_bytes": 8,
+        "callback_reach_limit_bytes": 40,
+        "exceeds_callback_reach_limit": false,
+        "direct_target_count": 0,
+        "cleanup_funclet_count": 0,
+        "indirect_call_sites": 0,
+        "indirect_tail_sites": 0,
+        "switch_sites": 0,
+        "issue_counts_by_code": {
+          "eh_unsupported": 1
+        },
+        "eh_refusal_categories": {
+          "fh4_noexcept_flag": 1
+        },
+        "unsupported_non_seg_mnemonics": {},
+        "unsupported_seg_labels": {}
+      },
+      "downstream": {
+        "bounded_max_graph_nodes": 2048,
+        "over_graph_node_limit": false,
+        "over_total_node_cap": false,
+        "nodes_visited_excluding_self": 0,
+        "max_depth_reached": 0,
+        "cycles_encountered": 0,
+        "unit_ok_count": 0,
+        "refused_unit_count": 0,
+        "supported_import_count": 0,
+        "unsupported_import_count": 0,
+        "impossible_target_count": 0,
+        "fh4_functions_seen": 0,
+        "fh3_functions_seen": 0,
+        "cleanup_funclets_encountered": 0,
+        "refused_unique_nodes_by_issue_code": {},
+        "issue_occurrences_by_code": {},
+        "eh_refusal_categories": {},
+        "unsupported_non_seg_mnemonics_top20": {},
+        "unsupported_seg_labels": {}
+      },
+      "strict_closure_compatible": false,
+      "elapsed_seconds": 1.389
+    }
+  },
+  "execution_metadata": {
+    "total_elapsed_seconds": 2.688,
+    "max_rss_mib": 397.03,
+    "threads": 1
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "report_kind": "sole_unsupported_anonymous_mnemonic_census",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "baseline_complete_static_ranges": 843,
+  "sole_unsupported_summary": {
+    "total_roots": 171,
+    "total_bytes": 58385,
+    "at_externally_callable_root": 85,
+    "at_internal_dependencies_only": 86
+  },
+  "base_mnemonic_any_roots_top30": {
+    "int3": 94,
+    "pause": 74,
+    "lzcnt": 6,
+    "shld": 3,
+    "lock btr": 3,
+    "vmovntps": 2,
+    "blsi": 1,
+    "adox": 1,
+    "adcx": 1,
+    "pext": 1,
+    "btc": 1,
+    "rep stosw": 1
+  },
+  "base_mnemonic_sole_blocker_roots_top30": {
+    "int3": 80,
+    "pause": 60,
+    "lzcnt": 5,
+    "shld": 3,
+    "lock btr": 3,
+    "vmovntps": 2,
+    "btc": 1,
+    "rep stosw": 1
+  },
+  "base_mnemonic_sole_blocker_bytes_top30": {
+    "int3": 24010,
+    "pause": 24478,
+    "lzcnt": 1284,
+    "shld": 4039,
+    "lock btr": 613,
+    "vmovntps": 668,
+    "btc": 388,
+    "rep stosw": 776
+  },
+  "width_tagged_mnemonic_sole_roots_top30": {
+    "int3": 80,
+    "pause": 60,
+    "lzcnt": 5,
+    "shld": 3,
+    "lock btr": 3,
+    "vmovntps_256": 2,
+    "btc": 1,
+    "rep stosw": 1
+  },
+  "mnemonic_set_combinations_top25": [
+    {
+      "set": "int3",
+      "roots": 80,
+      "bytes": 24010
+    },
+    {
+      "set": "pause",
+      "roots": 60,
+      "bytes": 24478
+    },
+    {
+      "set": "int3 + pause",
+      "roots": 14,
+      "bytes": 1983
+    },
+    {
+      "set": "lzcnt",
+      "roots": 5,
+      "bytes": 1284
+    },
+    {
+      "set": "shld",
+      "roots": 3,
+      "bytes": 4039
+    },
+    {
+      "set": "lock btr",
+      "roots": 3,
+      "bytes": 613
+    },
+    {
+      "set": "vmovntps_256",
+      "roots": 2,
+      "bytes": 668
+    },
+    {
+      "set": "blsi + lzcnt",
+      "roots": 1,
+      "bytes": 45
+    },
+    {
+      "set": "adcx + adox + pext",
+      "roots": 1,
+      "bytes": 101
+    },
+    {
+      "set": "btc",
+      "roots": 1,
+      "bytes": 388
+    },
+    {
+      "set": "rep stosw",
+      "roots": 1,
+      "bytes": 776
+    }
+  ],
+  "execution_metadata": {
+    "elapsed_seconds": 166.589,
+    "max_rss_mib": 2815.94,
+    "threads": 1
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "report_kind": "registry_v2_strict_deferred_and_conditional_coverage",
+  "metric_separation_warning": "Three STRICTLY SEPARATE metrics \u2014 NEVER sum across categories: (1) Strict Tier 1c (dynamic_calls=False, enable_tls=False, linkable), (2) Analysis-Only Deferred-TLS Tier 2b (dynamic_calls=False, enable_tls=True, allow_callbacks_deferred=True, non-linkable), (3) Conditional Dynamic-Dispatch (dynamic_calls=True, NEVER_SUM_WITH_STRICT, no registry formed/linked).",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835
+  },
+  "target_tls_directory_summary": {
+    "has_tls_directory": true,
+    "tls_raw_size_bytes": 5248,
+    "tls_zero_fill_bytes": 0,
+    "tls_total_size_bytes": 5248,
+    "tls_callback_count": 2
+  },
+  "strict_tier1c_non_tls": {
+    "dynamic_calls": false,
+    "enable_tls": false,
+    "deferred_callbacks": 0,
+    "linkable_strict_semantics": true,
+    "ref_tier1b_complete": 870,
+    "matches_870": true,
+    "tier1c_self_compatible_ranges": 3665,
+    "tier1c_self_compatible_bytes": 839985,
+    "tier1c_complete_static_ranges": 870,
+    "tier1c_complete_static_bytes": 194695,
+    "tier1c_complete_static_pct_of_sample": 17.4,
+    "delta_vs_baseline_843": 27,
+    "self_diff_vs_tier1b_870": {
+      "ref_ranges": 3664,
+      "ref_bytes": 839209,
+      "tgt_ranges": 3665,
+      "tgt_bytes": 839985,
+      "gained_ranges": 1,
+      "gained_bytes": 776,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "complete_diff_vs_tier1b_870": {
+      "ref_ranges": 870,
+      "ref_bytes": 194695,
+      "tgt_ranges": 870,
+      "tgt_bytes": 194695,
+      "gained_ranges": 0,
+      "gained_bytes": 0,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "gained_compile_verification_vs_870": {
+      "status": "completed_all",
+      "total_gained_roots": 0,
+      "gained_roots_attempted": 0,
+      "gained_unique_units_attempted": 0,
+      "gained_non_pdata_leaf_units_in_selection": 0,
+      "emit_failed_units": 0,
+      "compile_failed_units": 0,
+      "gained_verified_compiled_roots": 0,
+      "gained_compile_failed_roots": 0,
+      "gained_unattempted_roots": 0,
+      "budget_truncated": false,
+      "missing_expected_defined_symbols": 0,
+      "new_mnemonics_in_gained_roots": {},
+      "batch_stats": {
+        "batches_compiled": 0,
+        "batches_arm64_ok": 0,
+        "batch_arch_mismatch": 0,
+        "batch_foreign_defined_syms": 0,
+        "batch_foreign_undef_syms": 0,
+        "batch_allowed_ext_undef_syms": 0,
+        "batch_foreign_syms": 0
+      },
+      "compile_seconds": 0.0
+    },
+    "remaining_blocker_census": {
+      "total_refused_roots": 4130,
+      "total_unique_refused_nodes": 4660,
+      "single_blocker_code_only_roots": {
+        "indirect_or_unproven_call_or_switch": 1146,
+        "code_address": 228,
+        "unsupported": 94,
+        "stack_mismatch": 27,
+        "stack_abi": 25,
+        "unknown_import": 19,
+        "exception_handler": 11,
+        "chained_unwind": 9,
+        "loader_reloc": 4,
+        "bad_flow": 2,
+        "no_unwind": 1,
+        "absolute_address": 1
+      },
+      "pair_blocker_codes_only_roots_top12": {
+        "absolute_address + unsupported": 789,
+        "indirect_or_unproven_call_or_switch + unsupported": 35,
+        "code_address + indirect_or_unproven_call_or_switch": 20,
+        "indirect_or_unproven_call_or_switch + loader_reloc": 9,
+        "bad_flow + unsupported": 9,
+        "indirect_or_unproven_call_or_switch + stack_mismatch": 7,
+        "indirect_or_unproven_call_or_switch + unknown_import": 5,
+        "indirect_or_unproven_call_or_switch + stack_abi": 3,
+        "loader_reloc + unknown_import": 2,
+        "code_address + loader_reloc": 1,
+        "no_unwind + unsupported": 1,
+        "code_address + unsupported": 1
+      },
+      "segment_or_tls_unsupported_unique_nodes": {
+        "gs_tls_slot_array_58": 917
+      },
+      "non_segment_unsupported_top20_by_fanin": [
+        {
+          "mnemonic": "int3",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 403,
+          "blocked_root_fanin": 2331,
+          "sole_blocker_roots": 94
+        },
+        {
+          "mnemonic": "cpuid",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 4,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "clzero",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        }
+      ],
+      "code_address_breakdown": {
+        "unique_refused_nodes": 359,
+        "blocked_root_fanin": 494,
+        "sole_blocker_roots": 228,
+        "reasons_by_unique_nodes": {
+          "leaf_rejected_body_issue": 294,
+          "leaf_rejected_enclosing_label": 46,
+          "leaf_rejected_no_leading_padding": 25,
+          "leaf_rejected_other": 3
+        },
+        "reasons_by_fanin": {
+          "leaf_rejected_body_issue": 382,
+          "leaf_rejected_enclosing_label": 79,
+          "leaf_rejected_no_leading_padding": 39,
+          "leaf_rejected_other": 3
+        }
+      },
+      "no_dynamic_call_breakdown": {
+        "unique_refused_nodes": 0,
+        "blocked_root_fanin": 0,
+        "sole_blocker_roots": 0,
+        "reasons_by_unique_nodes": {},
+        "reasons_by_fanin": {}
+      },
+      "dynamic_control_flow_breakdown": {
+        "unproven_switch_unique_nodes": 402,
+        "unproven_switch_fanin": 1497,
+        "unproven_call_unique_nodes": 2669,
+        "unproven_call_fanin": 6657,
+        "indirect_branch_unique_nodes": 2964,
+        "indirect_branch_fanin": 7866,
+        "dynamic_sole_blocker_roots": 1146,
+        "unproven_switch_reasons_by_unique_nodes": {
+          "unbounded_index_range": 302,
+          "switch_unproven_other": 103
+        }
+      },
+      "stack_and_import_breakdown": {
+        "stack_mismatch_unique_nodes": 68,
+        "stack_mismatch_fanin": 156,
+        "stack_mismatch_sole_blocker_roots": 27,
+        "stack_mismatch_reasons_by_unique_nodes": {
+          "nonzero_stack_depth_at_ret": 64,
+          "other_stack_mismatch": 4
+        },
+        "stack_abi_unique_nodes": 82,
+        "stack_abi_fanin": 160,
+        "stack_abi_sole_blocker_roots": 25,
+        "stack_abi_reasons_by_unique_nodes": {
+          "call_stack_misaligned": 82
+        },
+        "unknown_import_unique_slots": 0,
+        "unknown_import_fanin": 0,
+        "unknown_import_sole_blocker_roots": 19
+      }
+    }
+  },
+  "deferred_tls_tier2b_analysis_only": {
+    "dynamic_calls": false,
+    "enable_tls": true,
+    "allow_callbacks_deferred": true,
+    "analysis_only": true,
+    "linkable": false,
+    "deferred_callback_count": 2,
+    "ref_tier2_complete": 879,
+    "matches_879": true,
+    "tier2b_self_compatible_ranges": 3826,
+    "tier2b_self_compatible_bytes": 993396,
+    "tier2b_complete_static_ranges_analysis_only": 879,
+    "tier2b_complete_static_bytes_analysis_only": 195388,
+    "tier2b_complete_static_pct_of_sample_analysis_only": 17.58,
+    "self_diff_vs_tier2_879": {
+      "ref_ranges": 3825,
+      "ref_bytes": 992620,
+      "tgt_ranges": 3826,
+      "tgt_bytes": 993396,
+      "gained_ranges": 1,
+      "gained_bytes": 776,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "complete_diff_vs_tier2_879": {
+      "ref_ranges": 879,
+      "ref_bytes": 195388,
+      "tgt_ranges": 879,
+      "tgt_bytes": 195388,
+      "gained_ranges": 0,
+      "gained_bytes": 0,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "gained_compile_verification_vs_879": {
+      "status": "completed_all",
+      "total_gained_roots": 0,
+      "gained_roots_attempted": 0,
+      "gained_unique_units_attempted": 0,
+      "gained_non_pdata_leaf_units_in_selection": 0,
+      "emit_failed_units": 0,
+      "compile_failed_units": 0,
+      "gained_verified_compiled_roots": 0,
+      "gained_compile_failed_roots": 0,
+      "gained_unattempted_roots": 0,
+      "budget_truncated": false,
+      "missing_expected_defined_symbols": 0,
+      "new_mnemonics_in_gained_roots": {},
+      "batch_stats": {
+        "batches_compiled": 0,
+        "batches_arm64_ok": 0,
+        "batch_arch_mismatch": 0,
+        "batch_foreign_defined_syms": 0,
+        "batch_foreign_undef_syms": 0,
+        "batch_allowed_ext_undef_syms": 0,
+        "batch_foreign_syms": 0
+      },
+      "compile_seconds": 0.0
+    },
+    "remaining_blocker_census": {
+      "total_refused_roots": 4121,
+      "total_unique_refused_nodes": 4363,
+      "single_blocker_code_only_roots": {
+        "indirect_or_unproven_call_or_switch": 1251,
+        "code_address": 229,
+        "unsupported": 111,
+        "exception_handler": 91,
+        "stack_mismatch": 30,
+        "stack_abi": 28,
+        "unknown_import": 19,
+        "chained_unwind": 9,
+        "loader_reloc": 5,
+        "bad_flow": 2,
+        "no_unwind": 1,
+        "absolute_address": 1
+      },
+      "pair_blocker_codes_only_roots_top12": {
+        "indirect_or_unproven_call_or_switch + unsupported": 274,
+        "indirect_or_unproven_call_or_switch + unknown_import": 41,
+        "code_address + indirect_or_unproven_call_or_switch": 27,
+        "exception_handler + indirect_or_unproven_call_or_switch": 24,
+        "exception_handler + unsupported": 18,
+        "indirect_or_unproven_call_or_switch + loader_reloc": 15,
+        "bad_flow + unsupported": 12,
+        "indirect_or_unproven_call_or_switch + stack_mismatch": 8,
+        "exception_handler + stack_mismatch": 3,
+        "indirect_or_unproven_call_or_switch + stack_abi": 3,
+        "loader_reloc + unknown_import": 2,
+        "code_address + loader_reloc": 1
+      },
+      "segment_or_tls_unsupported_unique_nodes": {},
+      "non_segment_unsupported_top20_by_fanin": [
+        {
+          "mnemonic": "int3",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 473,
+          "blocked_root_fanin": 5478,
+          "sole_blocker_roots": 111
+        },
+        {
+          "mnemonic": "cpuid",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 4,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "clzero",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "clwb",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        }
+      ],
+      "code_address_breakdown": {
+        "unique_refused_nodes": 369,
+        "blocked_root_fanin": 725,
+        "sole_blocker_roots": 229,
+        "reasons_by_unique_nodes": {
+          "leaf_rejected_body_issue": 301,
+          "leaf_rejected_enclosing_label": 49,
+          "leaf_rejected_no_leading_padding": 25,
+          "leaf_rejected_other": 3
+        },
+        "reasons_by_fanin": {
+          "leaf_rejected_body_issue": 466,
+          "leaf_rejected_enclosing_label": 199,
+          "leaf_rejected_no_leading_padding": 66,
+          "leaf_rejected_other": 3
+        }
+      },
+      "no_dynamic_call_breakdown": {
+        "unique_refused_nodes": 0,
+        "blocked_root_fanin": 0,
+        "sole_blocker_roots": 0,
+        "reasons_by_unique_nodes": {},
+        "reasons_by_fanin": {}
+      },
+      "dynamic_control_flow_breakdown": {
+        "unproven_switch_unique_nodes": 455,
+        "unproven_switch_fanin": 6621,
+        "unproven_call_unique_nodes": 2974,
+        "unproven_call_fanin": 12495,
+        "indirect_branch_unique_nodes": 3296,
+        "indirect_branch_fanin": 17770,
+        "dynamic_sole_blocker_roots": 1251,
+        "unproven_switch_reasons_by_unique_nodes": {
+          "unbounded_index_range": 325,
+          "switch_unproven_other": 134
+        }
+      },
+      "stack_and_import_breakdown": {
+        "stack_mismatch_unique_nodes": 85,
+        "stack_mismatch_fanin": 258,
+        "stack_mismatch_sole_blocker_roots": 30,
+        "stack_mismatch_reasons_by_unique_nodes": {
+          "nonzero_stack_depth_at_ret": 81,
+          "other_stack_mismatch": 4
+        },
+        "stack_abi_unique_nodes": 95,
+        "stack_abi_fanin": 218,
+        "stack_abi_sole_blocker_roots": 28,
+        "stack_abi_reasons_by_unique_nodes": {
+          "call_stack_misaligned": 95
+        },
+        "unknown_import_unique_slots": 0,
+        "unknown_import_fanin": 0,
+        "unknown_import_sole_blocker_roots": 19
+      }
+    }
+  },
+  "conditional_dynamic_dispatch_NEVER_SUM_WITH_STRICT": {
+    "conditional_dynamic_calls": true,
+    "registry_formed": false,
+    "linkable": false,
+    "note": "Single-unit and dependency-graph analysis with dynamic_calls=True (registry dispatch treated as settled conditional target). Forms NO registry and makes NO linking or execution claims.",
+    "non_tls_dynamic": {
+      "enable_tls": false,
+      "self_compatible_ranges": 4377,
+      "self_compatible_bytes": 1165596,
+      "self_compatible_pct_of_sample": 87.54,
+      "self_dispatching_units": 710,
+      "self_dynamic_call_sites": 1603,
+      "self_dynamic_jump_sites": 73,
+      "complete_conditional_graph_ranges": 1356,
+      "complete_conditional_graph_bytes": 302023,
+      "complete_conditional_graph_pct_of_sample": 27.12,
+      "complete_dispatching_roots": 484,
+      "over_cap_roots": 5,
+      "diff_vs_strict_tier1c": {
+        "ref_ranges": 870,
+        "ref_bytes": 194695,
+        "tgt_ranges": 1356,
+        "tgt_bytes": 302023,
+        "gained_ranges": 486,
+        "gained_bytes": 107328,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "gained_compile_verification_vs_tier1c": {
+        "status": "completed_subsample",
+        "total_gained_roots": 486,
+        "gained_roots_attempted": 200,
+        "gained_unique_units_attempted": 986,
+        "gained_non_pdata_leaf_units_in_selection": 316,
+        "emit_failed_units": 0,
+        "compile_failed_units": 0,
+        "gained_verified_compiled_roots": 200,
+        "gained_compile_failed_roots": 0,
+        "gained_unattempted_roots": 0,
+        "budget_truncated": true,
+        "missing_expected_defined_symbols": 0,
+        "new_mnemonics_in_gained_roots": {
+          "prefetcht1": 2
+        },
+        "batch_stats": {
+          "batches_compiled": 16,
+          "batches_arm64_ok": 16,
+          "batch_arch_mismatch": 0,
+          "batch_foreign_defined_syms": 0,
+          "batch_foreign_undef_syms": 0,
+          "batch_allowed_ext_undef_syms": 0,
+          "batch_foreign_syms": 0
+        },
+        "compile_seconds": 11.37
+      },
+      "remaining_blocker_census": {
+        "total_refused_roots": 3639,
+        "total_unique_refused_nodes": 2915,
+        "single_blocker_code_only_roots": {
+          "code_address": 265,
+          "unsupported": 139,
+          "stack_mismatch": 40,
+          "stack_abi": 39,
+          "unknown_import": 26,
+          "exception_handler": 11,
+          "chained_unwind": 9,
+          "bad_flow": 2,
+          "stack_access": 1,
+          "no_unwind": 1,
+          "absolute_address": 1,
+          "dynamic_stack": 1
+        },
+        "pair_blocker_codes_only_roots_top12": {
+          "absolute_address + unsupported": 2085,
+          "indirect_or_unproven_call_or_switch + no_dynamic_call": 34,
+          "bad_flow + unsupported": 16,
+          "code_address + unsupported": 3,
+          "loader_data + unknown_import": 2,
+          "code_address + stack_mismatch": 1,
+          "no_unwind + unsupported": 1,
+          "exception_handler + unsupported": 1,
+          "code_address + unknown_import": 1,
+          "bad_flow + exception_handler": 1,
+          "unknown_import + unsupported": 1
+        },
+        "segment_or_tls_unsupported_unique_nodes": {
+          "gs_tls_slot_array_58": 1253
+        },
+        "non_segment_unsupported_top20_by_fanin": [
+          {
+            "mnemonic": "int3",
+            "category": "system_or_hint",
+            "unique_refused_nodes": 577,
+            "blocked_root_fanin": 4954,
+            "sole_blocker_roots": 138
+          },
+          {
+            "mnemonic": "aesenclast",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 116,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "aesenc",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 116,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vpclmulqdq",
+            "category": "simd_vector",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 116,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vaesenc",
+            "category": "simd_vector",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 116,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vaesenclast",
+            "category": "simd_vector",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 116,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "aesdec",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 58,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "aesdeclast",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 58,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "pclmulqdq",
+            "category": "simd_vector",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 58,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "cpuid",
+            "category": "system_or_hint",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 33,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vaesimc",
+            "category": "simd_vector",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 29,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "insertq",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 3,
+            "blocked_root_fanin": 23,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "clwb",
+            "category": "system_or_hint",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 6,
+            "sole_blocker_roots": 1
+          },
+          {
+            "mnemonic": "clzero",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 1,
+            "sole_blocker_roots": 0
+          }
+        ],
+        "code_address_breakdown": {
+          "unique_refused_nodes": 421,
+          "blocked_root_fanin": 1007,
+          "sole_blocker_roots": 265,
+          "reasons_by_unique_nodes": {
+            "leaf_rejected_body_issue": 341,
+            "leaf_rejected_enclosing_label": 53,
+            "leaf_rejected_no_leading_padding": 33,
+            "leaf_rejected_other": 4
+          },
+          "reasons_by_fanin": {
+            "leaf_rejected_body_issue": 664,
+            "leaf_rejected_enclosing_label": 260,
+            "leaf_rejected_no_leading_padding": 82,
+            "leaf_rejected_other": 15
+          }
+        },
+        "no_dynamic_call_breakdown": {
+          "unique_refused_nodes": 205,
+          "blocked_root_fanin": 1158,
+          "sole_blocker_roots": 0,
+          "reasons_by_unique_nodes": {
+            "tail_jmp_uncovered_bytes": 202,
+            "site_problem_other": 3
+          },
+          "reasons_by_fanin": {
+            "tail_jmp_uncovered_bytes": 1155,
+            "site_problem_other": 3
+          }
+        },
+        "dynamic_control_flow_breakdown": {
+          "unproven_switch_unique_nodes": 202,
+          "unproven_switch_fanin": 1155,
+          "unproven_call_unique_nodes": 3,
+          "unproven_call_fanin": 3,
+          "indirect_branch_unique_nodes": 205,
+          "indirect_branch_fanin": 1158,
+          "dynamic_sole_blocker_roots": 0,
+          "unproven_switch_reasons_by_unique_nodes": {
+            "unbounded_index_range": 168,
+            "switch_unproven_other": 34
+          }
+        },
+        "stack_and_import_breakdown": {
+          "stack_mismatch_unique_nodes": 145,
+          "stack_mismatch_fanin": 1067,
+          "stack_mismatch_sole_blocker_roots": 40,
+          "stack_mismatch_reasons_by_unique_nodes": {
+            "nonzero_stack_depth_at_ret": 129,
+            "other_stack_mismatch": 16
+          },
+          "stack_abi_unique_nodes": 144,
+          "stack_abi_fanin": 1080,
+          "stack_abi_sole_blocker_roots": 39,
+          "stack_abi_reasons_by_unique_nodes": {
+            "call_stack_misaligned": 144
+          },
+          "unknown_import_unique_slots": 0,
+          "unknown_import_fanin": 0,
+          "unknown_import_sole_blocker_roots": 26
+        }
+      }
+    },
+    "deferred_tls_dynamic_analysis_only": {
+      "enable_tls": true,
+      "allow_callbacks_deferred": true,
+      "analysis_only": true,
+      "self_compatible_ranges": 4564,
+      "self_compatible_bytes": 1369656,
+      "self_compatible_pct_of_sample": 91.28,
+      "self_dispatching_units": 735,
+      "self_dynamic_call_sites": 1666,
+      "self_dynamic_jump_sites": 75,
+      "complete_conditional_graph_ranges": 1379,
+      "complete_conditional_graph_bytes": 304201,
+      "complete_conditional_graph_pct_of_sample": 27.58,
+      "complete_dispatching_roots": 498,
+      "over_cap_roots": 79,
+      "diff_vs_deferred_tier2b": {
+        "ref_ranges": 879,
+        "ref_bytes": 195388,
+        "tgt_ranges": 1379,
+        "tgt_bytes": 304201,
+        "gained_ranges": 500,
+        "gained_bytes": 108813,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "gained_compile_verification_vs_tier2b": {
+        "status": "completed_subsample",
+        "total_gained_roots": 500,
+        "gained_roots_attempted": 200,
+        "gained_unique_units_attempted": 1061,
+        "gained_non_pdata_leaf_units_in_selection": 362,
+        "emit_failed_units": 0,
+        "compile_failed_units": 0,
+        "gained_verified_compiled_roots": 200,
+        "gained_compile_failed_roots": 0,
+        "gained_unattempted_roots": 0,
+        "budget_truncated": true,
+        "missing_expected_defined_symbols": 0,
+        "new_mnemonics_in_gained_roots": {
+          "prefetcht1": 2
+        },
+        "batch_stats": {
+          "batches_compiled": 17,
+          "batches_arm64_ok": 17,
+          "batch_arch_mismatch": 0,
+          "batch_foreign_defined_syms": 0,
+          "batch_foreign_undef_syms": 0,
+          "batch_allowed_ext_undef_syms": 0,
+          "batch_foreign_syms": 0
+        },
+        "compile_seconds": 15.765
+      },
+      "remaining_blocker_census": {
+        "total_refused_roots": 3542,
+        "total_unique_refused_nodes": 1782,
+        "single_blocker_code_only_roots": {
+          "unsupported": 408,
+          "code_address": 273,
+          "exception_handler": 106,
+          "stack_mismatch": 46,
+          "stack_abi": 43,
+          "unknown_import": 27,
+          "chained_unwind": 9,
+          "bad_flow": 2,
+          "stack_access": 1,
+          "no_unwind": 1,
+          "absolute_address": 1,
+          "dynamic_stack": 1
+        },
+        "pair_blocker_codes_only_roots_top12": {
+          "exception_handler + unsupported": 625,
+          "indirect_or_unproven_call_or_switch + no_dynamic_call": 36,
+          "bad_flow + unsupported": 20,
+          "code_address + unsupported": 6,
+          "loader_data + unknown_import": 3,
+          "exception_handler + stack_abi": 3,
+          "exception_handler + stack_mismatch": 3,
+          "code_address + exception_handler": 3,
+          "stack_abi + unsupported": 2,
+          "stack_mismatch + unsupported": 1,
+          "stack_abi + stack_mismatch": 1,
+          "code_address + stack_mismatch": 1
+        },
+        "segment_or_tls_unsupported_unique_nodes": {},
+        "non_segment_unsupported_top20_by_fanin": [
+          {
+            "mnemonic": "int3",
+            "category": "system_or_hint",
+            "unique_refused_nodes": 606,
+            "blocked_root_fanin": 9177,
+            "sole_blocker_roots": 407
+          },
+          {
+            "mnemonic": "aesenclast",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 708,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "aesenc",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 708,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vpclmulqdq",
+            "category": "simd_vector",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 708,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vaesenc",
+            "category": "simd_vector",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 708,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vaesenclast",
+            "category": "simd_vector",
+            "unique_refused_nodes": 4,
+            "blocked_root_fanin": 708,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "aesdec",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 354,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "aesdeclast",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 354,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "pclmulqdq",
+            "category": "simd_vector",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 354,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "cpuid",
+            "category": "system_or_hint",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 181,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "vaesimc",
+            "category": "simd_vector",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 177,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "mwaitx",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 39,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "monitorx",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 39,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "clzero",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 1,
+            "blocked_root_fanin": 38,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "insertq",
+            "category": "integer_or_other",
+            "unique_refused_nodes": 3,
+            "blocked_root_fanin": 21,
+            "sole_blocker_roots": 0
+          },
+          {
+            "mnemonic": "clwb",
+            "category": "system_or_hint",
+            "unique_refused_nodes": 2,
+            "blocked_root_fanin": 15,
+            "sole_blocker_roots": 1
+          }
+        ],
+        "code_address_breakdown": {
+          "unique_refused_nodes": 433,
+          "blocked_root_fanin": 1611,
+          "sole_blocker_roots": 273,
+          "reasons_by_unique_nodes": {
+            "leaf_rejected_body_issue": 350,
+            "leaf_rejected_enclosing_label": 55,
+            "leaf_rejected_no_leading_padding": 34,
+            "leaf_rejected_other": 4
+          },
+          "reasons_by_fanin": {
+            "leaf_rejected_body_issue": 970,
+            "leaf_rejected_enclosing_label": 518,
+            "leaf_rejected_no_leading_padding": 120,
+            "leaf_rejected_other": 15
+          }
+        },
+        "no_dynamic_call_breakdown": {
+          "unique_refused_nodes": 127,
+          "blocked_root_fanin": 4908,
+          "sole_blocker_roots": 0,
+          "reasons_by_unique_nodes": {
+            "tail_jmp_uncovered_bytes": 122,
+            "site_problem_other": 5
+          },
+          "reasons_by_fanin": {
+            "site_problem_other": 3331,
+            "tail_jmp_uncovered_bytes": 1577
+          }
+        },
+        "dynamic_control_flow_breakdown": {
+          "unproven_switch_unique_nodes": 124,
+          "unproven_switch_fanin": 4905,
+          "unproven_call_unique_nodes": 3,
+          "unproven_call_fanin": 3,
+          "indirect_branch_unique_nodes": 127,
+          "indirect_branch_fanin": 4908,
+          "dynamic_sole_blocker_roots": 0,
+          "unproven_switch_reasons_by_unique_nodes": {
+            "unbounded_index_range": 88,
+            "switch_unproven_other": 36
+          }
+        },
+        "stack_and_import_breakdown": {
+          "stack_mismatch_unique_nodes": 199,
+          "stack_mismatch_fanin": 3731,
+          "stack_mismatch_sole_blocker_roots": 46,
+          "stack_mismatch_reasons_by_unique_nodes": {
+            "nonzero_stack_depth_at_ret": 179,
+            "other_stack_mismatch": 20
+          },
+          "stack_abi_unique_nodes": 170,
+          "stack_abi_fanin": 5079,
+          "stack_abi_sole_blocker_roots": 43,
+          "stack_abi_reasons_by_unique_nodes": {
+            "call_stack_misaligned": 170
+          },
+          "unknown_import_unique_slots": 0,
+          "unknown_import_fanin": 0,
+          "unknown_import_sole_blocker_roots": 27
+        }
+      }
+    }
+  },
+  "execution_metadata": {
+    "ref_tier1b_walk_seconds": 175.847,
+    "strict_tier1c_walk_seconds": 186.52,
+    "ref_tier2_walk_seconds": 211.577,
+    "deferred_tls_tier2b_walk_seconds": 218.525,
+    "cond_dyn_notls_walk_seconds": 352.831,
+    "cond_dyn_tls_def_walk_seconds": 383.376,
+    "total_elapsed_seconds": 1556.903,
+    "max_rss_mib": 3088.95,
+    "threads": 1
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

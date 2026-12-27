@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "report_kind": "independent_arm64_unit_compilation_coverage",
+  "metric_separation_warning": "NOT strict full-closure coverage and NOT linkability. NEVER combine or add these counts with strict coverage counts.",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "stack": {
+    "imports_api_version": "1.0",
+    "modules_api_version": "1.0",
+    "modules_abi_version": 1,
+    "backend_filename": "vector_extra.py",
+    "backend_api_version": "1.0",
+    "atomics_api_version": "1.1",
+    "optimize": true,
+    "conditional_rules_used": false,
+    "batch_size": 64,
+    "jobs": 1,
+    "compile_flags": [
+      "-arch",
+      "arm64",
+      "-O2",
+      "-std=c11",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include-pch",
+      "guest.pch",
+      "-c"
+    ],
+    "upstream_integration_shim": {
+      "unproven_reexport_proxy_applied": true,
+      "reason": "vector_extra.py v1.0 (and atomics.py v1.1) do not re-export Unproven at module top level; non-mutating proxy inside unit-coverage/ supplies jump_tables.Unproven for imports.py."
+    },
+    "data_problem_cache_parity_mismatches": 0
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835
+  },
+  "unit_compilation_results": {
+    "compiled_unit_ranges": 3429,
+    "compiled_unit_pct": 68.58,
+    "compiled_unit_bytes": 777392,
+    "compiled_unit_bytes_pct": 46.0585,
+    "compiled_unit_instructions": 196843,
+    "conditional_units_count": 0,
+    "refused_ranges": 1571,
+    "refused_pct": 31.42,
+    "refused_bytes": 910443,
+    "compile_failed_ranges": 0,
+    "compile_failed_bytes": 0,
+    "compile_failed_categories": {}
+  },
+  "macho_and_symbol_verification": {
+    "compilation_mode": "batched_with_pch_temp_only",
+    "expected_batches_per_64_input_records": 79,
+    "min_batches_if_units_only": 54,
+    "halving_occurred": false,
+    "batch_objects_checked": 79,
+    "batch_objects_arm64_mh_object_ok": 79,
+    "batch_objects_arch_mismatch": 0,
+    "batch_object_bytes_sum": 8397992,
+    "batch_defined_symbols_sum": 3429,
+    "batch_undefined_symbols_sum": 9265,
+    "batch_foreign_symbols_count": 0,
+    "all_accepted_unit_symbols_defined_in_macho": true,
+    "unique_undefined_fn_symbols_in_batches": 6395,
+    "unique_undefined_import_symbols_in_batches": 1,
+    "unique_undefined_non_import_fn_symbols_in_batches": 6394,
+    "intra_batch_resolved_non_import_targets": 18,
+    "unique_undefined_symbols_also_defined_by_another_sample_unit": 33
+  },
+  "unresolved_dependency_summary": {
+    "units_with_zero_requires": 91,
+    "units_with_nonzero_requires": 3338,
+    "units_with_impossible_targets": 0,
+    "total_requires_edges": 10362,
+    "total_impossible_edges": 0,
+    "unique_requires_all": 6413,
+    "unique_requires_supported_imports": 1,
+    "unique_requires_non_import_functions": 6412,
+    "unique_non_import_in_sample_and_unit": 51,
+    "unique_non_import_in_sample_and_refused": 5,
+    "unique_non_import_in_sample_and_compile_failed": 0,
+    "unique_non_import_outside_sample": 6356,
+    "unique_impossible_targets": 0,
+    "requires_per_unit_median": 2,
+    "requires_per_unit_max": 64,
+    "requires_per_unit_buckets": {
+      "0": 91,
+      "1": 1000,
+      "2-3": 1496,
+      "4-7": 611,
+      "8-15": 190,
+      "16+": 41
+    }
+  },
+  "import_table_summary": {
+    "total_import_slots": 587,
+    "supported_import_slots": 33,
+    "unsupported_import_slots": 554,
+    "named_import_slots": 563,
+    "ordinal_import_slots": 24,
+    "unique_dll_count": 68,
+    "unique_supported_dll_count": 3,
+    "supported_by_generic_category": {
+      "crt_math": 27,
+      "crt_memory": 5,
+      "crt_string": 1
+    },
+    "matches_expected_587_total": true,
+    "matches_parent_33_supported": true,
+    "unique_supported_slots_referenced_by_units": 1,
+    "unique_supported_slots_unreferenced_by_units": 32,
+    "total_supported_import_edges_from_units": 25,
+    "units_referencing_any_supported_import": 25,
+    "units_referencing_only_supported_imports_no_fn_deps": 2,
+    "refused_ranges_with_unknown_import": 22,
+    "unknown_import_raw_occurrences_in_refused": 43
+  },
+  "refused_issue_counts": {
+    "ranges_any_dedup": {
+      "indirect_or_unproven_call_or_switch": 807,
+      "code_address": 521,
+      "unsupported": 332,
+      "absolute_address": 211,
+      "unknown_import": 22,
+      "stack_abi": 20,
+      "stack_mismatch": 16,
+      "bad_flow": 13,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8,
+      "loader_data": 4
+    },
+    "raw_issue_occurrences": {
+      "indirect_branch": 1964,
+      "unproven_call": 1880,
+      "code_address": 1787,
+      "unsupported": 1748,
+      "absolute_address": 1567,
+      "unproven_switch": 84,
+      "unknown_import": 43,
+      "loader_reloc": 38,
+      "stack_abi": 20,
+      "stack_mismatch": 16,
+      "bad_flow": 13,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_data": 6
+    }
+  },
+  "separate_strict_comparison_reference": {
+    "source_report": "aggregate_report_vector_extra.json",
+    "strict_self_compatible_ranges": 3404,
+    "strict_self_compatible_bytes": 748840,
+    "strict_full_closure_ranges": 767,
+    "strict_full_closure_bytes": 132817,
+    "strict_compiled_total_ranges": 762,
+    "strict_compiled_total_bytes": 129585,
+    "delta_unit_compiled_minus_strict_self_static": 25,
+    "note": "SEPARATE METRICS \u2014 NEVER ADD unit counts to strict full-closure counts."
+  },
+  "execution_metadata": {
+    "pe_load_seconds": 0.3,
+    "ro_cache_build_seconds": 0.0,
+    "program_init_seconds": 0.037,
+    "measure_elapsed_seconds": 60.42,
+    "total_elapsed_seconds": 60.955,
+    "max_rss_bytes": 2972303360,
+    "max_rss_mib": 2834.61,
+    "threads": 1
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "linked_or_executed": false,
+    "retained_title_code_or_bytes_or_addresses": false,
+    "retained_import_or_dll_names": false,
+    "retained_diagnostics_or_translated_units": false
+  },
+  "limitations": [
+    "Independent unit compilation is NOT strict full-closure coverage and does NOT establish linkability or runtime executability.",
+    "Batch compilation verifies Mach-O 64-bit arm64 MH_OBJECT headers and nm -g symbols per 64-unit batch (not 1-file-per-unit individual .o files).",
+    "Unresolved dependencies (both non-import functions and unmapped imports) are NOT analyzed or linked; impossible targets point inside another function and can never be linked.",
+    "No conditional rules were supplied, so argument-kind indirect proofs that dispatch proves across callers are refused here as single units.",
+    "Only 33 of 587 import slots have native mappings; delay-loaded imports, ordinals, and all other Windows/runtime APIs remain unsupported.",
+    "Non-mutating proxy inside unit-coverage/ supplies Unproven from jump_tables.Unproven because vector_extra.py v1.0 / atomics.py v1.1 omit it at top level."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "report_kind": "call_targets_vs_switch_5000",
+  "call_targets_api_version": "1.0",
+  "compile_flags": [
+    "-arch",
+    "arm64",
+    "-O2",
+    "-std=c11",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-c"
+  ],
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "total_elapsed_seconds": 261.306,
+    "max_rss_bytes": 3191881728,
+    "max_rss_mib": 3044.02,
+    "threads": 1,
+    "memoized_functions_analyzed": 56465,
+    "bounded_parity_vs_unmodified_call_targets": {
+      "subset_size": 10,
+      "mismatches": 0,
+      "exact_match": true
+    }
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 405211
+  },
+  "prior_switch_carried_forward_baseline_NOT_recompiled": {
+    "source_report": "aggregate_report_switch.json",
+    "self_compatible_ranges": 3083,
+    "self_compatible_bytes": 549431,
+    "full_closure_static_ranges": 631,
+    "full_closure_static_bytes": 81028,
+    "compiled_ranges": 628,
+    "compiled_bytes": 80372,
+    "compiled_instructions": 21569,
+    "unchanged_static_matches_switch_exact": true,
+    "unchanged_static_ranges_verified": 631,
+    "unchanged_static_bytes_verified": 81028
+  },
+  "call_targets_static_compatibility": {
+    "self_compatible_ranges": 3083,
+    "self_compatible_pct": 61.66,
+    "self_compatible_bytes": 549431,
+    "self_compatible_bytes_pct": 32.5524,
+    "delta_self_ranges_vs_switch": 0,
+    "delta_self_bytes_vs_switch": 0,
+    "full_closure_ranges": 631,
+    "full_closure_pct": 12.62,
+    "full_closure_bytes": 81028,
+    "full_closure_bytes_pct": 4.8007,
+    "delta_full_ranges_vs_switch": 0,
+    "delta_full_bytes_vs_switch": 0,
+    "self_ok_but_callee_blocked_ranges": 2452,
+    "self_ok_but_callee_blocked_bytes": 468403
+  },
+  "proven_pointer_calls": {
+    "sampled_self_ranges_with_proven_call": 0,
+    "sampled_self_sites_total": 0,
+    "sampled_self_constant": 0,
+    "sampled_self_table": 0,
+    "sampled_self_ok_with_proven_call": 0,
+    "full_closure_ok_with_proven_call": 0,
+    "full_closure_ok_sites_total": 0,
+    "full_closure_ok_constant": 0,
+    "full_closure_ok_table": 0,
+    "full_closure_ok_targets_per_site_min_max": {
+      "min": 0,
+      "max": 0
+    },
+    "all_memoized_functions_with_proven_call": 2,
+    "all_memoized_sites_total": 2,
+    "all_memoized_constant": 0,
+    "all_memoized_table": 2
+  },
+  "fresh_compile_checks_changed_candidates_only": {
+    "attempted_ranges": 0,
+    "attempted_bytes": 0,
+    "attempted_instructions": 0,
+    "lifted_ok": 0,
+    "lift_failed": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok": 0,
+    "compiled_arm64_obj_ok_bytes": 0,
+    "compiled_arm64_obj_ok_instructions": 0,
+    "arch_verified_arm64_mh_object": 0,
+    "arch_mismatch": 0,
+    "compile_failed": 0,
+    "compile_fail_reasons": {},
+    "manifest_zero_embedded_ok": 0,
+    "manifest_sha256_match_ok": 0,
+    "manifest_within_both_budgets_ok": 0
+  },
+  "combined_total_vs_628": {
+    "compiled_arm64_obj_ok_ranges": 628,
+    "compiled_arm64_obj_ok_pct_of_sampled_ranges": 12.56,
+    "compiled_arm64_obj_ok_bytes": 80372,
+    "compiled_arm64_obj_ok_pct_of_sampled_bytes": 4.7618,
+    "compiled_arm64_obj_ok_instructions": 21569,
+    "delta_compiled_ranges_vs_628": 0,
+    "delta_compiled_bytes_vs_80372": 0,
+    "carried_forward_ranges_not_recompiled": 628,
+    "freshly_compiled_ranges": 0
+  },
+  "remaining_indirect_deduplicated_once_per_rva": {
+    "self_instances": {
+      "dedup_total": 2047,
+      "unresolved_call": 1961,
+      "unproven_switch_jmp": 86,
+      "other_indirect_jmp": 0
+    },
+    "self_ranges_any": {
+      "dedup_total": 847,
+      "unresolved_call": 796,
+      "unproven_switch_jmp": 85
+    },
+    "callee_on_self_ok_ranges_any": {
+      "dedup_total": 2237,
+      "unproven_switch_jmp": 2098,
+      "unresolved_call": 2115
+    }
+  },
+  "unresolved_call_categories_aggregate_only": {
+    "self_instances": {
+      "not_constant_or_bounded_ro_table": 1961
+    },
+    "self_ranges_any": {
+      "not_constant_or_bounded_ro_table": 796
+    },
+    "callee_on_self_ok_instances": {
+      "not_constant_or_bounded_ro_table": 117960,
+      "other_unproven_call": 238,
+      "table_entry_null": 8,
+      "table_entry_not_relocated_ptr": 6
+    },
+    "callee_on_self_ok_ranges_any": {
+      "not_constant_or_bounded_ro_table": 2114,
+      "other_unproven_call": 56,
+      "table_entry_null": 6,
+      "table_entry_not_relocated_ptr": 3
+    }
+  },
+  "remaining_issue_codes_deduplicated": {
+    "self_ranges_any": {
+      "indirect_or_unproven_call_or_switch": 847,
+      "unsupported": 641,
+      "code_address": 560,
+      "unsupported_precision": 216,
+      "absolute_address": 211,
+      "stack_abi": 16,
+      "stack_mismatch": 13,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    },
+    "callee_on_self_ok_ranges_any": {
+      "indirect_or_unproven_call_or_switch": 2237,
+      "unsupported": 2082,
+      "absolute_address": 1954,
+      "loader_data": 1850,
+      "exception_handler": 1639,
+      "code_address": 829,
+      "unsupported_precision": 513,
+      "loader_reloc": 331,
+      "stack_mismatch": 290,
+      "stack_abi": 212,
+      "dynamic_stack": 158,
+      "no_unwind": 157,
+      "bad_flow": 152,
+      "closure_limit": 104,
+      "stack_access": 1,
+      "chained_unwind": 1,
+      "unknown_data": 1
+    }
+  },
+  "artifacts_policy": {
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_disassembly": false,
+    "retained_raw_diagnostics": false
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

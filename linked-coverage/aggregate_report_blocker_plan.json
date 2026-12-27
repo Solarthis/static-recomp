@@ -1,0 +1,875 @@
+{
+  "schema_version": 1,
+  "report_kind": "combined_blocker_planning_pass_5000",
+  "combined_api_version": "1.0",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "total_elapsed_seconds": 60.838,
+    "max_rss_bytes": 681000960,
+    "max_rss_mib": 649.45,
+    "threads": 1,
+    "memoized_functions_analyzed": 55073
+  },
+  "coverage_partition_5000": {
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "real_compiled_baseline_NOT_rerun": {
+      "source_report": "aggregate_report_combined.json",
+      "ranges": 455,
+      "ranges_pct": 9.1,
+      "bytes": 53149,
+      "bytes_pct": 3.1489,
+      "note": "3 of 458 static full-closure candidates failed translate() with too_many_args (656 B)."
+    },
+    "static_full_closure_compatible": {
+      "ranges": 458,
+      "ranges_pct": 9.16,
+      "bytes": 53805,
+      "bytes_pct": 3.1878
+    },
+    "complete_blocked_closures_analyzed": {
+      "ranges": 4124,
+      "ranges_pct": 82.48,
+      "bytes": 1351585,
+      "bytes_pct": 80.078
+    },
+    "uncertain_or_capped_closures_EXCLUDED_from_only_blocker": {
+      "ranges": 418,
+      "ranges_pct": 8.36,
+      "bytes": 282445,
+      "bytes_pct": 16.7342,
+      "reason_counts_any": {
+        "bad_flow": 321,
+        "closure_limit": 86,
+        "chained_unwind": 14,
+        "no_unwind": 1,
+        "unknown_data": 1
+      }
+    }
+  },
+  "unsupported_family_breakdown": {
+    "self_instances": {
+      "unsup_seg_gs_tls_0x58": 1559,
+      "unsup_bmi_bitmanip": 1521,
+      "unsup_lock_atomic": 844,
+      "unsup_simd_vec_other": 318,
+      "unsup_trap_int3_ud2": 123,
+      "unsup_atomic_no_lock": 58,
+      "unsup_fence_pause_prefetch_cache": 49,
+      "unsup_double_shift": 1,
+      "unsup_rep_string": 1
+    },
+    "self_ranges_any": {
+      "unsup_bmi_bitmanip": 577,
+      "unsup_lock_atomic": 264,
+      "unsup_seg_gs_tls_0x58": 209,
+      "unsup_simd_vec_other": 175,
+      "unsup_trap_int3_ud2": 94,
+      "unsup_fence_pause_prefetch_cache": 39,
+      "unsup_atomic_no_lock": 35,
+      "unsup_double_shift": 1,
+      "unsup_rep_string": 1
+    },
+    "complete_closure_instances": {
+      "unsup_crypto_crc_aes_sha": 319640,
+      "unsup_bmi_bitmanip": 154044,
+      "unsup_lock_atomic": 137932,
+      "unsup_seg_gs_tls_0x58": 119427,
+      "unsup_trap_int3_ud2": 26016,
+      "unsup_fence_pause_prefetch_cache": 14531,
+      "unsup_simd_vec_other": 10920,
+      "unsup_atomic_no_lock": 3809,
+      "unsup_double_shift": 935,
+      "unsup_seg_other": 577,
+      "unsup_system_other": 182,
+      "unsup_other_gpr_misc": 141,
+      "unsup_sse4a_zen2": 25
+    },
+    "complete_closure_ranges_any": {
+      "unsup_seg_gs_tls_0x58": 3048,
+      "unsup_lock_atomic": 2965,
+      "unsup_trap_int3_ud2": 2890,
+      "unsup_fence_pause_prefetch_cache": 2837,
+      "unsup_bmi_bitmanip": 2444,
+      "unsup_simd_vec_other": 1255,
+      "unsup_seg_other": 577,
+      "unsup_atomic_no_lock": 469,
+      "unsup_double_shift": 146,
+      "unsup_crypto_crc_aes_sha": 131,
+      "unsup_system_other": 46,
+      "unsup_sse4a_zen2": 25,
+      "unsup_other_gpr_misc": 1
+    },
+    "top_mnemonics_by_family": {
+      "unsup_crypto_crc_aes_sha": {
+        "vaesenc": 98124,
+        "aesenc": 57018,
+        "vpclmulqdq": 44370,
+        "aesdec": 18564,
+        "pclmulqdq": 17442,
+        "vaesenclast": 7548,
+        "aesenclast": 4386,
+        "aesdeclast": 1428
+      },
+      "unsup_bmi_bitmanip": {
+        "rorx": 52394,
+        "bextr": 19711,
+        "andn": 11303,
+        "bt": 10114,
+        "tzcnt": 5399,
+        "blsr": 3589,
+        "shlx": 3578,
+        "movbe": 3015,
+        "bswap": 1188,
+        "shrx": 1159,
+        "mulx": 1113,
+        "popcnt": 823
+      },
+      "unsup_lock_atomic": {
+        "lock cmpxchg": 87892,
+        "lock xadd": 5407,
+        "lock dec": 4736,
+        "lock inc": 3319,
+        "lock add": 844,
+        "lock or": 701,
+        "lock and": 562,
+        "lock cmpxchg16b": 289,
+        "lock bts": 81,
+        "lock btr": 15,
+        "lock sub": 4
+      },
+      "unsup_seg_gs_tls_0x58": {
+        "mov": 88260
+      },
+      "unsup_trap_int3_ud2": {
+        "int3": 20917
+      },
+      "unsup_fence_pause_prefetch_cache": {
+        "pause": 10071,
+        "mfence": 269,
+        "clzero": 190,
+        "sfence": 142,
+        "prefetchnta": 135,
+        "prefetchw": 36,
+        "prefetcht1": 28,
+        "lfence": 18,
+        "prefetcht0": 18,
+        "clwb": 7
+      },
+      "unsup_simd_vec_other": {
+        "vpsignb": 4656,
+        "vtestps": 2001,
+        "vpmaskmovd": 636,
+        "vpmaskmovq": 226,
+        "vmaskmovps": 67,
+        "vpsadbw": 54,
+        "vmovntps": 35
+      },
+      "unsup_atomic_no_lock": {
+        "xchg": 2311
+      },
+      "unsup_double_shift": {
+        "shrd": 510,
+        "shld": 217
+      },
+      "unsup_seg_other": {
+        "mov": 414
+      },
+      "unsup_system_other": {
+        "monitorx": 38,
+        "mwaitx": 38,
+        "cpuid": 2
+      },
+      "unsup_other_gpr_misc": {
+        "adcx": 78,
+        "adox": 63
+      },
+      "unsup_sse4a_zen2": {
+        "insertq": 14
+      },
+      "unsup_rep_string": {
+        "rep stosw": 1
+      }
+    },
+    "other_gpr_misc_mnemonics": {},
+    "unsupported_precision_self_instances": {
+      "prec_approx_rcp_rsqrt": 495,
+      "prec_other": 81,
+      "prec_float64": 44
+    }
+  },
+  "only_blocker_opportunity_bounds_NOT_compile_coverage": {
+    "blocker_tag_count_distribution_complete_closures": {
+      "1": {
+        "ranges": 549,
+        "bytes": 139971
+      },
+      "2": {
+        "ranges": 306,
+        "bytes": 86668
+      },
+      "3": {
+        "ranges": 191,
+        "bytes": 80754
+      },
+      "4": {
+        "ranges": 98,
+        "bytes": 26231
+      },
+      "5": {
+        "ranges": 75,
+        "bytes": 30050
+      },
+      "6": {
+        "ranges": 35,
+        "bytes": 13297
+      },
+      "7": {
+        "ranges": 132,
+        "bytes": 23315
+      },
+      "8": {
+        "ranges": 861,
+        "bytes": 142170
+      },
+      "9": {
+        "ranges": 301,
+        "bytes": 74543
+      },
+      "10": {
+        "ranges": 633,
+        "bytes": 134523
+      },
+      "11": {
+        "ranges": 246,
+        "bytes": 93499
+      },
+      "12": {
+        "ranges": 156,
+        "bytes": 205676
+      },
+      "13": {
+        "ranges": 154,
+        "bytes": 87245
+      },
+      "14": {
+        "ranges": 125,
+        "bytes": 81059
+      },
+      "15": {
+        "ranges": 87,
+        "bytes": 46439
+      },
+      "16": {
+        "ranges": 28,
+        "bytes": 34618
+      },
+      "17": {
+        "ranges": 14,
+        "bytes": 5689
+      },
+      "18": {
+        "ranges": 3,
+        "bytes": 2821
+      },
+      "19": {
+        "ranges": 128,
+        "bytes": 40852
+      },
+      "20": {
+        "ranges": 2,
+        "bytes": 2165
+      }
+    },
+    "single_blocker_all_tags": [
+      {
+        "tag": "indirect_branch",
+        "ranges": 308,
+        "ranges_pct_of_sampled": 6.16,
+        "bytes": 85036,
+        "bytes_pct_of_sampled": 5.0382,
+        "instructions": 17513
+      },
+      {
+        "tag": "unsup_bmi_bitmanip",
+        "ranges": 172,
+        "ranges_pct_of_sampled": 3.44,
+        "bytes": 27259,
+        "bytes_pct_of_sampled": 1.615,
+        "instructions": 7483
+      },
+      {
+        "tag": "unsupported_precision",
+        "ranges": 32,
+        "ranges_pct_of_sampled": 0.64,
+        "bytes": 21514,
+        "bytes_pct_of_sampled": 1.2747,
+        "instructions": 4242
+      },
+      {
+        "tag": "unsup_lock_atomic",
+        "ranges": 11,
+        "ranges_pct_of_sampled": 0.22,
+        "bytes": 1067,
+        "bytes_pct_of_sampled": 0.0632,
+        "instructions": 277
+      },
+      {
+        "tag": "exception_handler",
+        "ranges": 11,
+        "ranges_pct_of_sampled": 0.22,
+        "bytes": 4523,
+        "bytes_pct_of_sampled": 0.268,
+        "instructions": 0
+      },
+      {
+        "tag": "code_address",
+        "ranges": 9,
+        "ranges_pct_of_sampled": 0.18,
+        "bytes": 246,
+        "bytes_pct_of_sampled": 0.0146,
+        "instructions": 57
+      },
+      {
+        "tag": "unsup_trap_int3_ud2",
+        "ranges": 3,
+        "ranges_pct_of_sampled": 0.06,
+        "bytes": 164,
+        "bytes_pct_of_sampled": 0.0097,
+        "instructions": 49
+      },
+      {
+        "tag": "unsup_atomic_no_lock",
+        "ranges": 1,
+        "ranges_pct_of_sampled": 0.02,
+        "bytes": 68,
+        "bytes_pct_of_sampled": 0.004,
+        "instructions": 25
+      },
+      {
+        "tag": "unsup_simd_vec_other",
+        "ranges": 1,
+        "ranges_pct_of_sampled": 0.02,
+        "bytes": 28,
+        "bytes_pct_of_sampled": 0.0017,
+        "instructions": 8
+      },
+      {
+        "tag": "loader_reloc",
+        "ranges": 1,
+        "ranges_pct_of_sampled": 0.02,
+        "bytes": 66,
+        "bytes_pct_of_sampled": 0.0039,
+        "instructions": 24
+      }
+    ],
+    "pair_blocker_all_tags_top20": [
+      {
+        "pair": "indirect_branch + unsup_bmi_bitmanip",
+        "pair_only_ranges": 102,
+        "pair_only_bytes": 34712,
+        "cumulative_with_singles_ranges": 582,
+        "cumulative_with_singles_bytes": 147007,
+        "cumulative_pct_of_sampled_ranges": 11.64,
+        "cumulative_pct_of_sampled_bytes": 8.7098
+      },
+      {
+        "pair": "code_address + indirect_branch",
+        "pair_only_ranges": 51,
+        "pair_only_bytes": 6458,
+        "cumulative_with_singles_ranges": 368,
+        "cumulative_with_singles_bytes": 91740,
+        "cumulative_pct_of_sampled_ranges": 7.36,
+        "cumulative_pct_of_sampled_bytes": 5.4354
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_simd_vec_other",
+        "pair_only_ranges": 44,
+        "pair_only_bytes": 9541,
+        "cumulative_with_singles_ranges": 217,
+        "cumulative_with_singles_bytes": 36828,
+        "cumulative_pct_of_sampled_ranges": 4.34,
+        "cumulative_pct_of_sampled_bytes": 2.182
+      },
+      {
+        "pair": "indirect_branch + unsup_lock_atomic",
+        "pair_only_ranges": 34,
+        "pair_only_bytes": 7101,
+        "cumulative_with_singles_ranges": 353,
+        "cumulative_with_singles_bytes": 93204,
+        "cumulative_pct_of_sampled_ranges": 7.06,
+        "cumulative_pct_of_sampled_bytes": 5.5221
+      },
+      {
+        "pair": "indirect_branch + unsupported_precision",
+        "pair_only_ranges": 19,
+        "pair_only_bytes": 9022,
+        "cumulative_with_singles_ranges": 359,
+        "cumulative_with_singles_bytes": 115572,
+        "cumulative_pct_of_sampled_ranges": 7.18,
+        "cumulative_pct_of_sampled_bytes": 6.8474
+      },
+      {
+        "pair": "unsup_simd_vec_other + unsupported_precision",
+        "pair_only_ranges": 17,
+        "pair_only_bytes": 10264,
+        "cumulative_with_singles_ranges": 50,
+        "cumulative_with_singles_bytes": 31806,
+        "cumulative_pct_of_sampled_ranges": 1.0,
+        "cumulative_pct_of_sampled_bytes": 1.8844
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_lock_atomic",
+        "pair_only_ranges": 8,
+        "pair_only_bytes": 685,
+        "cumulative_with_singles_ranges": 191,
+        "cumulative_with_singles_bytes": 29011,
+        "cumulative_pct_of_sampled_ranges": 3.82,
+        "cumulative_pct_of_sampled_bytes": 1.7188
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsupported_precision",
+        "pair_only_ranges": 6,
+        "pair_only_bytes": 3030,
+        "cumulative_with_singles_ranges": 210,
+        "cumulative_with_singles_bytes": 51803,
+        "cumulative_pct_of_sampled_ranges": 4.2,
+        "cumulative_pct_of_sampled_bytes": 3.0692
+      },
+      {
+        "pair": "indirect_branch + loader_reloc",
+        "pair_only_ranges": 5,
+        "pair_only_bytes": 904,
+        "cumulative_with_singles_ranges": 314,
+        "cumulative_with_singles_bytes": 86006,
+        "cumulative_pct_of_sampled_ranges": 6.28,
+        "cumulative_pct_of_sampled_bytes": 5.0956
+      },
+      {
+        "pair": "absolute_address + unsup_seg_gs_tls_0x58",
+        "pair_only_ranges": 4,
+        "pair_only_bytes": 194,
+        "cumulative_with_singles_ranges": 4,
+        "cumulative_with_singles_bytes": 194,
+        "cumulative_pct_of_sampled_ranges": 0.08,
+        "cumulative_pct_of_sampled_bytes": 0.0115
+      },
+      {
+        "pair": "indirect_branch + unsup_trap_int3_ud2",
+        "pair_only_ranges": 3,
+        "pair_only_bytes": 261,
+        "cumulative_with_singles_ranges": 314,
+        "cumulative_with_singles_bytes": 85461,
+        "cumulative_pct_of_sampled_ranges": 6.28,
+        "cumulative_pct_of_sampled_bytes": 5.0634
+      },
+      {
+        "pair": "indirect_branch + unsup_simd_vec_other",
+        "pair_only_ranges": 3,
+        "pair_only_bytes": 2409,
+        "cumulative_with_singles_ranges": 312,
+        "cumulative_with_singles_bytes": 87473,
+        "cumulative_pct_of_sampled_ranges": 6.24,
+        "cumulative_pct_of_sampled_bytes": 5.1826
+      },
+      {
+        "pair": "indirect_branch + unsup_fence_pause_prefetch_cache",
+        "pair_only_ranges": 2,
+        "pair_only_bytes": 84,
+        "cumulative_with_singles_ranges": 310,
+        "cumulative_with_singles_bytes": 85120,
+        "cumulative_pct_of_sampled_ranges": 6.2,
+        "cumulative_pct_of_sampled_bytes": 5.0431
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_trap_int3_ud2",
+        "pair_only_ranges": 2,
+        "pair_only_bytes": 563,
+        "cumulative_with_singles_ranges": 177,
+        "cumulative_with_singles_bytes": 27986,
+        "cumulative_pct_of_sampled_ranges": 3.54,
+        "cumulative_pct_of_sampled_bytes": 1.6581
+      },
+      {
+        "pair": "unsup_fence_pause_prefetch_cache + unsup_simd_vec_other",
+        "pair_only_ranges": 2,
+        "pair_only_bytes": 668,
+        "cumulative_with_singles_ranges": 3,
+        "cumulative_with_singles_bytes": 696,
+        "cumulative_pct_of_sampled_ranges": 0.06,
+        "cumulative_pct_of_sampled_bytes": 0.0412
+      },
+      {
+        "pair": "exception_handler + indirect_branch",
+        "pair_only_ranges": 1,
+        "pair_only_bytes": 97,
+        "cumulative_with_singles_ranges": 320,
+        "cumulative_with_singles_bytes": 89656,
+        "cumulative_pct_of_sampled_ranges": 6.4,
+        "cumulative_pct_of_sampled_bytes": 5.3119
+      },
+      {
+        "pair": "indirect_branch + loader_data",
+        "pair_only_ranges": 1,
+        "pair_only_bytes": 529,
+        "cumulative_with_singles_ranges": 309,
+        "cumulative_with_singles_bytes": 85565,
+        "cumulative_pct_of_sampled_ranges": 6.18,
+        "cumulative_pct_of_sampled_bytes": 5.0695
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_other_gpr_misc",
+        "pair_only_ranges": 1,
+        "pair_only_bytes": 101,
+        "cumulative_with_singles_ranges": 173,
+        "cumulative_with_singles_bytes": 27360,
+        "cumulative_pct_of_sampled_ranges": 3.46,
+        "cumulative_pct_of_sampled_bytes": 1.621
+      },
+      {
+        "pair": "code_address + unsup_atomic_no_lock",
+        "pair_only_ranges": 1,
+        "pair_only_bytes": 45,
+        "cumulative_with_singles_ranges": 11,
+        "cumulative_with_singles_bytes": 359,
+        "cumulative_pct_of_sampled_ranges": 0.22,
+        "cumulative_pct_of_sampled_bytes": 0.0213
+      }
+    ],
+    "unsupported_families_only_total": {
+      "ranges": 249,
+      "ranges_pct_of_sampled": 4.98,
+      "bytes": 40833,
+      "bytes_pct_of_sampled": 2.4193
+    },
+    "unsupported_families_only_single": [
+      {
+        "family": "unsup_bmi_bitmanip",
+        "ranges": 172,
+        "bytes": 27259
+      },
+      {
+        "family": "unsup_lock_atomic",
+        "ranges": 11,
+        "bytes": 1067
+      },
+      {
+        "family": "unsup_trap_int3_ud2",
+        "ranges": 3,
+        "bytes": 164
+      },
+      {
+        "family": "unsup_atomic_no_lock",
+        "ranges": 1,
+        "bytes": 68
+      },
+      {
+        "family": "unsup_simd_vec_other",
+        "ranges": 1,
+        "bytes": 28
+      }
+    ],
+    "unsupported_families_only_pair_top15": [
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_simd_vec_other",
+        "pair_only_ranges": 44,
+        "pair_only_bytes": 9541,
+        "cumulative_with_singles_ranges": 217,
+        "cumulative_with_singles_bytes": 36828
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_lock_atomic",
+        "pair_only_ranges": 8,
+        "pair_only_bytes": 685,
+        "cumulative_with_singles_ranges": 191,
+        "cumulative_with_singles_bytes": 29011
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_trap_int3_ud2",
+        "pair_only_ranges": 2,
+        "pair_only_bytes": 563,
+        "cumulative_with_singles_ranges": 177,
+        "cumulative_with_singles_bytes": 27986
+      },
+      {
+        "pair": "unsup_fence_pause_prefetch_cache + unsup_simd_vec_other",
+        "pair_only_ranges": 2,
+        "pair_only_bytes": 668,
+        "cumulative_with_singles_ranges": 3,
+        "cumulative_with_singles_bytes": 696
+      },
+      {
+        "pair": "unsup_bmi_bitmanip + unsup_other_gpr_misc",
+        "pair_only_ranges": 1,
+        "pair_only_bytes": 101,
+        "cumulative_with_singles_ranges": 173,
+        "cumulative_with_singles_bytes": 27360
+      }
+    ],
+    "top_exact_closure_blocker_combos": [
+      {
+        "combo": "absolute_address + exception_handler + indirect_branch + loader_data + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_trap_int3_ud2",
+        "ranges": 747,
+        "bytes": 116600
+      },
+      {
+        "combo": "absolute_address + code_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_trap_int3_ud2",
+        "ranges": 384,
+        "bytes": 56423
+      },
+      {
+        "combo": "indirect_branch",
+        "ranges": 308,
+        "bytes": 85036
+      },
+      {
+        "combo": "unsup_bmi_bitmanip",
+        "ranges": 172,
+        "bytes": 27259
+      },
+      {
+        "combo": "absolute_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_simd_vec_other + unsup_trap_int3_ud2",
+        "ranges": 154,
+        "bytes": 49359
+      },
+      {
+        "combo": "absolute_address + code_address + exception_handler + indirect_branch + loader_data + loader_reloc + stack_abi + stack_mismatch + unsup_atomic_no_lock + unsup_bmi_bitmanip + unsup_crypto_crc_aes_sha + unsup_double_shift + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_seg_other + unsup_simd_vec_other + unsup_trap_int3_ud2 + unsupported_precision",
+        "ranges": 128,
+        "bytes": 40852
+      },
+      {
+        "combo": "absolute_address + code_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_simd_vec_other + unsup_trap_int3_ud2",
+        "ranges": 116,
+        "bytes": 41122
+      },
+      {
+        "combo": "absolute_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_trap_int3_ud2",
+        "ranges": 113,
+        "bytes": 26286
+      },
+      {
+        "combo": "absolute_address + indirect_branch + loader_data + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_trap_int3_ud2",
+        "ranges": 105,
+        "bytes": 16874
+      },
+      {
+        "combo": "indirect_branch + unsup_bmi_bitmanip",
+        "ranges": 102,
+        "bytes": 34712
+      },
+      {
+        "combo": "absolute_address + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_trap_int3_ud2",
+        "ranges": 73,
+        "bytes": 13006
+      },
+      {
+        "combo": "absolute_address + code_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_simd_vec_other + unsup_trap_int3_ud2 + unsupported_precision",
+        "ranges": 65,
+        "bytes": 39585
+      },
+      {
+        "combo": "absolute_address + code_address + exception_handler + indirect_branch + loader_data + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_trap_int3_ud2",
+        "ranges": 61,
+        "bytes": 14369
+      },
+      {
+        "combo": "absolute_address + exception_handler + unsup_seg_gs_tls_0x58",
+        "ranges": 58,
+        "bytes": 18322
+      },
+      {
+        "combo": "absolute_address + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_simd_vec_other + unsup_trap_int3_ud2",
+        "ranges": 52,
+        "bytes": 13799
+      },
+      {
+        "combo": "code_address + indirect_branch",
+        "ranges": 51,
+        "bytes": 6458
+      },
+      {
+        "combo": "unsup_bmi_bitmanip + unsup_simd_vec_other",
+        "ranges": 44,
+        "bytes": 9541
+      },
+      {
+        "combo": "code_address + indirect_branch + unsup_bmi_bitmanip",
+        "ranges": 39,
+        "bytes": 12588
+      },
+      {
+        "combo": "absolute_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_simd_vec_other + unsup_trap_int3_ud2 + unsupported_precision",
+        "ranges": 38,
+        "bytes": 20489
+      },
+      {
+        "combo": "absolute_address + code_address + exception_handler + indirect_branch + loader_data + unsup_bmi_bitmanip + unsup_fence_pause_prefetch_cache + unsup_lock_atomic + unsup_seg_gs_tls_0x58 + unsup_seg_other + unsup_simd_vec_other + unsup_trap_int3_ud2 + unsupported_precision",
+        "ranges": 35,
+        "bytes": 24379
+      }
+    ],
+    "greedy_opportunity_ladder_complete_closures_only": [
+      {
+        "step": 1,
+        "added_blocker_or_family": "indirect_branch",
+        "delta_ranges": 308,
+        "delta_bytes": 85036,
+        "cumulative_opp_gain_ranges": 308,
+        "cumulative_opp_gain_bytes": 85036,
+        "cumulative_opp_total_ranges": 766,
+        "cumulative_opp_total_pct_of_sampled_ranges": 15.32,
+        "cumulative_opp_total_bytes": 138841,
+        "cumulative_opp_total_pct_of_sampled_bytes": 8.226
+      },
+      {
+        "step": 2,
+        "added_blocker_or_family": "unsup_bmi_bitmanip",
+        "delta_ranges": 274,
+        "delta_bytes": 61971,
+        "cumulative_opp_gain_ranges": 582,
+        "cumulative_opp_gain_bytes": 147007,
+        "cumulative_opp_total_ranges": 1040,
+        "cumulative_opp_total_pct_of_sampled_ranges": 20.8,
+        "cumulative_opp_total_bytes": 200812,
+        "cumulative_opp_total_pct_of_sampled_bytes": 11.8976
+      },
+      {
+        "step": 3,
+        "added_blocker_or_family": "code_address",
+        "delta_ranges": 99,
+        "delta_bytes": 19292,
+        "cumulative_opp_gain_ranges": 681,
+        "cumulative_opp_gain_bytes": 166299,
+        "cumulative_opp_total_ranges": 1139,
+        "cumulative_opp_total_pct_of_sampled_ranges": 22.78,
+        "cumulative_opp_total_bytes": 220104,
+        "cumulative_opp_total_pct_of_sampled_bytes": 13.0406
+      },
+      {
+        "step": 4,
+        "added_blocker_or_family": "unsupported_precision",
+        "delta_ranges": 88,
+        "delta_bytes": 56332,
+        "cumulative_opp_gain_ranges": 769,
+        "cumulative_opp_gain_bytes": 222631,
+        "cumulative_opp_total_ranges": 1227,
+        "cumulative_opp_total_pct_of_sampled_ranges": 24.54,
+        "cumulative_opp_total_bytes": 276436,
+        "cumulative_opp_total_pct_of_sampled_bytes": 16.3781
+      },
+      {
+        "step": 5,
+        "added_blocker_or_family": "unsup_simd_vec_other",
+        "delta_ranges": 125,
+        "delta_bytes": 46911,
+        "cumulative_opp_gain_ranges": 894,
+        "cumulative_opp_gain_bytes": 269542,
+        "cumulative_opp_total_ranges": 1352,
+        "cumulative_opp_total_pct_of_sampled_ranges": 27.04,
+        "cumulative_opp_total_bytes": 323347,
+        "cumulative_opp_total_pct_of_sampled_bytes": 19.1575
+      },
+      {
+        "step": 6,
+        "added_blocker_or_family": "unsup_lock_atomic",
+        "delta_ranges": 80,
+        "delta_bytes": 22232,
+        "cumulative_opp_gain_ranges": 974,
+        "cumulative_opp_gain_bytes": 291774,
+        "cumulative_opp_total_ranges": 1432,
+        "cumulative_opp_total_pct_of_sampled_ranges": 28.64,
+        "cumulative_opp_total_bytes": 345579,
+        "cumulative_opp_total_pct_of_sampled_bytes": 20.4747
+      },
+      {
+        "step": 7,
+        "added_blocker_or_family": "unsup_trap_int3_ud2",
+        "delta_ranges": 25,
+        "delta_bytes": 4288,
+        "cumulative_opp_gain_ranges": 999,
+        "cumulative_opp_gain_bytes": 296062,
+        "cumulative_opp_total_ranges": 1457,
+        "cumulative_opp_total_pct_of_sampled_ranges": 29.14,
+        "cumulative_opp_total_bytes": 349867,
+        "cumulative_opp_total_pct_of_sampled_bytes": 20.7287
+      },
+      {
+        "step": 8,
+        "added_blocker_or_family": "exception_handler",
+        "delta_ranges": 13,
+        "delta_bytes": 4675,
+        "cumulative_opp_gain_ranges": 1012,
+        "cumulative_opp_gain_bytes": 300737,
+        "cumulative_opp_total_ranges": 1470,
+        "cumulative_opp_total_pct_of_sampled_ranges": 29.4,
+        "cumulative_opp_total_bytes": 354542,
+        "cumulative_opp_total_pct_of_sampled_bytes": 21.0057
+      },
+      {
+        "step": 9,
+        "added_blocker_or_family": "unsup_atomic_no_lock",
+        "delta_ranges": 13,
+        "delta_bytes": 3363,
+        "cumulative_opp_gain_ranges": 1025,
+        "cumulative_opp_gain_bytes": 304100,
+        "cumulative_opp_total_ranges": 1483,
+        "cumulative_opp_total_pct_of_sampled_ranges": 29.66,
+        "cumulative_opp_total_bytes": 357905,
+        "cumulative_opp_total_pct_of_sampled_bytes": 21.205
+      },
+      {
+        "step": 10,
+        "added_blocker_or_family": "loader_reloc",
+        "delta_ranges": 10,
+        "delta_bytes": 1501,
+        "cumulative_opp_gain_ranges": 1035,
+        "cumulative_opp_gain_bytes": 305601,
+        "cumulative_opp_total_ranges": 1493,
+        "cumulative_opp_total_pct_of_sampled_ranges": 29.86,
+        "cumulative_opp_total_bytes": 359406,
+        "cumulative_opp_total_pct_of_sampled_bytes": 21.2939
+      },
+      {
+        "step": 11,
+        "added_blocker_or_family": "unsup_fence_pause_prefetch_cache",
+        "delta_ranges": 7,
+        "delta_bytes": 3568,
+        "cumulative_opp_gain_ranges": 1042,
+        "cumulative_opp_gain_bytes": 309169,
+        "cumulative_opp_total_ranges": 1500,
+        "cumulative_opp_total_pct_of_sampled_ranges": 30.0,
+        "cumulative_opp_total_bytes": 362974,
+        "cumulative_opp_total_pct_of_sampled_bytes": 21.5053
+      },
+      {
+        "step": 12,
+        "added_blocker_or_family": "loader_data",
+        "delta_ranges": 4,
+        "delta_bytes": 1467,
+        "cumulative_opp_gain_ranges": 1046,
+        "cumulative_opp_gain_bytes": 310636,
+        "cumulative_opp_total_ranges": 1504,
+        "cumulative_opp_total_pct_of_sampled_ranges": 30.08,
+        "cumulative_opp_total_bytes": 364441,
+        "cumulative_opp_total_pct_of_sampled_bytes": 21.5922
+      }
+    ],
+    "warning": "All unlock counts above are static syntactic closure opportunity bounds on complete, non-capped closures ONLY \u2014 NOT implemented compiler support, NOT runtime semantics, and NOT extrapolated beyond the 5,000-range sample."
+  },
+  "artifacts_policy": {
+    "arm_compilation_rerun": false,
+    "linked_or_executed": false,
+    "retained_code_or_addresses_or_disassembly": false
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

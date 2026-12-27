@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "report_kind": "unified_strict_coverage_tier1_and_tier2_analysis",
+  "metric_separation_warning": "Tier 1 (enable_tls=False, zero deferred callbacks) and Tier 2 (enable_tls=True, allow_callbacks_deferred=True, analysis-only, non-linkable until the 2 PE TLS callbacks are resolved) are STRICTLY SEPARATE metrics. NEVER sum them together.",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835
+  },
+  "target_tls_directory_summary": {
+    "has_tls_directory": true,
+    "tls_raw_size_bytes": 5248,
+    "tls_zero_fill_bytes": 0,
+    "tls_total_size_bytes": 5248,
+    "tls_callback_count": 2
+  },
+  "target_import_slot_summary": {
+    "total_import_slots": 587,
+    "base_supported_slots": 37,
+    "win32_imports_supported_slots": 81,
+    "newly_supported_slots": 44
+  },
+  "baseline_wide_addrval_843": {
+    "self_compatible_ranges": 3430,
+    "self_compatible_bytes": 778171,
+    "complete_static_ranges": 843,
+    "complete_static_bytes": 187716,
+    "complete_static_pct_of_sample": 16.86,
+    "eligible_le_8_args": 837,
+    "eligible_9_to_32_args": 6,
+    "gt_32_args": 0,
+    "matches_843": true
+  },
+  "tier1_strict_non_tls": {
+    "deferred_callbacks": 0,
+    "linkable_strict_semantics": true,
+    "tier1a_win32_imports_plus_isa_pause": {
+      "self_diff_vs_843": {
+        "ref_ranges": 3430,
+        "ref_bytes": 778171,
+        "tgt_ranges": 3471,
+        "tgt_bytes": 802401,
+        "gained_ranges": 41,
+        "gained_bytes": 24230,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "complete_static_diff_vs_843": {
+        "ref_ranges": 843,
+        "ref_bytes": 187716,
+        "tgt_ranges": 865,
+        "tgt_bytes": 194234,
+        "gained_ranges": 22,
+        "gained_bytes": 6518,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "delta_vs_isa_coverage_853": 12,
+      "complete_static_pct_of_sample": 17.3,
+      "eligible_le_8_args": 858,
+      "eligible_9_to_32_args": 7,
+      "gt_32_args": 0
+    },
+    "tier1b_full_strict_win32_isa_leaves": {
+      "self_diff_vs_843": {
+        "ref_ranges": 3430,
+        "ref_bytes": 778171,
+        "tgt_ranges": 3664,
+        "tgt_bytes": 839209,
+        "gained_ranges": 234,
+        "gained_bytes": 61038,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "complete_static_diff_vs_843": {
+        "ref_ranges": 843,
+        "ref_bytes": 187716,
+        "tgt_ranges": 870,
+        "tgt_bytes": 194695,
+        "gained_ranges": 27,
+        "gained_bytes": 6979,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "complete_static_diff_vs_tier1a": {
+        "ref_ranges": 865,
+        "ref_bytes": 194234,
+        "tgt_ranges": 870,
+        "tgt_bytes": 194695,
+        "gained_ranges": 5,
+        "gained_bytes": 461,
+        "lost_ranges": 0,
+        "lost_bytes": 0
+      },
+      "delta_vs_isa_coverage_853": 17,
+      "complete_static_pct_of_sample": 17.4,
+      "eligible_le_8_args": 863,
+      "eligible_9_to_32_args": 7,
+      "gt_32_args": 0,
+      "gained_compile_verification_vs_843": {
+        "status": "completed",
+        "gained_roots_attempted": 27,
+        "gained_unique_units_attempted": 265,
+        "gained_non_pdata_leaf_units": 83,
+        "gained_new_win32_import_units": 6,
+        "emit_failed_units": 0,
+        "compile_failed_units": 0,
+        "gained_verified_compiled_roots": 27,
+        "gained_verified_compiled_bytes": 6979,
+        "gained_compile_failed_roots": 0,
+        "missing_expected_defined_symbols": 0,
+        "gained_roots_touching_non_pdata_leaf": 25,
+        "gained_roots_touching_new_win32_import": 12,
+        "gained_roots_touching_gs_tls_teb": 0,
+        "isa_extra_mnemonics_in_gained_roots": {
+          "lzcnt": 5,
+          "shld": 2,
+          "vmovntps": 2,
+          "pause": 1,
+          "blsi": 1
+        },
+        "batch_stats": {
+          "batches_compiled": 5,
+          "batches_arm64_ok": 5,
+          "batch_arch_mismatch": 0,
+          "batch_foreign_defined_syms": 0,
+          "batch_foreign_undef_syms": 0,
+          "batch_allowed_ext_undef_syms": 0,
+          "batch_foreign_syms": 0
+        },
+        "compile_seconds": 4.082
+      }
+    },
+    "remaining_blocker_census_after_tier1": {
+      "total_refused_roots": 4130,
+      "total_unique_refused_nodes": 4662,
+      "single_blocker_code_only_roots": {
+        "indirect_or_unproven_call_or_switch": 1145,
+        "code_address": 228,
+        "unsupported": 96,
+        "stack_mismatch": 27,
+        "stack_abi": 25,
+        "unknown_import": 19,
+        "exception_handler": 11,
+        "chained_unwind": 9,
+        "loader_reloc": 4,
+        "absolute_address": 1,
+        "bad_flow": 1
+      },
+      "pair_blocker_codes_only_roots_top12": {
+        "absolute_address + unsupported": 789,
+        "indirect_or_unproven_call_or_switch + unsupported": 38,
+        "code_address + indirect_or_unproven_call_or_switch": 20,
+        "indirect_or_unproven_call_or_switch + loader_reloc": 9,
+        "bad_flow + unsupported": 9,
+        "indirect_or_unproven_call_or_switch + stack_mismatch": 7,
+        "indirect_or_unproven_call_or_switch + unknown_import": 4,
+        "indirect_or_unproven_call_or_switch + stack_abi": 3,
+        "loader_reloc + unknown_import": 2,
+        "code_address + loader_reloc": 1,
+        "no_unwind + unsupported": 1,
+        "code_address + unsupported": 1
+      },
+      "tls_teb_5_only_blocked_roots": 744,
+      "tls_teb_5_only_blocked_bytes": 220870,
+      "segment_or_tls_unsupported_unique_nodes": {
+        "gs_tls_slot_array_58": 915
+      },
+      "segment_or_tls_unsupported_sole_roots": {},
+      "non_segment_unsupported_top20_by_fanin": [
+        {
+          "mnemonic": "int3",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 403,
+          "blocked_root_fanin": 2331,
+          "sole_blocker_roots": 94
+        },
+        {
+          "mnemonic": "lock bts",
+          "category": "atomic",
+          "unique_refused_nodes": 5,
+          "blocked_root_fanin": 36,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "pext",
+          "category": "simd_vector",
+          "unique_refused_nodes": 14,
+          "blocked_root_fanin": 27,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "xchg",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 6,
+          "blocked_root_fanin": 23,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "adcx",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 13,
+          "blocked_root_fanin": 22,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "adox",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 13,
+          "blocked_root_fanin": 22,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "lock cmpxchg16b",
+          "category": "atomic",
+          "unique_refused_nodes": 5,
+          "blocked_root_fanin": 19,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "shrd",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 8,
+          "blocked_root_fanin": 14,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "prefetchnta",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 3,
+          "blocked_root_fanin": 5,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "cpuid",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 4,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "lock sub",
+          "category": "atomic",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 3,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "prefetcht1",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 2,
+          "blocked_root_fanin": 2,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "rep stosw",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 1
+        },
+        {
+          "mnemonic": "sarx",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "clzero",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        }
+      ],
+      "code_address_breakdown": {
+        "unique_refused_nodes": 359,
+        "blocked_root_fanin": 494,
+        "sole_blocker_roots": 228,
+        "reasons_by_unique_nodes": {
+          "leaf_rejected_body_issue": 294,
+          "leaf_rejected_enclosing_label": 46,
+          "leaf_rejected_no_leading_padding": 25,
+          "leaf_rejected_other": 3
+        },
+        "reasons_by_fanin": {
+          "leaf_rejected_body_issue": 382,
+          "leaf_rejected_enclosing_label": 79,
+          "leaf_rejected_no_leading_padding": 39,
+          "leaf_rejected_other": 3
+        }
+      },
+      "dynamic_control_flow_breakdown": {
+        "unproven_switch_unique_nodes": 402,
+        "unproven_switch_fanin": 1497,
+        "unproven_call_unique_nodes": 2664,
+        "unproven_call_fanin": 6646,
+        "indirect_branch_unique_nodes": 2959,
+        "indirect_branch_fanin": 7855,
+        "dynamic_sole_blocker_roots": 1145,
+        "unproven_switch_reasons_by_unique_nodes": {
+          "unbounded_index_range": 302,
+          "switch_unproven_other": 103
+        }
+      },
+      "stack_and_import_breakdown": {
+        "stack_mismatch_unique_nodes": 68,
+        "stack_mismatch_fanin": 155,
+        "stack_mismatch_sole_blocker_roots": 27,
+        "stack_mismatch_reasons_by_unique_nodes": {
+          "nonzero_stack_depth_at_ret": 64,
+          "other_stack_mismatch": 4
+        },
+        "stack_abi_unique_nodes": 76,
+        "stack_abi_fanin": 148,
+        "stack_abi_sole_blocker_roots": 25,
+        "stack_abi_reasons_by_unique_nodes": {
+          "call_stack_misaligned": 76
+        },
+        "unknown_import_unique_slots": 0,
+        "unknown_import_fanin": 0,
+        "unknown_import_sole_blocker_roots": 19
+      }
+    }
+  },
+  "tier2_analysis_only_tls_callbacks_deferred": {
+    "analysis_only": true,
+    "linkable": false,
+    "deferred_callback_count": 2,
+    "note": "SEPARATE analysis-only metric with allow_callbacks_deferred=True. Non-linkable until the 2 PE TLS callbacks are resolved.",
+    "self_diff_vs_tier1b": {
+      "ref_ranges": 3664,
+      "ref_bytes": 839209,
+      "tgt_ranges": 3825,
+      "tgt_bytes": 992620,
+      "gained_ranges": 161,
+      "gained_bytes": 153411,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "complete_static_diff_vs_tier1b": {
+      "ref_ranges": 870,
+      "ref_bytes": 194695,
+      "tgt_ranges": 879,
+      "tgt_bytes": 195388,
+      "gained_ranges": 9,
+      "gained_bytes": 693,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "complete_static_total_analysis_only": 879,
+    "complete_static_bytes_analysis_only": 195388,
+    "complete_static_pct_of_sample_analysis_only": 17.58,
+    "eligible_le_8_args": 872,
+    "eligible_9_to_32_args": 7,
+    "gt_32_args": 0,
+    "gained_compile_verification_vs_tier1b": {
+      "status": "completed",
+      "gained_roots_attempted": 9,
+      "gained_unique_units_attempted": 50,
+      "gained_non_pdata_leaf_units": 20,
+      "gained_new_win32_import_units": 1,
+      "emit_failed_units": 0,
+      "compile_failed_units": 0,
+      "gained_verified_compiled_roots": 9,
+      "gained_verified_compiled_bytes": 693,
+      "gained_compile_failed_roots": 0,
+      "missing_expected_defined_symbols": 0,
+      "gained_roots_touching_non_pdata_leaf": 8,
+      "gained_roots_touching_new_win32_import": 1,
+      "gained_roots_touching_gs_tls_teb": 9,
+      "isa_extra_mnemonics_in_gained_roots": {
+        "pause": 1
+      },
+      "batch_stats": {
+        "batches_compiled": 1,
+        "batches_arm64_ok": 1,
+        "batch_arch_mismatch": 0,
+        "batch_foreign_defined_syms": 0,
+        "batch_foreign_undef_syms": 0,
+        "batch_allowed_ext_undef_syms": 0,
+        "batch_foreign_syms": 0
+      },
+      "compile_seconds": 0.424
+    },
+    "remaining_blocker_census_after_tier2": {
+      "total_refused_roots": 4121,
+      "total_unique_refused_nodes": 4372,
+      "single_blocker_code_only_roots": {
+        "indirect_or_unproven_call_or_switch": 1250,
+        "code_address": 229,
+        "unsupported": 113,
+        "exception_handler": 91,
+        "stack_mismatch": 30,
+        "stack_abi": 28,
+        "unknown_import": 19,
+        "chained_unwind": 9,
+        "loader_reloc": 5,
+        "absolute_address": 1,
+        "bad_flow": 1
+      },
+      "pair_blocker_codes_only_roots_top12": {
+        "indirect_or_unproven_call_or_switch + unsupported": 277,
+        "indirect_or_unproven_call_or_switch + unknown_import": 40,
+        "code_address + indirect_or_unproven_call_or_switch": 27,
+        "exception_handler + indirect_or_unproven_call_or_switch": 24,
+        "exception_handler + unsupported": 18,
+        "indirect_or_unproven_call_or_switch + loader_reloc": 15,
+        "bad_flow + unsupported": 12,
+        "indirect_or_unproven_call_or_switch + stack_mismatch": 8,
+        "exception_handler + stack_mismatch": 3,
+        "indirect_or_unproven_call_or_switch + stack_abi": 3,
+        "loader_reloc + unknown_import": 2,
+        "code_address + loader_reloc": 1
+      },
+      "tls_teb_5_only_blocked_roots": 0,
+      "tls_teb_5_only_blocked_bytes": 0,
+      "segment_or_tls_unsupported_unique_nodes": {},
+      "segment_or_tls_unsupported_sole_roots": {},
+      "non_segment_unsupported_top20_by_fanin": [
+        {
+          "mnemonic": "int3",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 473,
+          "blocked_root_fanin": 5459,
+          "sole_blocker_roots": 111
+        },
+        {
+          "mnemonic": "xchg",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 6,
+          "blocked_root_fanin": 71,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "lock cmpxchg16b",
+          "category": "atomic",
+          "unique_refused_nodes": 5,
+          "blocked_root_fanin": 67,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "lock bts",
+          "category": "atomic",
+          "unique_refused_nodes": 7,
+          "blocked_root_fanin": 66,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "pext",
+          "category": "simd_vector",
+          "unique_refused_nodes": 14,
+          "blocked_root_fanin": 27,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "prefetchnta",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 4,
+          "blocked_root_fanin": 27,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "adcx",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 13,
+          "blocked_root_fanin": 22,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "adox",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 13,
+          "blocked_root_fanin": 22,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "shrd",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 8,
+          "blocked_root_fanin": 14,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "lock sub",
+          "category": "atomic",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 4,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "cpuid",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 4,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "prefetcht1",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 2,
+          "blocked_root_fanin": 2,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "clzero",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "rep stosw",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 1
+        },
+        {
+          "mnemonic": "sarx",
+          "category": "integer_or_other",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        },
+        {
+          "mnemonic": "clwb",
+          "category": "system_or_hint",
+          "unique_refused_nodes": 1,
+          "blocked_root_fanin": 1,
+          "sole_blocker_roots": 0
+        }
+      ],
+      "code_address_breakdown": {
+        "unique_refused_nodes": 369,
+        "blocked_root_fanin": 725,
+        "sole_blocker_roots": 229,
+        "reasons_by_unique_nodes": {
+          "leaf_rejected_body_issue": 301,
+          "leaf_rejected_enclosing_label": 49,
+          "leaf_rejected_no_leading_padding": 25,
+          "leaf_rejected_other": 3
+        },
+        "reasons_by_fanin": {
+          "leaf_rejected_body_issue": 466,
+          "leaf_rejected_enclosing_label": 199,
+          "leaf_rejected_no_leading_padding": 66,
+          "leaf_rejected_other": 3
+        }
+      },
+      "dynamic_control_flow_breakdown": {
+        "unproven_switch_unique_nodes": 455,
+        "unproven_switch_fanin": 6609,
+        "unproven_call_unique_nodes": 2970,
+        "unproven_call_fanin": 12468,
+        "indirect_branch_unique_nodes": 3292,
+        "indirect_branch_fanin": 17731,
+        "dynamic_sole_blocker_roots": 1250,
+        "unproven_switch_reasons_by_unique_nodes": {
+          "unbounded_index_range": 325,
+          "switch_unproven_other": 134
+        }
+      },
+      "stack_and_import_breakdown": {
+        "stack_mismatch_unique_nodes": 85,
+        "stack_mismatch_fanin": 257,
+        "stack_mismatch_sole_blocker_roots": 30,
+        "stack_mismatch_reasons_by_unique_nodes": {
+          "nonzero_stack_depth_at_ret": 81,
+          "other_stack_mismatch": 4
+        },
+        "stack_abi_unique_nodes": 89,
+        "stack_abi_fanin": 206,
+        "stack_abi_sole_blocker_roots": 28,
+        "stack_abi_reasons_by_unique_nodes": {
+          "call_stack_misaligned": 89
+        },
+        "unknown_import_unique_slots": 0,
+        "unknown_import_fanin": 0,
+        "unknown_import_sole_blocker_roots": 19
+      }
+    }
+  },
+  "execution_metadata": {
+    "base_walk_seconds": 161.212,
+    "tier1a_walk_seconds": 177.945,
+    "tier1b_walk_seconds": 191.854,
+    "tier2_walk_seconds": 213.29,
+    "total_elapsed_seconds": 749.677,
+    "max_rss_mib": 3004.52,
+    "threads": 1,
+    "object_calls_enabled": false
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

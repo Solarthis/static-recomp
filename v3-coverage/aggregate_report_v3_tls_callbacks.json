@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "report_kind": "registry_v3_strict_tls_callbacks_diagnostic",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+  },
+  "analysis_mode": {
+    "translator": "registry_v3",
+    "api_version": "1.0",
+    "enable_tls": true,
+    "allow_callbacks_deferred": false,
+    "enable_leaves": true,
+    "dynamic_calls": false,
+    "trap_insns": false,
+    "allow_eh_no_unwind": false,
+    "chained_unwind": true,
+    "noop_hints": false,
+    "rules": null,
+    "code_generation_performed": false,
+    "linking_performed": false,
+    "execution_performed": false
+  },
+  "tls_directory_anonymous_summary": {
+    "has_tls_directory": true,
+    "tls_parse_error": false,
+    "tls_callback_status": "required",
+    "tls_raw_size_bytes": 5248,
+    "tls_zero_fill_bytes": 0,
+    "tls_total_size_bytes": 5248,
+    "tls_index_raw_nonzero": false,
+    "tls_callback_count": 2,
+    "tls_callbacks_distinct_count": 2,
+    "tls_callbacks_in_pdata_count": 2,
+    "tls_callbacks_aligned_16_count": 0
+  },
+  "verdict": {
+    "both_callbacks_statically_compatible_strict_non_deferred": false,
+    "callbacks_compatible_alone_count": 0,
+    "callbacks_closure_compatible_count": 0,
+    "combined_unique_nodes_visited": 4,
+    "combined_unique_refused_or_bad_nodes": 2,
+    "combined_over_graph_node_limit": false,
+    "combined_over_total_node_cap": false,
+    "bounds": {
+      "max_graph_nodes_per_callback": 2048,
+      "max_total_unique_nodes": 10000
+    }
+  },
+  "callbacks": [
+    {
+      "callback_index": 1,
+      "direct": {
+        "in_pdata": true,
+        "aligned_16": false,
+        "status": "refused",
+        "compatible_alone": false,
+        "instruction_count": 0,
+        "stack_reach_bytes": 8,
+        "callback_reach_limit_bytes": 40,
+        "exceeds_callback_reach_limit": false,
+        "direct_call_sites": 0,
+        "indirect_call_sites": 0,
+        "direct_tail_sites": 0,
+        "indirect_tail_sites": 0,
+        "switch_sites": 0,
+        "has_eh_handler": false,
+        "split_fragment_count": 0,
+        "direct_target_counts": {
+          "total": 0,
+          "code_callees": 0,
+          "supported_imports": 0,
+          "unsupported_imports": 0,
+          "impossible_targets": 0,
+          "calls_other_callback": false
+        },
+        "issue_counts_by_code": {
+          "exception_handler": 1
+        },
+        "dedup_issue_classes": [
+          "exception_handler"
+        ],
+        "unsupported_non_seg_mnemonics": {},
+        "unsupported_seg_labels": {},
+        "code_address_kinds": {}
+      },
+      "downstream": {
+        "bounded_max_graph_nodes": 2048,
+        "over_graph_node_limit": false,
+        "over_total_node_cap": false,
+        "nodes_visited_excluding_self": 0,
+        "max_depth_reached": 0,
+        "cycles_encountered": 0,
+        "reaches_other_callback": false,
+        "unit_ok_count": 0,
+        "refused_unit_count": 0,
+        "supported_import_count": 0,
+        "unsupported_import_count": 0,
+        "impossible_target_count": 0,
+        "refused_unique_nodes_by_issue_code": {},
+        "issue_occurrences_by_code": {},
+        "refused_unique_nodes_by_dedup_class": {},
+        "unsupported_non_seg_mnemonics_top20": {},
+        "unsupported_seg_labels": {},
+        "code_address_kinds": {}
+      },
+      "strict_closure_compatible": false
+    },
+    {
+      "callback_index": 2,
+      "direct": {
+        "in_pdata": true,
+        "aligned_16": false,
+        "status": "refused",
+        "compatible_alone": false,
+        "instruction_count": 47,
+        "stack_reach_bytes": 8,
+        "callback_reach_limit_bytes": 40,
+        "exceeds_callback_reach_limit": false,
+        "direct_call_sites": 1,
+        "indirect_call_sites": 0,
+        "direct_tail_sites": 0,
+        "indirect_tail_sites": 0,
+        "switch_sites": 0,
+        "has_eh_handler": false,
+        "split_fragment_count": 0,
+        "direct_target_counts": {
+          "total": 1,
+          "code_callees": 1,
+          "supported_imports": 0,
+          "unsupported_imports": 0,
+          "impossible_targets": 0,
+          "calls_other_callback": false
+        },
+        "issue_counts_by_code": {
+          "indirect_branch": 1,
+          "unproven_call": 1
+        },
+        "dedup_issue_classes": [
+          "indirect_or_unproven_call_or_switch"
+        ],
+        "unsupported_non_seg_mnemonics": {},
+        "unsupported_seg_labels": {},
+        "code_address_kinds": {}
+      },
+      "downstream": {
+        "bounded_max_graph_nodes": 2048,
+        "over_graph_node_limit": false,
+        "over_total_node_cap": false,
+        "nodes_visited_excluding_self": 2,
+        "max_depth_reached": 2,
+        "cycles_encountered": 0,
+        "reaches_other_callback": false,
+        "unit_ok_count": 1,
+        "refused_unit_count": 0,
+        "supported_import_count": 1,
+        "unsupported_import_count": 0,
+        "impossible_target_count": 0,
+        "refused_unique_nodes_by_issue_code": {},
+        "issue_occurrences_by_code": {},
+        "refused_unique_nodes_by_dedup_class": {},
+        "unsupported_non_seg_mnemonics_top20": {},
+        "unsupported_seg_labels": {},
+        "code_address_kinds": {}
+      },
+      "strict_closure_compatible": false
+    }
+  ],
+  "execution_metadata": {
+    "total_elapsed_seconds": 1.637,
+    "max_rss_mib": 340.45,
+    "threads": 1
+  },
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

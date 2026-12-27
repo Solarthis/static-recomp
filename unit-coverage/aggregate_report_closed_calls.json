@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "report_kind": "closed_calls_incremental_coverage_strict",
+  "metric_separation_warning": "SEPARATE from strict full-closure coverage. Zero linking/execution or runtime assumptions. NEVER sum counts across metrics.",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true,
+    "verified_digest_cached_by_identity_only": true
+  },
+  "stack": {
+    "closed_calls_api_version": "1.0",
+    "wide_max_args": 32,
+    "max_closed_functions": 128,
+    "max_arg_values": 64,
+    "conditional_rules_used": false,
+    "shared_proofs_across_roots": false,
+    "jobs": 1
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835
+  },
+  "baseline_wide_addrval": {
+    "matches_prior_report_exact": true,
+    "self_compatible_ranges": 3430,
+    "complete_static_ranges": 843,
+    "complete_static_bytes": 187716,
+    "complete_eligible_le_8_args": 837,
+    "complete_eligible_9_to_32_args": 6,
+    "sole_indirect_total_roots": 997,
+    "sole_indirect_at_externally_callable_root": 676,
+    "sole_indirect_at_dependencies_only": 321
+  },
+  "anonymous_indirect_forms_in_sole_indirect_roots": {
+    "at_externally_callable_root": {
+      "call_virtual_or_obj_mem": 1341,
+      "call_nonarg_reg": 108,
+      "jmp_switch_or_indirect": 75,
+      "call_arg_reg": 25,
+      "call_rip_mem_slot": 6,
+      "other_indirect": 0
+    },
+    "at_internal_dependencies_only": {
+      "call_virtual_or_obj_mem": 834,
+      "jmp_switch_or_indirect": 149,
+      "call_nonarg_reg": 47,
+      "call_arg_reg": 6,
+      "call_rip_mem_slot": 0,
+      "other_indirect": 0
+    },
+    "note": "Deduped per RVA; call_virtual_or_obj_mem covers call [base+disp/idx], call_arg_reg covers call rcx/rdx/r8/r9, call_nonarg_reg covers call other GPR."
+  },
+  "closed_calls_retry_results": {
+    "candidate_pool_dep_only_roots": 321,
+    "roots_retried": 321,
+    "is_truncated_lower_bound": false,
+    "max_retry_seconds_budget": 480.0,
+    "root_blocked_sanity_tested": 10,
+    "root_blocked_unexpected_gains": 0,
+    "incremental_gained_static_ranges": 0,
+    "incremental_gained_static_bytes": 0,
+    "incremental_gained_verified_compiled_ranges": 0,
+    "incremental_gained_verified_compiled_bytes": 0,
+    "incremental_gained_compile_failed_ranges": 0,
+    "compile_fail_reasons": {},
+    "gained_entry_signature_le_8_args": 0,
+    "gained_entry_signature_9_to_32_args": 0,
+    "gained_entry_signature_gt_32_args": 0,
+    "gained_with_argument_proof": 0,
+    "gained_with_checked_proof": 0,
+    "gained_with_supported_import": 0,
+    "gained_with_heap_import": 0,
+    "proof_kinds_sum_across_gained_plans": {},
+    "new_total_complete_static_ranges": 843,
+    "new_total_complete_static_bytes": 187716,
+    "new_total_verified_compiled_ranges": 843,
+    "new_total_verified_compiled_bytes": 187716,
+    "compile_batch_stats": {
+      "batches_compiled": 0,
+      "batches_arm64_ok": 0,
+      "units_compiled_ok": 0
+    },
+    "retry_budget_exceeded_roots": 56,
+    "retry_planner_exceptions": 0,
+    "retry_unresolved_codes_any": {
+      "indirect_or_unproven_call_or_switch": 265,
+      "unsupported": 88,
+      "absolute_address": 80,
+      "unknown_import": 77,
+      "loader_data": 69,
+      "closed_budget_exceeded": 56,
+      "exception_handler": 47,
+      "code_address": 33,
+      "stack_mismatch": 7,
+      "bad_flow": 3,
+      "stack_abi": 2,
+      "loader_reloc": 1
+    },
+    "retry_unresolved_sole_code": {
+      "indirect_or_unproven_call_or_switch": 159,
+      "closed_budget_exceeded": 56
+    }
+  },
+  "separate_strict_reference_never_summed": {
+    "source_report": "aggregate_report_vector_extra.json",
+    "strict_full_closure_static_ranges": 767,
+    "strict_full_closure_static_bytes": 132817,
+    "strict_compiled_total_ranges": 762,
+    "strict_compiled_total_bytes": 129585,
+    "note": "SEPARATE METRIC \u2014 NEVER sum with closed-calls / unit-coverage counts."
+  },
+  "execution_metadata": {
+    "pe_load_seconds": 0.304,
+    "baseline_walk_seconds": 169.684,
+    "retry_and_compile_seconds": 236.55,
+    "total_elapsed_seconds": 406.818,
+    "max_rss_bytes": 2829123584,
+    "max_rss_mib": 2698.06,
+    "threads": 1
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "persistent_caches_used": false,
+    "linked_or_executed": false,
+    "retained_title_code_or_bytes_or_addresses": false,
+    "retained_symbols_or_names_or_diagnostics_or_objects": false
+  },
+  "limitations": [
+    "Each dependency-blocked sole-indirect root is retried strictly with its own plan_closed([root]); no proofs are shared across roots.",
+    "External roots enter with unknown arguments ({}), so roots blocked at their own body cannot be solved by argument propagation.",
+    "Temporary ARM64 MH_OBJECT -c batch verification does not constitute linking, execution, or runtime correctness.",
+    "No conditional rules, registries, or unproven assumptions used.",
+    "NEVER sum these counts with strict full-closure coverage."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

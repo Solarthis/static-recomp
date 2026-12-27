@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "report_kind": "wide_entry_32_address_values_v11_verified_coverage",
+  "metric_separation_warning": "STRICTLY SEPARATE from strict full-closure coverage. Zero runtime/linking claims. NEVER sum counts across metrics.",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "stack": {
+    "wide_entry_api_version": "1.0",
+    "wide_max_args": 32,
+    "wide_arg_limit_bytes": 264,
+    "entry_off_wide_bytes": 60728,
+    "standard_arg_limit_bytes": 72,
+    "address_values_api_version": "1.1",
+    "unproven_proxy_shim_used": true,
+    "unproven_shim_note": "address_values.py v1.1 omits top-level Unproven; non-mutating proxy inside unit-coverage/ supplies jump_tables.Unproven.",
+    "conditional_rules_used": false,
+    "max_graph_nodes_per_root": 4096,
+    "max_total_unique_nodes": 120000,
+    "batch_size": 64,
+    "jobs": 1
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835
+  },
+  "baseline_reproduction_check": {
+    "prior_report": "aggregate_report_heap_verified.json",
+    "baseline_matches_prior_exact": true,
+    "baseline_self_ranges": 3429,
+    "baseline_complete_static_ranges": 843,
+    "baseline_sig_le8_ranges": 837,
+    "baseline_sig_gt8_ranges": 6
+  },
+  "in_memory_comparison_vs_heap_vector_extra": {
+    "independent_unit_self_compatible": {
+      "ref_ranges": 3429,
+      "ref_bytes": 777392,
+      "tgt_ranges": 3430,
+      "tgt_bytes": 778171,
+      "both_ranges": 3429,
+      "both_bytes": 777392,
+      "gained_ranges": 1,
+      "gained_bytes": 779,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "complete_static_dependency_graph": {
+      "ref_ranges": 843,
+      "ref_bytes": 187716,
+      "tgt_ranges": 843,
+      "tgt_bytes": 187716,
+      "both_ranges": 843,
+      "both_bytes": 187716,
+      "gained_ranges": 0,
+      "gained_bytes": 0,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "eligible_standard_le_8_args": {
+      "ref_ranges": 837,
+      "ref_bytes": 183590,
+      "tgt_ranges": 837,
+      "tgt_bytes": 183590,
+      "both_ranges": 837,
+      "both_bytes": 183590,
+      "gained_ranges": 0,
+      "gained_bytes": 0,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "eligible_wide_le_32_args": {
+      "ref_ranges": 843,
+      "ref_bytes": 187716,
+      "tgt_ranges": 843,
+      "tgt_bytes": 187716,
+      "both_ranges": 843,
+      "both_bytes": 187716,
+      "gained_ranges": 0,
+      "gained_bytes": 0,
+      "lost_ranges": 0,
+      "lost_bytes": 0
+    },
+    "regressions_detail": {
+      "self_lost_ranges": 0,
+      "self_lost_new_issue_codes": {},
+      "complete_static_lost_ranges": 0,
+      "complete_static_lost_reason_codes": {}
+    }
+  },
+  "target_tracked_metrics": {
+    "self_compatible_ranges": 3430,
+    "self_compatible_pct": 68.6,
+    "self_compatible_bytes": 778171,
+    "complete_static_graph_ranges": 843,
+    "complete_static_graph_pct": 16.86,
+    "complete_static_graph_bytes": 187716,
+    "complete_static_graph_bytes_pct": 11.1217,
+    "complete_static_with_heap_imports": 0,
+    "complete_static_with_nonheap_imports_only": 76,
+    "complete_static_without_imports": 767,
+    "complete_static_with_cycles": 25,
+    "complete_static_conditional": 0,
+    "complete_verified_compiled_ranges": 843,
+    "complete_verified_compiled_bytes": 187716,
+    "complete_verified_compile_failed_ranges": 0,
+    "entry_signature_breakdown_verified_compiled": {
+      "standard_le_8_args_ranges": 837,
+      "standard_le_8_args_bytes": 183590,
+      "wide_only_9_to_32_args_ranges": 6,
+      "wide_only_9_to_32_args_bytes": 4126,
+      "still_exceeds_32_args_ranges": 0,
+      "still_exceeds_32_args_bytes": 0
+    },
+    "dep_refused_ranges": 2587,
+    "over_graph_node_limit_ranges": 0,
+    "over_total_node_cap_ranges": 0,
+    "roots_with_impossible_dependencies": 0,
+    "supported_import_slots": 37,
+    "total_import_slots": 587,
+    "roots_with_any_heap_import": 0,
+    "roots_with_any_supported_import": 751,
+    "roots_with_any_unknown_import": 220
+  },
+  "target_batch_compilation_verification": {
+    "status": "completed",
+    "unique_code_nodes_in_complete_graphs": 2716,
+    "unique_import_nodes_in_complete_graphs": 15,
+    "unique_heap_import_nodes_in_complete_graphs": 0,
+    "total_unique_nodes_attempted": 2731,
+    "emit_failed_nodes": 0,
+    "emit_failed_codes": {},
+    "compile_failed_nodes": 0,
+    "compile_failed_categories": {},
+    "compiled_code_units_ok": 2716,
+    "compiled_import_units_ok": 15,
+    "compiled_heap_import_units_ok": 0,
+    "compiled_conditional_units": 0,
+    "halving_events": 0,
+    "batch_objects_compiled": 43,
+    "batch_objects_arm64_mh_object_ok": 43,
+    "batch_objects_arch_mismatch": 0,
+    "batch_object_bytes_sum": 4486072,
+    "batch_defined_symbols_sum": 2731,
+    "batch_undefined_symbols_sum": 1954,
+    "batch_foreign_symbols_count": 0,
+    "missing_expected_defined_symbols": 0,
+    "unsatisfied_undefined_fn_symbols_across_batches": 0,
+    "all_closure_symbols_defined_and_satisfied_without_linking": true
+  },
+  "remaining_blocker_classes_anonymous": {
+    "total_unique_nodes_analyzed": 23459,
+    "unique_blocked_nodes_referenced_by_dep_refused": 3338,
+    "code_address_subcategories_baseline_vs_target": {
+      "baseline_heap_ve": {
+        "refused_nodes_with_code_address": 413,
+        "categories_by_node_count": {
+          "lea_rip_exec_target_failed_proof": 413
+        }
+      },
+      "target_wide_av": {
+        "refused_nodes_with_code_address": 374,
+        "categories_by_node_count": {
+          "lea_rip_exec_target_failed_proof": 374
+        }
+      }
+    },
+    "unsupported_subcategories_target": {
+      "refused_nodes_with_unsupported": 1112,
+      "categories_by_node_count": {
+        "segment_or_tls_access": 646,
+        "system_or_hint": 289,
+        "simd_vector": 224,
+        "integer_or_other_unsupported": 58,
+        "atomic_unsupported_form": 11
+      }
+    },
+    "indirect_call_vs_switch_dedup_per_occurrence_target": {
+      "refused_nodes_with_indirect_call": 1762,
+      "total_indirect_call_occurrences": 3625,
+      "refused_nodes_with_indirect_switch_or_jmp": 295,
+      "total_indirect_switch_or_jmp_occurrences": 317,
+      "refused_nodes_with_other_indirect": 0,
+      "total_other_indirect_occurrences": 0
+    },
+    "top_10_high_fanin_blocking_nodes": [
+      {
+        "rank": 1,
+        "fanin_dep_refused_roots": 919,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "absolute_address",
+          "indirect_or_unproven_call_or_switch",
+          "unsupported"
+        ],
+        "size_bytes_bucket": "257-1024",
+        "insn_count_bucket": "65-256",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "segment_or_tls_access",
+          "system_or_hint"
+        ],
+        "indirect_call_occ": 2,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 2,
+        "fanin_dep_refused_roots": 857,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "absolute_address",
+          "unsupported"
+        ],
+        "size_bytes_bucket": "65-256",
+        "insn_count_bucket": "17-64",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "segment_or_tls_access"
+        ],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 3,
+        "fanin_dep_refused_roots": 692,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "absolute_address",
+          "unsupported"
+        ],
+        "size_bytes_bucket": "257-1024",
+        "insn_count_bucket": "65-256",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "segment_or_tls_access"
+        ],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 4,
+        "fanin_dep_refused_roots": 666,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "absolute_address",
+          "unsupported"
+        ],
+        "size_bytes_bucket": "65-256",
+        "insn_count_bucket": "17-64",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "segment_or_tls_access"
+        ],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 5,
+        "fanin_dep_refused_roots": 79,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "absolute_address",
+          "unsupported"
+        ],
+        "size_bytes_bucket": "65-256",
+        "insn_count_bucket": "17-64",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "segment_or_tls_access"
+        ],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 6,
+        "fanin_dep_refused_roots": 79,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "absolute_address",
+          "indirect_or_unproven_call_or_switch",
+          "unsupported"
+        ],
+        "size_bytes_bucket": "1025+",
+        "insn_count_bucket": "257+",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "segment_or_tls_access",
+          "simd_vector"
+        ],
+        "indirect_call_occ": 1,
+        "indirect_switch_or_jmp_occ": 1
+      },
+      {
+        "rank": 7,
+        "fanin_dep_refused_roots": 69,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "indirect_or_unproven_call_or_switch"
+        ],
+        "size_bytes_bucket": "1-64",
+        "insn_count_bucket": "1-16",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 1
+      },
+      {
+        "rank": 8,
+        "fanin_dep_refused_roots": 62,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "unsupported"
+        ],
+        "size_bytes_bucket": "257-1024",
+        "insn_count_bucket": "65-256",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "simd_vector"
+        ],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 9,
+        "fanin_dep_refused_roots": 62,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "indirect_or_unproven_call_or_switch"
+        ],
+        "size_bytes_bucket": "257-1024",
+        "insn_count_bucket": "65-256",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [],
+        "indirect_call_occ": 1,
+        "indirect_switch_or_jmp_occ": 0
+      },
+      {
+        "rank": 10,
+        "fanin_dep_refused_roots": 61,
+        "node_kind": "code_function",
+        "dedup_issue_codes": [
+          "unsupported"
+        ],
+        "size_bytes_bucket": "65-256",
+        "insn_count_bucket": "65-256",
+        "coarse_code_addr_categories": [],
+        "coarse_unsupported_categories": [
+          "system_or_hint"
+        ],
+        "indirect_call_occ": 0,
+        "indirect_switch_or_jmp_occ": 0
+      }
+    ],
+    "roots_by_any_observed_blocker_code": {
+      "indirect_or_unproven_call_or_switch": 2624,
+      "unsupported": 2425,
+      "absolute_address": 2158,
+      "code_address": 1016,
+      "unknown_import": 220,
+      "stack_abi": 114,
+      "stack_mismatch": 110,
+      "bad_flow": 91,
+      "loader_reloc": 54,
+      "loader_data": 35,
+      "exception_handler": 13,
+      "chained_unwind": 9,
+      "no_unwind": 4,
+      "dynamic_stack": 2,
+      "unknown_data": 1
+    },
+    "single_blocker_code_only_roots": {
+      "indirect_or_unproven_call_or_switch": 997,
+      "code_address": 438,
+      "unsupported": 171,
+      "unknown_import": 33,
+      "stack_mismatch": 27,
+      "stack_abi": 25,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 3,
+      "absolute_address": 1,
+      "bad_flow": 1
+    },
+    "single_blocker_code_only_bytes": {
+      "indirect_or_unproven_call_or_switch": 355737,
+      "code_address": 65242,
+      "unsupported": 58385,
+      "unknown_import": 6522,
+      "stack_mismatch": 23848,
+      "stack_abi": 19167,
+      "exception_handler": 4523,
+      "chained_unwind": 994,
+      "loader_reloc": 1332,
+      "absolute_address": 273,
+      "bad_flow": 104
+    },
+    "single_blocker_pair_only_roots_top12": {
+      "absolute_address + unsupported": 717,
+      "code_address + indirect_or_unproven_call_or_switch": 139,
+      "indirect_or_unproven_call_or_switch + unsupported": 60,
+      "indirect_or_unproven_call_or_switch + unknown_import": 11,
+      "bad_flow + unsupported": 9,
+      "indirect_or_unproven_call_or_switch + loader_reloc": 8,
+      "indirect_or_unproven_call_or_switch + stack_mismatch": 5,
+      "code_address + unsupported": 3,
+      "loader_reloc + unknown_import": 2,
+      "indirect_or_unproven_call_or_switch + stack_abi": 2,
+      "code_address + unknown_import": 2,
+      "code_address + loader_reloc": 1
+    },
+    "single_blocker_pair_only_bytes_top12": {
+      "absolute_address + unsupported": 215789,
+      "code_address + indirect_or_unproven_call_or_switch": 187560,
+      "indirect_or_unproven_call_or_switch + unsupported": 27917,
+      "indirect_or_unproven_call_or_switch + unknown_import": 3006,
+      "bad_flow + unsupported": 3359,
+      "indirect_or_unproven_call_or_switch + loader_reloc": 1450,
+      "indirect_or_unproven_call_or_switch + stack_mismatch": 803,
+      "code_address + unsupported": 3106,
+      "loader_reloc + unknown_import": 618,
+      "indirect_or_unproven_call_or_switch + stack_abi": 802,
+      "code_address + unknown_import": 697,
+      "code_address + loader_reloc": 6370
+    },
+    "multi_blocker_3plus_roots": 1477,
+    "single_refused_node_in_entire_graph_roots": 2419,
+    "single_refused_node_single_code_roots": {
+      "indirect_or_unproven_call_or_switch": 907,
+      "code_address": 437,
+      "unsupported": 152,
+      "unknown_import": 30,
+      "stack_mismatch": 27,
+      "stack_abi": 25,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 3,
+      "absolute_address": 1,
+      "bad_flow": 1
+    }
+  },
+  "separate_strict_reference_never_summed": {
+    "source_report": "aggregate_report_vector_extra.json",
+    "strict_full_closure_static_ranges": 767,
+    "strict_full_closure_static_bytes": 132817,
+    "strict_compiled_total_ranges": 762,
+    "strict_compiled_total_bytes": 129585,
+    "note": "SEPARATE METRIC \u2014 NEVER sum with wide-entry / address-values / unit counts."
+  },
+  "execution_metadata": {
+    "baseline_walk_seconds": 167.006,
+    "target_walk_seconds": 173.997,
+    "target_batch_compile_seconds": 23.027,
+    "total_elapsed_seconds": 365.129,
+    "max_rss_bytes": 3010101248,
+    "max_rss_mib": 2870.66,
+    "threads": 1
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "persistent_caches_used": false,
+    "linked_or_executed": false,
+    "retained_title_code_or_bytes_or_addresses": false,
+    "retained_symbols_or_names_or_diagnostics_or_objects": false
+  },
+  "limitations": [
+    "No linking, runtime execution, or host executable generation was performed; zero runtime correctness claims.",
+    "Batch compilation verifies Mach-O 64-bit arm64 MH_OBJECT headers and nm -g symbols per 64-unit PCH batch (all temp files deleted immediately).",
+    "address_values.py v1.1 omits top-level Unproven; proxied non-mutatingly inside unit-coverage/ from jump_tables.Unproven.",
+    "Blocker counts are upper bounds because refused nodes halt decoding of their own transitive callees.",
+    "rules=None leaves cross-caller argument-kind proofs refused under single-unit analysis.",
+    "NEVER sum these counts with strict full-closure coverage."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "dll_name_present": false,
+    "passed": true
+  }
+}

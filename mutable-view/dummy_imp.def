@@ -1,0 +1,3 @@
+LIBRARY dummy_imp.dll
+EXPORTS
+    external_imported_fn

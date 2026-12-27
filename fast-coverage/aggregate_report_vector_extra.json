@@ -1,0 +1,380 @@
+{
+  "schema_version": 2,
+  "report_kind": "fast_coverage_strict_exact_provers",
+  "prover_skip_enabled": false,
+  "adapter": {
+    "filename": "vector_extra.py",
+    "api_version": "1.0",
+    "detected_new_mnems_attr": "UNION(ATOMIC_MNEMONICS,NEW_MNEMONICS)",
+    "detected_new_mnems_count": 18,
+    "detected_mnem_families": {
+      "atomic": [
+        "lfence",
+        "lock add",
+        "lock and",
+        "lock cmpxchg",
+        "lock dec",
+        "lock inc",
+        "lock or",
+        "lock xadd",
+        "lock xchg",
+        "mfence",
+        "sfence",
+        "xchg"
+      ],
+      "vector": [
+        "vmaskmovps",
+        "vpmaskmovd",
+        "vpmaskmovq",
+        "vpsadbw",
+        "vpsignb",
+        "vtestps"
+      ]
+    },
+    "mode": "strict_only_no_conditional_rules"
+  },
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "benchmark": {
+    "pe_load_seconds": 0.312,
+    "ro_cache_build_seconds": 0.207,
+    "parity_check_seconds": 68.792,
+    "strict_pass_elapsed_seconds": 109.535,
+    "total_elapsed_seconds": 335.183,
+    "prior_dispatch_strict_seconds": 442.661,
+    "strict_speedup_vs_prior_dispatch": 4.04,
+    "max_rss_bytes": 3698556928,
+    "max_rss_mib": 3527.22,
+    "prior_dispatch_rss_mib": 3770.62,
+    "threads": 1,
+    "parity_vs_unmodified_check_ranges": {
+      "status": "verified_match",
+      "subset_size": 30,
+      "small_le_64b": 20,
+      "wide_65_512b": 10,
+      "mismatches": 0,
+      "exact_match": true
+    }
+  },
+  "optimization_counters": {
+    "memoized_functions_analyzed": 12222,
+    "known_hard_bad_functions": 4371,
+    "known_clean_roots": 767,
+    "blocked_roots_skipped_closure": 1596,
+    "short_circuit_callee_stops": 2391,
+    "closure_limit_stops": 0,
+    "dynamic_over_128_rejected": 0,
+    "exact_closure_calls": 1013,
+    "clean_roots_fast_hit": 0
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 405211,
+    "prior_dispatch_sampled_instructions": 405211,
+    "sampled_instructions_match_prior": true
+  },
+  "strict_static_compatibility": {
+    "self_compatible_ranges": 3404,
+    "self_compatible_pct": 68.08,
+    "self_compatible_bytes": 748840,
+    "self_compatible_bytes_pct": 44.3669,
+    "full_closure_ranges": 767,
+    "full_closure_pct": 15.34,
+    "full_closure_bytes": 132817,
+    "full_closure_bytes_pct": 7.8691,
+    "full_closure_instructions": 33228,
+    "self_ok_but_callee_blocked_ranges": 2637,
+    "self_ok_but_callee_blocked_bytes": 616023,
+    "all_full_closure_family_breakdown": {
+      "total_ranges": 767,
+      "by_family": {
+        "atomic_only": {
+          "ranges": 22,
+          "bytes": 4459,
+          "instructions": 1137
+        },
+        "vector_only": {
+          "ranges": 72,
+          "bytes": 24693,
+          "instructions": 5794
+        },
+        "neither_or_other": {
+          "ranges": 673,
+          "bytes": 103665,
+          "instructions": 26297
+        }
+      },
+      "atomic_closure_location_ranges": {
+        "callee_only": 17,
+        "self_only": 3,
+        "self_and_callee": 2
+      },
+      "vector_closure_location_ranges": {
+        "self_only": 35,
+        "callee_only": 35,
+        "self_and_callee": 2
+      },
+      "atomic_mnemonic_sum_across_closures": {
+        "lock cmpxchg": 14,
+        "lock inc": 7,
+        "lock dec": 7,
+        "xchg": 4,
+        "lock or": 3,
+        "lock xadd": 2,
+        "lock and": 2
+      },
+      "atomic_mnemonic_ranges_containing": {
+        "lock cmpxchg": 7,
+        "lock inc": 6,
+        "lock dec": 6,
+        "xchg": 2,
+        "lock xadd": 2,
+        "lock or": 2,
+        "lock and": 1
+      },
+      "vector_mnemonic_sum_across_closures": {
+        "vtestps": 67,
+        "vpsignb": 61,
+        "vpmaskmovd": 2,
+        "vpsadbw": 2
+      },
+      "vector_mnemonic_ranges_containing": {
+        "vpsignb": 43,
+        "vtestps": 28,
+        "vpmaskmovd": 2,
+        "vpsadbw": 1
+      }
+    }
+  },
+  "range_by_range_adapter_comparison": {
+    "status": "exact_range_by_range_in_memory",
+    "compare_adapter": "dispatch.py",
+    "ref_elapsed_seconds": 96.399,
+    "ref_sampled_instructions": 405211,
+    "tgt_sampled_instructions": 405211,
+    "sampled_instructions_delta": 0,
+    "ref_self_ranges": 3198,
+    "ref_self_bytes": 638341,
+    "tgt_self_ranges": 3404,
+    "tgt_self_bytes": 748840,
+    "self_both_ranges": 3198,
+    "self_lost_ranges": 0,
+    "self_gained_ranges": 206,
+    "self_issue_code_delta_tgt_minus_ref": {
+      "stack_abi": 3,
+      "stack_mismatch": 1,
+      "unsupported": -309
+    },
+    "ref_full_ranges": 673,
+    "ref_full_bytes": 103665,
+    "ref_matches_dispatch_baseline_exact": true,
+    "both_ranges": 673,
+    "both_bytes": 103665,
+    "lost_ranges": 0,
+    "lost_bytes": 0,
+    "lost_instructions": 0,
+    "lost_details": {
+      "lost_self_failed_ranges": 0,
+      "lost_self_issue_codes": {},
+      "lost_callee_only_failed_ranges": 0,
+      "lost_callee_witness_codes": {}
+    },
+    "gained_ranges": 94,
+    "gained_bytes": 29152,
+    "gained_instructions": 6931,
+    "gained_family_breakdown": {
+      "total_ranges": 94,
+      "by_family": {
+        "atomic_only": {
+          "ranges": 22,
+          "bytes": 4459,
+          "instructions": 1137
+        },
+        "vector_only": {
+          "ranges": 72,
+          "bytes": 24693,
+          "instructions": 5794
+        }
+      },
+      "atomic_closure_location_ranges": {
+        "callee_only": 17,
+        "self_only": 3,
+        "self_and_callee": 2
+      },
+      "vector_closure_location_ranges": {
+        "self_only": 35,
+        "callee_only": 35,
+        "self_and_callee": 2
+      },
+      "atomic_mnemonic_sum_across_closures": {
+        "lock cmpxchg": 14,
+        "lock inc": 7,
+        "lock dec": 7,
+        "xchg": 4,
+        "lock or": 3,
+        "lock xadd": 2,
+        "lock and": 2
+      },
+      "atomic_mnemonic_ranges_containing": {
+        "lock cmpxchg": 7,
+        "lock inc": 6,
+        "lock dec": 6,
+        "xchg": 2,
+        "lock xadd": 2,
+        "lock or": 2,
+        "lock and": 1
+      },
+      "vector_mnemonic_sum_across_closures": {
+        "vtestps": 67,
+        "vpsignb": 61,
+        "vpmaskmovd": 2,
+        "vpsadbw": 2
+      },
+      "vector_mnemonic_ranges_containing": {
+        "vpsignb": 43,
+        "vtestps": 28,
+        "vpmaskmovd": 2,
+        "vpsadbw": 1
+      }
+    }
+  },
+  "baseline_comparison": {
+    "baseline_report": "aggregate_report_dispatch.json",
+    "baseline_self_ranges": 3198,
+    "baseline_full_ranges": 673,
+    "baseline_full_bytes": 103665,
+    "baseline_compiled_carried_ranges": 668,
+    "baseline_compiled_carried_bytes": 100433,
+    "delta_self_ranges": 206,
+    "delta_full_ranges": 94,
+    "delta_full_bytes": 29152,
+    "unchanged_static_ranges": 673,
+    "unchanged_static_bytes": 103665,
+    "lost_ranges_vs_compare_adapter": 0,
+    "carry_forward_safe": true,
+    "carry_forward_note": "verified_by_compare_adapter_set_diff_zero_regressions",
+    "carried_compiled_lower_bound": 668,
+    "carried_compiled_upper_bound": 668,
+    "exact_match_to_dispatch_baseline": false
+  },
+  "changed_only_compile_check": {
+    "status": "completed",
+    "compile_flags": [
+      "-arch",
+      "arm64",
+      "-O2",
+      "-std=c11",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c"
+    ],
+    "change_detection": "compare_adapter_set_diff",
+    "carry_forward_safe": true,
+    "total_changed_candidates": 94,
+    "is_tested_subset": false,
+    "attempted_ranges": 94,
+    "attempted_bytes": 29152,
+    "lifted_ok": 94,
+    "lift_failed": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok": 94,
+    "compiled_arm64_obj_ok_bytes": 29152,
+    "compiled_arm64_obj_ok_instructions": 6931,
+    "arch_verified_arm64_mh_object": 94,
+    "arch_mismatch": 0,
+    "compile_failed": 0,
+    "by_family": {
+      "atomic_only": {
+        "attempted_ranges": 22,
+        "attempted_bytes": 4459,
+        "lifted_ok": 22,
+        "compiled_ok": 22,
+        "compiled_ok_bytes": 4459,
+        "compiled_ok_instructions": 1137,
+        "lift_fail_codes": {}
+      },
+      "vector_only": {
+        "attempted_ranges": 72,
+        "attempted_bytes": 24693,
+        "lifted_ok": 72,
+        "compiled_ok": 72,
+        "compiled_ok_bytes": 24693,
+        "compiled_ok_instructions": 5794,
+        "lift_fail_codes": {}
+      }
+    },
+    "manifest_checks": {
+      "conditional_false_ok": 94,
+      "zero_embedded_ok": 94,
+      "zero_embedded_ro_array_ok": 94,
+      "pe_sha256_match_ok": 94,
+      "within_both_budgets_ok": 94,
+      "translators": {
+        "vector_extra": 94
+      },
+      "api_versions": {
+        "1.0": 94
+      },
+      "atomic_instructions_sum": 39,
+      "fence_instructions_sum": 0,
+      "vector_extra_instructions_sum": 132
+    }
+  },
+  "remaining_blockers_witness_summary": {
+    "self_ranges_any_dedup": {
+      "indirect_or_unproven_call_or_switch": 847,
+      "code_address": 521,
+      "unsupported": 332,
+      "absolute_address": 211,
+      "stack_abi": 20,
+      "stack_mismatch": 16,
+      "bad_flow": 13,
+      "loader_data": 12,
+      "exception_handler": 11,
+      "chained_unwind": 9,
+      "loader_reloc": 8
+    },
+    "callee_first_witness_on_self_ok_ranges": {
+      "callee_hard_blocked": 1523,
+      "unsupported": 591,
+      "indirect_or_unproven_call_or_switch": 301,
+      "code_address": 180,
+      "stack_abi": 17,
+      "stack_mismatch": 16,
+      "loader_reloc": 15,
+      "loader_data": 11,
+      "exception_handler": 2,
+      "no_unwind": 1,
+      "unknown_data": 1
+    },
+    "note": "With prover skipping disabled, self_ranges_any_dedup and sampled_instructions match dispatch exactly. Only callee_first_witness reflects DFS short-circuiting."
+  },
+  "artifacts_policy": {
+    "conditional_rules_used": false,
+    "linked_or_executed": false,
+    "retained_title_code_or_bytes_or_addresses": false,
+    "retained_translated_units_or_objects": false
+  },
+  "limitations": [
+    "Prover skipping is disabled so decoded reachability, sampled_instructions, and self issue sets match unmodified dispatch.",
+    "Short-circuit DFS records only the first non-_DYNAMIC callee blocker witness rather than exhaustive transitive callee issue histograms.",
+    "When --parity-samples 0 is used, parity status is explicitly 'not_requested' (not verified).",
+    "Compile-only arm64 -c verification with Mach-O MH_OBJECT checks does not verify runtime execution, linking, or Win64 OS/API behavior."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

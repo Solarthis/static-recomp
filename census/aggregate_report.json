@@ -1,0 +1,2931 @@
+{
+  "schema_version": 1,
+  "census_type": "full_pdata_offline_readonly_aggregate_census",
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "scanner_elapsed_seconds": 8.673,
+    "total_driver_elapsed_seconds": 11.31,
+    "scanner_max_rss_bytes": 27361280,
+    "scanner_max_rss_mib": 26.09,
+    "nice_priority": 15,
+    "threads": 1,
+    "capstone_version": "5.0",
+    "max_range_bytes_cap": 4194304,
+    "timed_out": false
+  },
+  "pdata_validation_and_overlaps": {
+    "inventory_api_version": "1.0",
+    "validation_counts": {
+      "total_slots": 299257,
+      "skipped_zero": 0,
+      "skipped_invalid_bounds": 0,
+      "skipped_non_exec": 0,
+      "skipped_unbacked_range": 0,
+      "skipped_chained": 0,
+      "skipped_overlap": 0
+    },
+    "stdin_range_overlaps": 0,
+    "valid_exec_ranges": 299257,
+    "total_covered_bytes": 92353193,
+    "ehandler_ranges": 499,
+    "uhandler_ranges": 593,
+    "chaininfo_ranges": 515,
+    "chained_lsb_ranges": 0
+  },
+  "totals": {
+    "ranges_scanned": 299257,
+    "bytes_scanned": 92353193,
+    "instructions_decoded": 22434097,
+    "skipped_oversized_ranges": 0,
+    "skipped_unmapped_ranges": 0,
+    "decode_gap_ranges": 6,
+    "decode_gap_events": 6,
+    "pilot_accepted_ranges": 927,
+    "pilot_accepted_bytes": 173446,
+    "pilot_accepted_insns": 53235,
+    "pilot_accepted_stack_only_ranges": 135,
+    "pilot_accepted_stack_only_bytes": 1449,
+    "pilot_accepted_stack_only_insns": 517,
+    "pilot_accepted_no_explicit_mem_ranges": 73,
+    "pilot_accepted_no_explicit_mem_bytes": 418,
+    "pilot_accepted_no_explicit_mem_insns": 204,
+    "pilot_accepted_ranges_pct": 0.3098,
+    "pilot_accepted_bytes_pct": 0.1878,
+    "pilot_accepted_insns_pct": 0.2373,
+    "pilot_accepted_stack_only_ranges_pct": 0.0451,
+    "pilot_accepted_stack_only_bytes_pct": 0.0016,
+    "pilot_accepted_stack_only_insns_pct": 0.0023,
+    "mean_bytes_per_insn": 4.117
+  },
+  "pilot_cross_validation": {
+    "sample_size": 1000,
+    "acceptance_agreements": 1000,
+    "acceptance_agreement_pct": 100.0,
+    "c_accepted_pilot_rejected": 0,
+    "c_rejected_pilot_accepted": 0,
+    "instruction_count_agreements": 1000,
+    "instruction_count_agreement_pct": 100.0,
+    "mismatch_categories": {}
+  },
+  "actual_vs_opportunity_bounds": {
+    "actual_translator_support_today": {
+      "pilot_lift_x86_64": {
+        "api_version": "1.0",
+        "supported_mnemonics": 131,
+        "target_abi": "SysV AMD64 Mach-O .o -> C11 (NOT Win64)",
+        "memory_model": "64 KiB bounds-checked stack buffer only (no heap/ptr/RIP-rel/TLS)",
+        "calls": "Intra-object relocated direct calls only (no PE direct/indirect/IAT calls)",
+        "simd_fp": "None",
+        "game_exe_syntactic_probe_accepted": {
+          "ranges": 927,
+          "ranges_pct": 0.3098,
+          "bytes": 173446,
+          "bytes_pct": 0.1878,
+          "instructions": 53235,
+          "instructions_pct": 0.2373
+        },
+        "game_exe_stack_only_memory_bound": {
+          "ranges": 135,
+          "ranges_pct": 0.0451,
+          "bytes": 1449,
+          "bytes_pct": 0.0016,
+          "instructions": 517,
+          "instructions_pct": 0.0023
+        },
+        "note": "Syntactic acceptance still does not supply Win64 ABI (rcx/rdx/r8/r9/shadow space) or runtime semantics."
+      },
+      "win64_lift_win64": {
+        "api_version": "1.0",
+        "scope": "COFF .obj integer-only Win64 ABI wrapper layered on pilot; strict internal-only REL32 calls; no PE loader, no RIP-rel, no heap/global mem, no SIMD, no indirect calls, no TLS/SEH.",
+        "game_exe_linked_pe_supported_ranges": 0
+      },
+      "readonly_data_resolver": {
+        "scope": "COFF .obj read-only IMAGE_REL_AMD64_REL32 data resolver -> ARM64 asm on small integer subset; no writable/BSS, no linked PE, no calls, no SIMD.",
+        "game_exe_linked_pe_supported_ranges": 0
+      },
+      "mod_test_translate": {
+        "scope": "Single manually sliced pure function demo (cooler.asi want_of); not a general PE translator.",
+        "game_exe_linked_pe_supported_ranges": 0
+      }
+    },
+    "opportunity_bounds_NOT_implemented": {
+      "pure_int_with_heap_and_internal_calls": {
+        "assumed_features": [
+          "non_stack_ptr_memory",
+          "direct_call_internal_start"
+        ],
+        "ranges": 16752,
+        "ranges_pct": 5.5979,
+        "bytes": 1412375,
+        "bytes_pct": 1.5293,
+        "instructions": 435756,
+        "instructions_pct": 1.9424
+      },
+      "pure_int_with_heap_calls_and_rip_rdata": {
+        "assumed_features": [
+          "non_stack_ptr_memory",
+          "direct_call_internal_start",
+          "rip_rel_rdata"
+        ],
+        "ranges": 20809,
+        "ranges_pct": 6.9536,
+        "bytes": 1711669,
+        "bytes_pct": 1.8534,
+        "instructions": 517210,
+        "instructions_pct": 2.3055
+      },
+      "int_with_all_rip_and_all_direct_indirect_calls": {
+        "assumed_features": [
+          "non_stack_ptr_memory",
+          "direct_call_internal_start",
+          "direct_call_unresolved",
+          "rip_rel_rdata",
+          "rip_rel_rw_other",
+          "indirect_call"
+        ],
+        "ranges": 129010,
+        "ranges_pct": 43.1101,
+        "bytes": 16500119,
+        "bytes_pct": 17.8663,
+        "instructions": 4543444,
+        "instructions_pct": 20.2524
+      },
+      "int_full_cf_plus_scalar_fp_no_vec": {
+        "assumed_features": [
+          "non_stack_ptr_memory",
+          "direct_call_internal_start",
+          "direct_call_unresolved",
+          "rip_rel_rdata",
+          "rip_rel_rw_other",
+          "indirect_call",
+          "ctrl_oor_or_indirect_jmp",
+          "simd_scalar_fp"
+        ],
+        "ranges": 177185,
+        "ranges_pct": 59.2083,
+        "bytes": 23369017,
+        "bytes_pct": 25.304,
+        "instructions": 6478233,
+        "instructions_pct": 28.8767
+      },
+      "all_except_256_fma_512": {
+        "assumed_features": [
+          "non_stack_ptr_memory",
+          "direct_call_internal_start",
+          "direct_call_unresolved",
+          "rip_rel_rdata",
+          "rip_rel_rw_other",
+          "indirect_call",
+          "ctrl_oor_or_indirect_jmp",
+          "simd_scalar_fp",
+          "simd_vec_128",
+          "other_isa_or_prefix_or_seg_or_sys"
+        ],
+        "ranges": 263543,
+        "ranges_pct": 88.0658,
+        "bytes": 56116372,
+        "bytes_pct": 60.7628,
+        "instructions": 14753478,
+        "instructions_pct": 65.7636
+      },
+      "pilot_without_simd_only_assuming_everything_else": {
+        "assumed_features": [
+          "direct_call_internal_start",
+          "direct_call_unresolved",
+          "rip_rel_rdata",
+          "rip_rel_other",
+          "indirect_call",
+          "indirect_jmp",
+          "branch_out_of_range_or_mid_insn",
+          "unsupported_gpr_or_misc",
+          "lock_or_rep_prefix",
+          "segment_override",
+          "system_or_fence_or_trap",
+          "decode_invalid_or_gap"
+        ],
+        "ranges": 198998,
+        "ranges_pct": 66.4974,
+        "bytes": 31689712,
+        "bytes_pct": 34.3136,
+        "instructions": 8659306,
+        "instructions_pct": 38.5989
+      },
+      "warning": "Opportunity bounds are syntactic instruction-class upper bounds ONLY. Reaching any stage requires implementing Win64 ABI, memory model, globals/BSS, IAT/HLE/COM, TLS, SEH/unwind, D3D12.X/Metal, RDNA2 shaders, etc."
+    }
+  },
+  "pilot_blocker_totals": {
+    "direct_call_internal_start": {
+      "ranges": 219083,
+      "bytes": 79264969,
+      "range_insns": 19051821,
+      "blocker_insns": 788229
+    },
+    "direct_call_unresolved": {
+      "ranges": 206449,
+      "bytes": 75114808,
+      "range_insns": 17975583,
+      "blocker_insns": 653654
+    },
+    "rip_rel_rdata": {
+      "ranges": 44882,
+      "bytes": 18011835,
+      "range_insns": 4074753,
+      "blocker_insns": 73390
+    },
+    "rip_rel_other": {
+      "ranges": 126721,
+      "bytes": 55613402,
+      "range_insns": 13048686,
+      "blocker_insns": 766945
+    },
+    "indirect_call": {
+      "ranges": 44539,
+      "bytes": 27496034,
+      "range_insns": 6483240,
+      "blocker_insns": 109131
+    },
+    "indirect_jmp": {
+      "ranges": 7696,
+      "bytes": 4064336,
+      "range_insns": 981558,
+      "blocker_insns": 8225
+    },
+    "simd_scalar_fp": {
+      "ranges": 52690,
+      "bytes": 39152614,
+      "range_insns": 8607331,
+      "blocker_insns": 543476
+    },
+    "simd_vec_128": {
+      "ranges": 92136,
+      "bytes": 58798992,
+      "range_insns": 13285372,
+      "blocker_insns": 2173114
+    },
+    "simd_vec_256_fma_512": {
+      "ranges": 35714,
+      "bytes": 36236821,
+      "range_insns": 7680619,
+      "blocker_insns": 442541
+    },
+    "branch_out_of_range_or_mid_insn": {
+      "ranges": 59491,
+      "bytes": 14613611,
+      "range_insns": 3747806,
+      "blocker_insns": 64502
+    },
+    "unsupported_gpr_or_misc": {
+      "ranges": 35511,
+      "bytes": 28779382,
+      "range_insns": 6860866,
+      "blocker_insns": 96298
+    },
+    "lock_or_rep_prefix": {
+      "ranges": 16126,
+      "bytes": 9693341,
+      "range_insns": 2341235,
+      "blocker_insns": 51243
+    },
+    "segment_override": {
+      "ranges": 12615,
+      "bytes": 12150758,
+      "range_insns": 2648285,
+      "blocker_insns": 53053
+    },
+    "system_or_fence_or_trap": {
+      "ranges": 8831,
+      "bytes": 6983788,
+      "range_insns": 1700104,
+      "blocker_insns": 11312
+    },
+    "decode_invalid_or_gap": {
+      "ranges": 6,
+      "bytes": 5480,
+      "range_insns": 0,
+      "blocker_insns": 6
+    }
+  },
+  "planner_axis_totals": {
+    "direct_call_internal_start": {
+      "ranges": 219083,
+      "bytes": 79264969,
+      "range_insns": 19051821
+    },
+    "direct_call_unresolved": {
+      "ranges": 206449,
+      "bytes": 75114808,
+      "range_insns": 17975583
+    },
+    "rip_rel_rdata": {
+      "ranges": 83354,
+      "bytes": 49051906,
+      "range_insns": 10853812
+    },
+    "rip_rel_rw_other": {
+      "ranges": 130336,
+      "bytes": 57598012,
+      "range_insns": 13476305
+    },
+    "non_stack_ptr_memory": {
+      "ranges": 246768,
+      "bytes": 87948645,
+      "range_insns": 21369146
+    },
+    "indirect_call": {
+      "ranges": 44539,
+      "bytes": 27496034,
+      "range_insns": 6483240
+    },
+    "simd_scalar_fp": {
+      "ranges": 52690,
+      "bytes": 39152614,
+      "range_insns": 8607331
+    },
+    "simd_vec_128": {
+      "ranges": 92136,
+      "bytes": 58798992,
+      "range_insns": 13285372
+    },
+    "simd_vec_256_fma_512": {
+      "ranges": 35714,
+      "bytes": 36236821,
+      "range_insns": 7680619
+    },
+    "ctrl_oor_or_indirect_jmp": {
+      "ranges": 65913,
+      "bytes": 17901671,
+      "range_insns": 4534351
+    },
+    "other_isa_or_prefix_or_seg_or_sys": {
+      "ranges": 57165,
+      "bytes": 39599857,
+      "range_insns": 9336531
+    }
+  },
+  "pilot_blocker_combinations": {
+    "distinct_nonempty_combos": 2744,
+    "blocker_count_per_range_distribution": {
+      "0": {
+        "ranges": 927,
+        "ranges_pct": 0.3098,
+        "bytes": 173446,
+        "bytes_pct": 0.1878,
+        "instructions": 53235,
+        "instructions_pct": 0.2373
+      },
+      "1": {
+        "ranges": 37170,
+        "ranges_pct": 12.4208,
+        "bytes": 3103240,
+        "bytes_pct": 3.3602,
+        "instructions": 949079,
+        "instructions_pct": 4.2305
+      },
+      "2": {
+        "ranges": 76648,
+        "ranges_pct": 25.6128,
+        "bytes": 8647859,
+        "bytes_pct": 9.3639,
+        "instructions": 2462728,
+        "instructions_pct": 10.9776
+      },
+      "3": {
+        "ranges": 82303,
+        "ranges_pct": 27.5024,
+        "bytes": 14885300,
+        "bytes_pct": 16.1178,
+        "instructions": 3867279,
+        "instructions_pct": 17.2384
+      },
+      "4": {
+        "ranges": 43319,
+        "ranges_pct": 14.4755,
+        "bytes": 14050804,
+        "bytes_pct": 15.2142,
+        "instructions": 3512331,
+        "instructions_pct": 15.6562
+      },
+      "5": {
+        "ranges": 27525,
+        "ranges_pct": 9.1978,
+        "bytes": 14323784,
+        "bytes_pct": 15.5098,
+        "instructions": 3392387,
+        "instructions_pct": 15.1216
+      },
+      "6": {
+        "ranges": 15806,
+        "ranges_pct": 5.2817,
+        "bytes": 12524354,
+        "bytes_pct": 13.5614,
+        "instructions": 2849209,
+        "instructions_pct": 12.7004
+      },
+      "7": {
+        "ranges": 8797,
+        "ranges_pct": 2.9396,
+        "bytes": 10245704,
+        "bytes_pct": 11.094,
+        "instructions": 2256309,
+        "instructions_pct": 10.0575
+      },
+      "8": {
+        "ranges": 4231,
+        "ranges_pct": 1.4138,
+        "bytes": 7738940,
+        "bytes_pct": 8.3797,
+        "instructions": 1661426,
+        "instructions_pct": 7.4058
+      },
+      "9": {
+        "ranges": 1677,
+        "ranges_pct": 0.5604,
+        "bytes": 3817709,
+        "bytes_pct": 4.1338,
+        "instructions": 818316,
+        "instructions_pct": 3.6476
+      },
+      "10": {
+        "ranges": 601,
+        "ranges_pct": 0.2008,
+        "bytes": 1731168,
+        "bytes_pct": 1.8745,
+        "instructions": 370363,
+        "instructions_pct": 1.6509
+      },
+      "11": {
+        "ranges": 194,
+        "ranges_pct": 0.0648,
+        "bytes": 766010,
+        "bytes_pct": 0.8294,
+        "instructions": 165047,
+        "instructions_pct": 0.7357
+      },
+      "12": {
+        "ranges": 54,
+        "ranges_pct": 0.018,
+        "bytes": 278467,
+        "bytes_pct": 0.3015,
+        "instructions": 62560,
+        "instructions_pct": 0.2789
+      },
+      "13": {
+        "ranges": 4,
+        "ranges_pct": 0.0013,
+        "bytes": 42882,
+        "bytes_pct": 0.0464,
+        "instructions": 9500,
+        "instructions_pct": 0.0423
+      },
+      "14": {
+        "ranges": 1,
+        "ranges_pct": 0.0003,
+        "bytes": 23526,
+        "bytes_pct": 0.0255,
+        "instructions": 4328,
+        "instructions_pct": 0.0193
+      }
+    },
+    "sole_blocker_unlocks": {
+      "direct_call_internal_start": {
+        "ranges_blocked_solely_by_this": 15825,
+        "ranges_pct": 5.2881,
+        "bytes_blocked_solely_by_this": 1238929,
+        "bytes_pct": 1.3415,
+        "instructions_blocked_solely_by_this": 382521,
+        "instructions_pct": 1.7051
+      },
+      "direct_call_unresolved": {
+        "ranges_blocked_solely_by_this": 17552,
+        "ranges_pct": 5.8652,
+        "bytes_blocked_solely_by_this": 1332845,
+        "bytes_pct": 1.4432,
+        "instructions_blocked_solely_by_this": 406520,
+        "instructions_pct": 1.8121
+      },
+      "rip_rel_rdata": {
+        "ranges_blocked_solely_by_this": 15,
+        "ranges_pct": 0.005,
+        "bytes_blocked_solely_by_this": 2097,
+        "bytes_pct": 0.0023,
+        "instructions_blocked_solely_by_this": 608,
+        "instructions_pct": 0.0027
+      },
+      "rip_rel_other": {
+        "ranges_blocked_solely_by_this": 770,
+        "ranges_pct": 0.2573,
+        "bytes_blocked_solely_by_this": 148311,
+        "bytes_pct": 0.1606,
+        "instructions_blocked_solely_by_this": 42554,
+        "instructions_pct": 0.1897
+      },
+      "indirect_call": {
+        "ranges_blocked_solely_by_this": 2459,
+        "ranges_pct": 0.8217,
+        "bytes_blocked_solely_by_this": 233098,
+        "bytes_pct": 0.2524,
+        "instructions_blocked_solely_by_this": 77753,
+        "instructions_pct": 0.3466
+      },
+      "indirect_jmp": {
+        "ranges_blocked_solely_by_this": 12,
+        "ranges_pct": 0.004,
+        "bytes_blocked_solely_by_this": 1519,
+        "bytes_pct": 0.0016,
+        "instructions_blocked_solely_by_this": 472,
+        "instructions_pct": 0.0021
+      },
+      "simd_scalar_fp": {
+        "ranges_blocked_solely_by_this": 53,
+        "ranges_pct": 0.0177,
+        "bytes_blocked_solely_by_this": 23162,
+        "bytes_pct": 0.0251,
+        "instructions_blocked_solely_by_this": 6274,
+        "instructions_pct": 0.028
+      },
+      "simd_vec_128": {
+        "ranges_blocked_solely_by_this": 121,
+        "ranges_pct": 0.0404,
+        "bytes_blocked_solely_by_this": 49701,
+        "bytes_pct": 0.0538,
+        "instructions_blocked_solely_by_this": 13080,
+        "instructions_pct": 0.0583
+      },
+      "simd_vec_256_fma_512": {
+        "ranges_blocked_solely_by_this": 0,
+        "ranges_pct": 0.0,
+        "bytes_blocked_solely_by_this": 0,
+        "bytes_pct": 0.0,
+        "instructions_blocked_solely_by_this": 0,
+        "instructions_pct": 0.0
+      },
+      "branch_out_of_range_or_mid_insn": {
+        "ranges_blocked_solely_by_this": 196,
+        "ranges_pct": 0.0655,
+        "bytes_blocked_solely_by_this": 11274,
+        "bytes_pct": 0.0122,
+        "instructions_blocked_solely_by_this": 3473,
+        "instructions_pct": 0.0155
+      },
+      "unsupported_gpr_or_misc": {
+        "ranges_blocked_solely_by_this": 120,
+        "ranges_pct": 0.0401,
+        "bytes_blocked_solely_by_this": 51922,
+        "bytes_pct": 0.0562,
+        "instructions_blocked_solely_by_this": 14408,
+        "instructions_pct": 0.0642
+      },
+      "lock_or_rep_prefix": {
+        "ranges_blocked_solely_by_this": 25,
+        "ranges_pct": 0.0084,
+        "bytes_blocked_solely_by_this": 3870,
+        "bytes_pct": 0.0042,
+        "instructions_blocked_solely_by_this": 1114,
+        "instructions_pct": 0.005
+      },
+      "segment_override": {
+        "ranges_blocked_solely_by_this": 2,
+        "ranges_pct": 0.0007,
+        "bytes_blocked_solely_by_this": 180,
+        "bytes_pct": 0.0002,
+        "instructions_blocked_solely_by_this": 52,
+        "instructions_pct": 0.0002
+      },
+      "system_or_fence_or_trap": {
+        "ranges_blocked_solely_by_this": 14,
+        "ranges_pct": 0.0047,
+        "bytes_blocked_solely_by_this": 852,
+        "bytes_pct": 0.0009,
+        "instructions_blocked_solely_by_this": 250,
+        "instructions_pct": 0.0011
+      },
+      "decode_invalid_or_gap": {
+        "ranges_blocked_solely_by_this": 6,
+        "ranges_pct": 0.002,
+        "bytes_blocked_solely_by_this": 5480,
+        "bytes_pct": 0.0059,
+        "instructions_blocked_solely_by_this": 0,
+        "instructions_pct": 0.0
+      }
+    },
+    "top_exact_combos_by_ranges": [
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other",
+        "bit_count": 3,
+        "ranges": 28936,
+        "ranges_pct": 9.6693,
+        "bytes": 4231537,
+        "bytes_pct": 4.5819,
+        "instructions": 1040820,
+        "instructions_pct": 4.6395
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved",
+        "bit_count": 2,
+        "ranges": 21394,
+        "ranges_pct": 7.149,
+        "bytes": 2851364,
+        "bytes_pct": 3.0875,
+        "instructions": 858209,
+        "instructions_pct": 3.8255
+      },
+      {
+        "combo": "direct_call_unresolved",
+        "bit_count": 1,
+        "ranges": 17552,
+        "ranges_pct": 5.8652,
+        "bytes": 1332845,
+        "bytes_pct": 1.4432,
+        "instructions": 406520,
+        "instructions_pct": 1.8121
+      },
+      {
+        "combo": "direct_call_internal_start",
+        "bit_count": 1,
+        "ranges": 15825,
+        "ranges_pct": 5.2881,
+        "bytes": 1238929,
+        "bytes_pct": 1.3415,
+        "instructions": 382521,
+        "instructions_pct": 1.7051
+      },
+      {
+        "combo": "direct_call_unresolved + rip_rel_rdata",
+        "bit_count": 2,
+        "ranges": 10021,
+        "ranges_pct": 3.3486,
+        "bytes": 656613,
+        "bytes_pct": 0.711,
+        "instructions": 175048,
+        "instructions_pct": 0.7803
+      },
+      {
+        "combo": "direct_call_internal_start + branch_out_of_range_or_mid_insn",
+        "bit_count": 2,
+        "ranges": 7722,
+        "ranges_pct": 2.5804,
+        "bytes": 576370,
+        "bytes_pct": 0.6241,
+        "instructions": 177207,
+        "instructions_pct": 0.7899
+      },
+      {
+        "combo": "direct_call_unresolved + branch_out_of_range_or_mid_insn",
+        "bit_count": 2,
+        "ranges": 6781,
+        "ranges_pct": 2.2659,
+        "bytes": 489085,
+        "bytes_pct": 0.5296,
+        "instructions": 152029,
+        "instructions_pct": 0.6777
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_other",
+        "bit_count": 2,
+        "ranges": 6144,
+        "ranges_pct": 2.0531,
+        "bytes": 778645,
+        "bytes_pct": 0.8431,
+        "instructions": 204028,
+        "instructions_pct": 0.9095
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + branch_out_of_range_or_mid_insn",
+        "bit_count": 3,
+        "ranges": 5773,
+        "ranges_pct": 1.9291,
+        "bytes": 863545,
+        "bytes_pct": 0.935,
+        "instructions": 258783,
+        "instructions_pct": 1.1535
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_other + branch_out_of_range_or_mid_insn",
+        "bit_count": 3,
+        "ranges": 5013,
+        "ranges_pct": 1.6751,
+        "bytes": 527514,
+        "bytes_pct": 0.5712,
+        "instructions": 138659,
+        "instructions_pct": 0.6181
+      },
+      {
+        "combo": "direct_call_unresolved + rip_rel_other",
+        "bit_count": 2,
+        "ranges": 4063,
+        "ranges_pct": 1.3577,
+        "bytes": 525581,
+        "bytes_pct": 0.5691,
+        "instructions": 134501,
+        "instructions_pct": 0.5995
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rdata",
+        "bit_count": 2,
+        "ranges": 4042,
+        "ranges_pct": 1.3507,
+        "bytes": 297197,
+        "bytes_pct": 0.3218,
+        "instructions": 80846,
+        "instructions_pct": 0.3604
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + simd_scalar_fp + simd_vec_128",
+        "bit_count": 4,
+        "ranges": 4005,
+        "ranges_pct": 1.3383,
+        "bytes": 1398153,
+        "bytes_pct": 1.5139,
+        "instructions": 349645,
+        "instructions_pct": 1.5585
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata",
+        "bit_count": 3,
+        "ranges": 3920,
+        "ranges_pct": 1.3099,
+        "bytes": 671357,
+        "bytes_pct": 0.7269,
+        "instructions": 183748,
+        "instructions_pct": 0.8191
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + branch_out_of_range_or_mid_insn",
+        "bit_count": 4,
+        "ranges": 3448,
+        "ranges_pct": 1.1522,
+        "bytes": 621730,
+        "bytes_pct": 0.6732,
+        "instructions": 166723,
+        "instructions_pct": 0.7432
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + simd_vec_128",
+        "bit_count": 3,
+        "ranges": 3425,
+        "ranges_pct": 1.1445,
+        "bytes": 947123,
+        "bytes_pct": 1.0255,
+        "instructions": 255075,
+        "instructions_pct": 1.137
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 5,
+        "ranges": 2903,
+        "ranges_pct": 0.9701,
+        "bytes": 2704720,
+        "bytes_pct": 2.9287,
+        "instructions": 555605,
+        "instructions_pct": 2.4766
+      },
+      {
+        "combo": "direct_call_internal_start + simd_vec_128",
+        "bit_count": 2,
+        "ranges": 2880,
+        "ranges_pct": 0.9624,
+        "bytes": 335306,
+        "bytes_pct": 0.3631,
+        "instructions": 91002,
+        "instructions_pct": 0.4056
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + unsupported_gpr_or_misc",
+        "bit_count": 4,
+        "ranges": 2460,
+        "ranges_pct": 0.822,
+        "bytes": 936534,
+        "bytes_pct": 1.0141,
+        "instructions": 252324,
+        "instructions_pct": 1.1247
+      },
+      {
+        "combo": "indirect_call",
+        "bit_count": 1,
+        "ranges": 2459,
+        "ranges_pct": 0.8217,
+        "bytes": 233098,
+        "bytes_pct": 0.2524,
+        "instructions": 77753,
+        "instructions_pct": 0.3466
+      },
+      {
+        "combo": "direct_call_internal_start + simd_scalar_fp + simd_vec_128",
+        "bit_count": 3,
+        "ranges": 2252,
+        "ranges_pct": 0.7525,
+        "bytes": 408952,
+        "bytes_pct": 0.4428,
+        "instructions": 102433,
+        "instructions_pct": 0.4566
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_other + simd_vec_128 + branch_out_of_range_or_mid_insn",
+        "bit_count": 4,
+        "ranges": 2129,
+        "ranges_pct": 0.7114,
+        "bytes": 224358,
+        "bytes_pct": 0.2429,
+        "instructions": 61481,
+        "instructions_pct": 0.2741
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + indirect_call",
+        "bit_count": 3,
+        "ranges": 1969,
+        "ranges_pct": 0.658,
+        "bytes": 516468,
+        "bytes_pct": 0.5592,
+        "instructions": 149580,
+        "instructions_pct": 0.6668
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + simd_scalar_fp + simd_vec_128",
+        "bit_count": 5,
+        "ranges": 1908,
+        "ranges_pct": 0.6376,
+        "bytes": 910828,
+        "bytes_pct": 0.9862,
+        "instructions": 220437,
+        "instructions_pct": 0.9826
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_other + unsupported_gpr_or_misc",
+        "bit_count": 3,
+        "ranges": 1899,
+        "ranges_pct": 0.6346,
+        "bytes": 701850,
+        "bytes_pct": 0.76,
+        "instructions": 197765,
+        "instructions_pct": 0.8815
+      }
+    ],
+    "top_exact_combos_by_bytes": [
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other",
+        "bit_count": 3,
+        "ranges": 28936,
+        "ranges_pct": 9.6693,
+        "bytes": 4231537,
+        "bytes_pct": 4.5819,
+        "instructions": 1040820,
+        "instructions_pct": 4.6395
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved",
+        "bit_count": 2,
+        "ranges": 21394,
+        "ranges_pct": 7.149,
+        "bytes": 2851364,
+        "bytes_pct": 3.0875,
+        "instructions": 858209,
+        "instructions_pct": 3.8255
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 5,
+        "ranges": 2903,
+        "ranges_pct": 0.9701,
+        "bytes": 2704720,
+        "bytes_pct": 2.9287,
+        "instructions": 555605,
+        "instructions_pct": 2.4766
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 6,
+        "ranges": 1758,
+        "ranges_pct": 0.5875,
+        "bytes": 1824454,
+        "bytes_pct": 1.9755,
+        "instructions": 380091,
+        "instructions_pct": 1.6943
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + indirect_call + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512 + unsupported_gpr_or_misc",
+        "bit_count": 8,
+        "ranges": 722,
+        "ranges_pct": 0.2413,
+        "bytes": 1691109,
+        "bytes_pct": 1.8311,
+        "instructions": 358242,
+        "instructions_pct": 1.5969
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512 + unsupported_gpr_or_misc",
+        "bit_count": 7,
+        "ranges": 1000,
+        "ranges_pct": 0.3342,
+        "bytes": 1507247,
+        "bytes_pct": 1.632,
+        "instructions": 324310,
+        "instructions_pct": 1.4456
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + indirect_call + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 7,
+        "ranges": 930,
+        "ranges_pct": 0.3108,
+        "bytes": 1445134,
+        "bytes_pct": 1.5648,
+        "instructions": 300212,
+        "instructions_pct": 1.3382
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + simd_scalar_fp + simd_vec_128",
+        "bit_count": 4,
+        "ranges": 4005,
+        "ranges_pct": 1.3383,
+        "bytes": 1398153,
+        "bytes_pct": 1.5139,
+        "instructions": 349645,
+        "instructions_pct": 1.5585
+      },
+      {
+        "combo": "direct_call_unresolved",
+        "bit_count": 1,
+        "ranges": 17552,
+        "ranges_pct": 5.8652,
+        "bytes": 1332845,
+        "bytes_pct": 1.4432,
+        "instructions": 406520,
+        "instructions_pct": 1.8121
+      },
+      {
+        "combo": "direct_call_internal_start",
+        "bit_count": 1,
+        "ranges": 15825,
+        "ranges_pct": 5.2881,
+        "bytes": 1238929,
+        "bytes_pct": 1.3415,
+        "instructions": 382521,
+        "instructions_pct": 1.7051
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + indirect_call + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 6,
+        "ranges": 999,
+        "ranges_pct": 0.3338,
+        "bytes": 1152321,
+        "bytes_pct": 1.2477,
+        "instructions": 237594,
+        "instructions_pct": 1.0591
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + indirect_call",
+        "bit_count": 4,
+        "ranges": 1675,
+        "ranges_pct": 0.5597,
+        "bytes": 1144095,
+        "bytes_pct": 1.2388,
+        "instructions": 280749,
+        "instructions_pct": 1.2514
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + simd_vec_128",
+        "bit_count": 3,
+        "ranges": 3425,
+        "ranges_pct": 1.1445,
+        "bytes": 947123,
+        "bytes_pct": 1.0255,
+        "instructions": 255075,
+        "instructions_pct": 1.137
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + unsupported_gpr_or_misc",
+        "bit_count": 4,
+        "ranges": 2460,
+        "ranges_pct": 0.822,
+        "bytes": 936534,
+        "bytes_pct": 1.0141,
+        "instructions": 252324,
+        "instructions_pct": 1.1247
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_other + simd_scalar_fp + simd_vec_128",
+        "bit_count": 5,
+        "ranges": 1908,
+        "ranges_pct": 0.6376,
+        "bytes": 910828,
+        "bytes_pct": 0.9862,
+        "instructions": 220437,
+        "instructions_pct": 0.9826
+      }
+    ],
+    "top_pairwise_overlaps": [
+      {
+        "a": "direct_call_internal_start",
+        "b": "direct_call_unresolved",
+        "ranges": 140477,
+        "ranges_pct": 46.9419,
+        "bytes": 65554646,
+        "instructions": 15481486,
+        "overlap_coeff_pct": 68.04
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "rip_rel_other",
+        "ranges": 106632,
+        "ranges_pct": 35.6322,
+        "bytes": 51009103,
+        "instructions": 11898761,
+        "overlap_coeff_pct": 84.15
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "rip_rel_other",
+        "ranges": 92321,
+        "ranges_pct": 30.8501,
+        "bytes": 47907189,
+        "instructions": 11072938,
+        "overlap_coeff_pct": 72.85
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "simd_vec_128",
+        "ranges": 72951,
+        "ranges_pct": 24.3774,
+        "bytes": 52018768,
+        "instructions": 11709662,
+        "overlap_coeff_pct": 79.18
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "simd_vec_128",
+        "ranges": 65201,
+        "ranges_pct": 21.7876,
+        "bytes": 50104650,
+        "instructions": 11251520,
+        "overlap_coeff_pct": 70.77
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "branch_out_of_range_or_mid_insn",
+        "ranges": 45032,
+        "ranges_pct": 15.0479,
+        "bytes": 12736475,
+        "instructions": 3223454,
+        "overlap_coeff_pct": 75.7
+      },
+      {
+        "a": "simd_scalar_fp",
+        "b": "simd_vec_128",
+        "ranges": 44572,
+        "ranges_pct": 14.8942,
+        "bytes": 37289192,
+        "instructions": 8118154,
+        "overlap_coeff_pct": 84.59
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "simd_scalar_fp",
+        "ranges": 43100,
+        "ranges_pct": 14.4023,
+        "bytes": 35607912,
+        "instructions": 7822242,
+        "overlap_coeff_pct": 81.8
+      },
+      {
+        "a": "rip_rel_other",
+        "b": "simd_vec_128",
+        "ranges": 41361,
+        "ranges_pct": 13.8212,
+        "bytes": 36456835,
+        "instructions": 8130395,
+        "overlap_coeff_pct": 44.89
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "simd_scalar_fp",
+        "ranges": 39546,
+        "ranges_pct": 13.2147,
+        "bytes": 34478276,
+        "instructions": 7549381,
+        "overlap_coeff_pct": 75.05
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "branch_out_of_range_or_mid_insn",
+        "ranges": 35822,
+        "ranges_pct": 11.9703,
+        "bytes": 11525011,
+        "instructions": 2904238,
+        "overlap_coeff_pct": 60.21
+      },
+      {
+        "a": "simd_vec_128",
+        "b": "simd_vec_256_fma_512",
+        "ranges": 35565,
+        "ranges_pct": 11.8844,
+        "bytes": 36201805,
+        "instructions": 7672199,
+        "overlap_coeff_pct": 99.58
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "rip_rel_rdata",
+        "ranges": 34515,
+        "ranges_pct": 11.5336,
+        "bytes": 16114034,
+        "instructions": 3617996,
+        "overlap_coeff_pct": 76.9
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "indirect_call",
+        "ranges": 31829,
+        "ranges_pct": 10.636,
+        "bytes": 25188798,
+        "instructions": 5842740,
+        "overlap_coeff_pct": 71.46
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "unsupported_gpr_or_misc",
+        "ranges": 28911,
+        "ranges_pct": 9.6609,
+        "bytes": 26275767,
+        "instructions": 6214502,
+        "overlap_coeff_pct": 81.41
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "indirect_call",
+        "ranges": 28700,
+        "ranges_pct": 9.5904,
+        "bytes": 24225860,
+        "instructions": 5591309,
+        "overlap_coeff_pct": 64.44
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "simd_vec_256_fma_512",
+        "ranges": 28027,
+        "ranges_pct": 9.3655,
+        "bytes": 32160039,
+        "instructions": 6813692,
+        "overlap_coeff_pct": 78.48
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "rip_rel_rdata",
+        "ranges": 27999,
+        "ranges_pct": 9.3562,
+        "bytes": 15952861,
+        "instructions": 3566583,
+        "overlap_coeff_pct": 62.38
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "simd_vec_256_fma_512",
+        "ranges": 27044,
+        "ranges_pct": 9.037,
+        "bytes": 31701462,
+        "instructions": 6719167,
+        "overlap_coeff_pct": 75.72
+      },
+      {
+        "a": "rip_rel_other",
+        "b": "branch_out_of_range_or_mid_insn",
+        "ranges": 26368,
+        "ranges_pct": 8.8112,
+        "bytes": 9225017,
+        "instructions": 2255892,
+        "overlap_coeff_pct": 44.32
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "unsupported_gpr_or_misc",
+        "ranges": 25531,
+        "ranges_pct": 8.5315,
+        "bytes": 24691248,
+        "instructions": 5785350,
+        "overlap_coeff_pct": 71.9
+      },
+      {
+        "a": "rip_rel_other",
+        "b": "unsupported_gpr_or_misc",
+        "ranges": 25236,
+        "ranges_pct": 8.4329,
+        "bytes": 23053462,
+        "instructions": 5434775,
+        "overlap_coeff_pct": 71.07
+      },
+      {
+        "a": "rip_rel_other",
+        "b": "simd_scalar_fp",
+        "ranges": 23580,
+        "ranges_pct": 7.8795,
+        "bytes": 24605382,
+        "instructions": 5365888,
+        "overlap_coeff_pct": 44.75
+      },
+      {
+        "a": "rip_rel_other",
+        "b": "indirect_call",
+        "ranges": 21484,
+        "ranges_pct": 7.1791,
+        "bytes": 19532908,
+        "instructions": 4482898,
+        "overlap_coeff_pct": 48.24
+      },
+      {
+        "a": "simd_scalar_fp",
+        "b": "simd_vec_256_fma_512",
+        "ranges": 20403,
+        "ranges_pct": 6.8179,
+        "bytes": 26086904,
+        "instructions": 5406048,
+        "overlap_coeff_pct": 57.13
+      }
+    ]
+  },
+  "planner_axis_combinations": {
+    "distinct_nonempty_combos": 1015,
+    "blocker_count_per_range_distribution": {
+      "0": {
+        "ranges": 135,
+        "ranges_pct": 0.0451,
+        "bytes": 1449,
+        "bytes_pct": 0.0016,
+        "instructions": 517,
+        "instructions_pct": 0.0023
+      },
+      "1": {
+        "ranges": 12423,
+        "ranges_pct": 4.1513,
+        "bytes": 628725,
+        "bytes_pct": 0.6808,
+        "instructions": 198599,
+        "instructions_pct": 0.8853
+      },
+      "2": {
+        "ranges": 39896,
+        "ranges_pct": 13.3317,
+        "bytes": 3429785,
+        "bytes_pct": 3.7138,
+        "instructions": 1034636,
+        "instructions_pct": 4.6119
+      },
+      "3": {
+        "ranges": 84610,
+        "ranges_pct": 28.2734,
+        "bytes": 9890224,
+        "bytes_pct": 10.7091,
+        "instructions": 2701436,
+        "instructions_pct": 12.0417
+      },
+      "4": {
+        "ranges": 57977,
+        "ranges_pct": 19.3736,
+        "bytes": 12029311,
+        "bytes_pct": 13.0253,
+        "instructions": 3247193,
+        "instructions_pct": 14.4744
+      },
+      "5": {
+        "ranges": 39864,
+        "ranges_pct": 13.321,
+        "bytes": 12511568,
+        "bytes_pct": 13.5475,
+        "instructions": 3163868,
+        "instructions_pct": 14.1029
+      },
+      "6": {
+        "ranges": 26767,
+        "ranges_pct": 8.9445,
+        "bytes": 12414085,
+        "bytes_pct": 13.442,
+        "instructions": 3023398,
+        "instructions_pct": 13.4768
+      },
+      "7": {
+        "ranges": 16969,
+        "ranges_pct": 5.6704,
+        "bytes": 12098714,
+        "bytes_pct": 13.1005,
+        "instructions": 2755057,
+        "instructions_pct": 12.2807
+      },
+      "8": {
+        "ranges": 11125,
+        "ranges_pct": 3.7175,
+        "bytes": 11347927,
+        "bytes_pct": 12.2875,
+        "instructions": 2496469,
+        "instructions_pct": 11.128
+      },
+      "9": {
+        "ranges": 6672,
+        "ranges_pct": 2.2295,
+        "bytes": 10623443,
+        "bytes_pct": 11.5031,
+        "instructions": 2259224,
+        "instructions_pct": 10.0705
+      },
+      "10": {
+        "ranges": 2568,
+        "ranges_pct": 0.8581,
+        "bytes": 6397215,
+        "bytes_pct": 6.9269,
+        "instructions": 1347435,
+        "instructions_pct": 6.0062
+      },
+      "11": {
+        "ranges": 251,
+        "ranges_pct": 0.0839,
+        "bytes": 980747,
+        "bytes_pct": 1.062,
+        "instructions": 206265,
+        "instructions_pct": 0.9194
+      }
+    },
+    "sole_blocker_unlocks": {
+      "direct_call_internal_start": {
+        "ranges_blocked_solely_by_this": 4074,
+        "ranges_pct": 1.3614,
+        "bytes_blocked_solely_by_this": 141682,
+        "bytes_pct": 0.1534,
+        "instructions_blocked_solely_by_this": 45979,
+        "instructions_pct": 0.205
+      },
+      "direct_call_unresolved": {
+        "ranges_blocked_solely_by_this": 7503,
+        "ranges_pct": 2.5072,
+        "bytes_blocked_solely_by_this": 297206,
+        "bytes_pct": 0.3218,
+        "instructions_blocked_solely_by_this": 97958,
+        "instructions_pct": 0.4366
+      },
+      "rip_rel_rdata": {
+        "ranges_blocked_solely_by_this": 0,
+        "ranges_pct": 0.0,
+        "bytes_blocked_solely_by_this": 0,
+        "bytes_pct": 0.0,
+        "instructions_blocked_solely_by_this": 0,
+        "instructions_pct": 0.0
+      },
+      "rip_rel_rw_other": {
+        "ranges_blocked_solely_by_this": 2,
+        "ranges_pct": 0.0007,
+        "bytes_blocked_solely_by_this": 11209,
+        "bytes_pct": 0.0121,
+        "instructions_blocked_solely_by_this": 1609,
+        "instructions_pct": 0.0072
+      },
+      "non_stack_ptr_memory": {
+        "ranges_blocked_solely_by_this": 792,
+        "ranges_pct": 0.2647,
+        "bytes_blocked_solely_by_this": 171997,
+        "bytes_pct": 0.1862,
+        "instructions_blocked_solely_by_this": 52718,
+        "instructions_pct": 0.235
+      },
+      "indirect_call": {
+        "ranges_blocked_solely_by_this": 0,
+        "ranges_pct": 0.0,
+        "bytes_blocked_solely_by_this": 0,
+        "bytes_pct": 0.0,
+        "instructions_blocked_solely_by_this": 0,
+        "instructions_pct": 0.0
+      },
+      "simd_scalar_fp": {
+        "ranges_blocked_solely_by_this": 0,
+        "ranges_pct": 0.0,
+        "bytes_blocked_solely_by_this": 0,
+        "bytes_pct": 0.0,
+        "instructions_blocked_solely_by_this": 0,
+        "instructions_pct": 0.0
+      },
+      "simd_vec_128": {
+        "ranges_blocked_solely_by_this": 3,
+        "ranges_pct": 0.001,
+        "bytes_blocked_solely_by_this": 54,
+        "bytes_pct": 0.0001,
+        "instructions_blocked_solely_by_this": 18,
+        "instructions_pct": 0.0001
+      },
+      "simd_vec_256_fma_512": {
+        "ranges_blocked_solely_by_this": 0,
+        "ranges_pct": 0.0,
+        "bytes_blocked_solely_by_this": 0,
+        "bytes_pct": 0.0,
+        "instructions_blocked_solely_by_this": 0,
+        "instructions_pct": 0.0
+      },
+      "ctrl_oor_or_indirect_jmp": {
+        "ranges_blocked_solely_by_this": 31,
+        "ranges_pct": 0.0104,
+        "bytes_blocked_solely_by_this": 511,
+        "bytes_pct": 0.0006,
+        "instructions_blocked_solely_by_this": 150,
+        "instructions_pct": 0.0007
+      },
+      "other_isa_or_prefix_or_seg_or_sys": {
+        "ranges_blocked_solely_by_this": 18,
+        "ranges_pct": 0.006,
+        "bytes_blocked_solely_by_this": 6066,
+        "bytes_pct": 0.0066,
+        "instructions_blocked_solely_by_this": 167,
+        "instructions_pct": 0.0007
+      }
+    },
+    "top_exact_combos_by_ranges": [
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other",
+        "bit_count": 3,
+        "ranges": 20358,
+        "ranges_pct": 6.8028,
+        "bytes": 1980697,
+        "bytes_pct": 2.1447,
+        "instructions": 456684,
+        "instructions_pct": 2.0357
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + non_stack_ptr_memory",
+        "bit_count": 3,
+        "ranges": 14354,
+        "ranges_pct": 4.7965,
+        "bytes": 2514973,
+        "bytes_pct": 2.7232,
+        "instructions": 745270,
+        "instructions_pct": 3.322
+      },
+      {
+        "combo": "direct_call_internal_start + non_stack_ptr_memory",
+        "bit_count": 2,
+        "ranges": 11751,
+        "ranges_pct": 3.9267,
+        "bytes": 1097247,
+        "bytes_pct": 1.1881,
+        "instructions": 336542,
+        "instructions_pct": 1.5001
+      },
+      {
+        "combo": "direct_call_unresolved + non_stack_ptr_memory",
+        "bit_count": 2,
+        "ranges": 10049,
+        "ranges_pct": 3.358,
+        "bytes": 1035639,
+        "bytes_pct": 1.1214,
+        "instructions": 308562,
+        "instructions_pct": 1.3754
+      },
+      {
+        "combo": "direct_call_unresolved + rip_rel_rdata + non_stack_ptr_memory",
+        "bit_count": 3,
+        "ranges": 10001,
+        "ranges_pct": 3.3419,
+        "bytes": 654498,
+        "bytes_pct": 0.7087,
+        "instructions": 174495,
+        "instructions_pct": 0.7778
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory",
+        "bit_count": 4,
+        "ranges": 8578,
+        "ranges_pct": 2.8664,
+        "bytes": 2250840,
+        "bytes_pct": 2.4372,
+        "instructions": 584136,
+        "instructions_pct": 2.6038
+      },
+      {
+        "combo": "direct_call_unresolved",
+        "bit_count": 1,
+        "ranges": 7503,
+        "ranges_pct": 2.5072,
+        "bytes": 297206,
+        "bytes_pct": 0.3218,
+        "instructions": 97958,
+        "instructions_pct": 0.4366
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved",
+        "bit_count": 2,
+        "ranges": 7040,
+        "ranges_pct": 2.3525,
+        "bytes": 336391,
+        "bytes_pct": 0.3642,
+        "instructions": 112939,
+        "instructions_pct": 0.5034
+      },
+      {
+        "combo": "direct_call_internal_start + non_stack_ptr_memory + ctrl_oor_or_indirect_jmp",
+        "bit_count": 3,
+        "ranges": 5378,
+        "ranges_pct": 1.7971,
+        "bytes": 464788,
+        "bytes_pct": 0.5033,
+        "instructions": 143250,
+        "instructions_pct": 0.6385
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + non_stack_ptr_memory + ctrl_oor_or_indirect_jmp",
+        "bit_count": 4,
+        "ranges": 5338,
+        "ranges_pct": 1.7838,
+        "bytes": 840136,
+        "bytes_pct": 0.9097,
+        "instructions": 252023,
+        "instructions_pct": 1.1234
+      },
+      {
+        "combo": "direct_call_unresolved + non_stack_ptr_memory + ctrl_oor_or_indirect_jmp",
+        "bit_count": 3,
+        "ranges": 5250,
+        "ranges_pct": 1.7543,
+        "bytes": 436490,
+        "bytes_pct": 0.4726,
+        "instructions": 135280,
+        "instructions_pct": 0.603
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 5,
+        "ranges": 5226,
+        "ranges_pct": 1.7463,
+        "bytes": 2230704,
+        "bytes_pct": 2.4154,
+        "instructions": 572014,
+        "instructions_pct": 2.5498
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rw_other + non_stack_ptr_memory",
+        "bit_count": 3,
+        "ranges": 4980,
+        "ranges_pct": 1.6641,
+        "bytes": 661295,
+        "bytes_pct": 0.716,
+        "instructions": 179215,
+        "instructions_pct": 0.7989
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rw_other + non_stack_ptr_memory + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 4,
+        "ranges": 4755,
+        "ranges_pct": 1.5889,
+        "bytes": 1521537,
+        "bytes_pct": 1.6475,
+        "instructions": 416144,
+        "instructions_pct": 1.855
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rw_other + non_stack_ptr_memory + ctrl_oor_or_indirect_jmp",
+        "bit_count": 4,
+        "ranges": 4478,
+        "ranges_pct": 1.4964,
+        "bytes": 452617,
+        "bytes_pct": 0.4901,
+        "instructions": 125924,
+        "instructions_pct": 0.5613
+      },
+      {
+        "combo": "direct_call_internal_start",
+        "bit_count": 1,
+        "ranges": 4074,
+        "ranges_pct": 1.3614,
+        "bytes": 141682,
+        "bytes_pct": 0.1534,
+        "instructions": 45979,
+        "instructions_pct": 0.205
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rdata + non_stack_ptr_memory",
+        "bit_count": 3,
+        "ranges": 3991,
+        "ranges_pct": 1.3336,
+        "bytes": 294409,
+        "bytes_pct": 0.3188,
+        "instructions": 80062,
+        "instructions_pct": 0.3569
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + non_stack_ptr_memory",
+        "bit_count": 4,
+        "ranges": 3798,
+        "ranges_pct": 1.2691,
+        "bytes": 661211,
+        "bytes_pct": 0.716,
+        "instructions": 180580,
+        "instructions_pct": 0.8049
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + non_stack_ptr_memory + simd_vec_128",
+        "bit_count": 4,
+        "ranges": 3080,
+        "ranges_pct": 1.0292,
+        "bytes": 852921,
+        "bytes_pct": 0.9235,
+        "instructions": 231143,
+        "instructions_pct": 1.0303
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory + ctrl_oor_or_indirect_jmp",
+        "bit_count": 5,
+        "ranges": 3047,
+        "ranges_pct": 1.0182,
+        "bytes": 549375,
+        "bytes_pct": 0.5949,
+        "instructions": 151859,
+        "instructions_pct": 0.6769
+      },
+      {
+        "combo": "direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory",
+        "bit_count": 3,
+        "ranges": 2728,
+        "ranges_pct": 0.9116,
+        "bytes": 412685,
+        "bytes_pct": 0.4469,
+        "instructions": 108912,
+        "instructions_pct": 0.4855
+      },
+      {
+        "combo": "direct_call_internal_start + ctrl_oor_or_indirect_jmp",
+        "bit_count": 2,
+        "ranges": 2692,
+        "ranges_pct": 0.8996,
+        "bytes": 132796,
+        "bytes_pct": 0.1438,
+        "instructions": 41068,
+        "instructions_pct": 0.1831
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 7,
+        "ranges": 2548,
+        "ranges_pct": 0.8514,
+        "bytes": 2496403,
+        "bytes_pct": 2.7031,
+        "instructions": 506758,
+        "instructions_pct": 2.2589
+      },
+      {
+        "combo": "direct_call_internal_start + non_stack_ptr_memory + simd_vec_128",
+        "bit_count": 3,
+        "ranges": 2515,
+        "ranges_pct": 0.8404,
+        "bytes": 274499,
+        "bytes_pct": 0.2972,
+        "instructions": 76314,
+        "instructions_pct": 0.3402
+      },
+      {
+        "combo": "non_stack_ptr_memory + indirect_call",
+        "bit_count": 2,
+        "ranges": 2367,
+        "ranges_pct": 0.791,
+        "bytes": 226355,
+        "bytes_pct": 0.2451,
+        "instructions": 75689,
+        "instructions_pct": 0.3374
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128",
+        "bit_count": 6,
+        "ranges": 2315,
+        "ranges_pct": 0.7736,
+        "bytes": 844382,
+        "bytes_pct": 0.9143,
+        "instructions": 205013,
+        "instructions_pct": 0.9138
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512 + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 9,
+        "ranges": 2308,
+        "ranges_pct": 0.7712,
+        "bytes": 4189100,
+        "bytes_pct": 4.536,
+        "instructions": 870105,
+        "instructions_pct": 3.8785
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 8,
+        "ranges": 2247,
+        "ranges_pct": 0.7509,
+        "bytes": 2400074,
+        "bytes_pct": 2.5988,
+        "instructions": 494728,
+        "instructions_pct": 2.2053
+      },
+      {
+        "combo": "direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory + ctrl_oor_or_indirect_jmp",
+        "bit_count": 4,
+        "ranges": 2188,
+        "ranges_pct": 0.7311,
+        "bytes": 257939,
+        "bytes_pct": 0.2793,
+        "instructions": 76993,
+        "instructions_pct": 0.3432
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rw_other + non_stack_ptr_memory + simd_vec_128 + ctrl_oor_or_indirect_jmp",
+        "bit_count": 5,
+        "ranges": 2093,
+        "ranges_pct": 0.6994,
+        "bytes": 219382,
+        "bytes_pct": 0.2375,
+        "instructions": 60534,
+        "instructions_pct": 0.2698
+      }
+    ],
+    "top_exact_combos_by_bytes": [
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + indirect_call + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512 + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 10,
+        "ranges": 1764,
+        "ranges_pct": 0.5895,
+        "bytes": 4864638,
+        "bytes_pct": 5.2674,
+        "instructions": 1016441,
+        "instructions_pct": 4.5308
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512 + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 9,
+        "ranges": 2308,
+        "ranges_pct": 0.7712,
+        "bytes": 4189100,
+        "bytes_pct": 4.536,
+        "instructions": 870105,
+        "instructions_pct": 3.8785
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + non_stack_ptr_memory",
+        "bit_count": 3,
+        "ranges": 14354,
+        "ranges_pct": 4.7965,
+        "bytes": 2514973,
+        "bytes_pct": 2.7232,
+        "instructions": 745270,
+        "instructions_pct": 3.322
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 7,
+        "ranges": 2548,
+        "ranges_pct": 0.8514,
+        "bytes": 2496403,
+        "bytes_pct": 2.7031,
+        "instructions": 506758,
+        "instructions_pct": 2.2589
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 8,
+        "ranges": 2247,
+        "ranges_pct": 0.7509,
+        "bytes": 2400074,
+        "bytes_pct": 2.5988,
+        "instructions": 494728,
+        "instructions_pct": 2.2053
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory",
+        "bit_count": 4,
+        "ranges": 8578,
+        "ranges_pct": 2.8664,
+        "bytes": 2250840,
+        "bytes_pct": 2.4372,
+        "instructions": 584136,
+        "instructions_pct": 2.6038
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 5,
+        "ranges": 5226,
+        "ranges_pct": 1.7463,
+        "bytes": 2230704,
+        "bytes_pct": 2.4154,
+        "instructions": 572014,
+        "instructions_pct": 2.5498
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + indirect_call + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 9,
+        "ranges": 1417,
+        "ranges_pct": 0.4735,
+        "bytes": 2229173,
+        "bytes_pct": 2.4137,
+        "instructions": 454464,
+        "instructions_pct": 2.0258
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other",
+        "bit_count": 3,
+        "ranges": 20358,
+        "ranges_pct": 6.8028,
+        "bytes": 1980697,
+        "bytes_pct": 2.1447,
+        "instructions": 456684,
+        "instructions_pct": 2.0357
+      },
+      {
+        "combo": "direct_call_internal_start + rip_rel_rw_other + non_stack_ptr_memory + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 4,
+        "ranges": 4755,
+        "ranges_pct": 1.5889,
+        "bytes": 1521537,
+        "bytes_pct": 1.6475,
+        "instructions": 416144,
+        "instructions_pct": 1.855
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + rip_rel_rw_other + non_stack_ptr_memory + simd_scalar_fp + simd_vec_128 + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 8,
+        "ranges": 1542,
+        "ranges_pct": 0.5153,
+        "bytes": 1438647,
+        "bytes_pct": 1.5578,
+        "instructions": 330558,
+        "instructions_pct": 1.4735
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory + simd_vec_128 + other_isa_or_prefix_or_seg_or_sys",
+        "bit_count": 6,
+        "ranges": 1808,
+        "ranges_pct": 0.6042,
+        "bytes": 1166517,
+        "bytes_pct": 1.2631,
+        "instructions": 291348,
+        "instructions_pct": 1.2987
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rw_other + non_stack_ptr_memory + indirect_call",
+        "bit_count": 5,
+        "ranges": 1689,
+        "ranges_pct": 0.5644,
+        "bytes": 1151606,
+        "bytes_pct": 1.247,
+        "instructions": 282877,
+        "instructions_pct": 1.2609
+      },
+      {
+        "combo": "direct_call_internal_start + direct_call_unresolved + rip_rel_rdata + non_stack_ptr_memory + indirect_call + simd_scalar_fp + simd_vec_128 + simd_vec_256_fma_512",
+        "bit_count": 8,
+        "ranges": 864,
+        "ranges_pct": 0.2887,
+        "bytes": 1104971,
+        "bytes_pct": 1.1965,
+        "instructions": 227710,
+        "instructions_pct": 1.015
+      },
+      {
+        "combo": "direct_call_internal_start + non_stack_ptr_memory",
+        "bit_count": 2,
+        "ranges": 11751,
+        "ranges_pct": 3.9267,
+        "bytes": 1097247,
+        "bytes_pct": 1.1881,
+        "instructions": 336542,
+        "instructions_pct": 1.5001
+      }
+    ],
+    "top_pairwise_overlaps": [
+      {
+        "a": "direct_call_internal_start",
+        "b": "non_stack_ptr_memory",
+        "ranges": 179437,
+        "ranges_pct": 59.9608,
+        "bytes": 75622753,
+        "instructions": 18189462,
+        "overlap_coeff_pct": 81.9
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "non_stack_ptr_memory",
+        "ranges": 164685,
+        "ranges_pct": 55.0313,
+        "bytes": 71565354,
+        "instructions": 17110877,
+        "overlap_coeff_pct": 79.77
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "direct_call_unresolved",
+        "ranges": 140477,
+        "ranges_pct": 46.9419,
+        "bytes": 65554646,
+        "instructions": 15481486,
+        "overlap_coeff_pct": 68.04
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "rip_rel_rw_other",
+        "ranges": 109447,
+        "ranges_pct": 36.5729,
+        "bytes": 52781482,
+        "instructions": 12280863,
+        "overlap_coeff_pct": 83.97
+      },
+      {
+        "a": "rip_rel_rw_other",
+        "b": "non_stack_ptr_memory",
+        "ranges": 103282,
+        "ranges_pct": 34.5128,
+        "bytes": 54353203,
+        "instructions": 12779513,
+        "overlap_coeff_pct": 79.24
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "rip_rel_rw_other",
+        "ranges": 95023,
+        "ranges_pct": 31.753,
+        "bytes": 49661871,
+        "instructions": 11449385,
+        "overlap_coeff_pct": 72.91
+      },
+      {
+        "a": "non_stack_ptr_memory",
+        "b": "simd_vec_128",
+        "ranges": 90381,
+        "ranges_pct": 30.2018,
+        "bytes": 58154585,
+        "instructions": 13174763,
+        "overlap_coeff_pct": 98.1
+      },
+      {
+        "a": "rip_rel_rdata",
+        "b": "non_stack_ptr_memory",
+        "ranges": 81083,
+        "ranges_pct": 27.0948,
+        "bytes": 48408013,
+        "instructions": 10739096,
+        "overlap_coeff_pct": 97.28
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "simd_vec_128",
+        "ranges": 72951,
+        "ranges_pct": 24.3774,
+        "bytes": 52018768,
+        "instructions": 11709662,
+        "overlap_coeff_pct": 79.18
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "simd_vec_128",
+        "ranges": 65201,
+        "ranges_pct": 21.7876,
+        "bytes": 50104650,
+        "instructions": 11251520,
+        "overlap_coeff_pct": 70.77
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "rip_rel_rdata",
+        "ranges": 63777,
+        "ranges_pct": 21.3118,
+        "bytes": 42837513,
+        "instructions": 9469476,
+        "overlap_coeff_pct": 76.51
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "rip_rel_rdata",
+        "ranges": 57908,
+        "ranges_pct": 19.3506,
+        "bytes": 42889108,
+        "instructions": 9441988,
+        "overlap_coeff_pct": 69.47
+      },
+      {
+        "a": "non_stack_ptr_memory",
+        "b": "ctrl_oor_or_indirect_jmp",
+        "ranges": 57770,
+        "ranges_pct": 19.3045,
+        "bytes": 17120922,
+        "instructions": 4351327,
+        "overlap_coeff_pct": 87.65
+      },
+      {
+        "a": "non_stack_ptr_memory",
+        "b": "other_isa_or_prefix_or_seg_or_sys",
+        "ranges": 56686,
+        "ranges_pct": 18.9422,
+        "bytes": 39528249,
+        "instructions": 9320070,
+        "overlap_coeff_pct": 99.16
+      },
+      {
+        "a": "non_stack_ptr_memory",
+        "b": "simd_scalar_fp",
+        "ranges": 51289,
+        "ranges_pct": 17.1388,
+        "bytes": 38895028,
+        "instructions": 8556819,
+        "overlap_coeff_pct": 97.34
+      },
+      {
+        "a": "rip_rel_rdata",
+        "b": "simd_vec_128",
+        "ranges": 50994,
+        "ranges_pct": 17.0402,
+        "bytes": 43456027,
+        "instructions": 9411385,
+        "overlap_coeff_pct": 61.18
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "ctrl_oor_or_indirect_jmp",
+        "ranges": 48474,
+        "ranges_pct": 16.1981,
+        "bytes": 15522565,
+        "instructions": 3870404,
+        "overlap_coeff_pct": 73.54
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "other_isa_or_prefix_or_seg_or_sys",
+        "ranges": 46224,
+        "ranges_pct": 15.4463,
+        "bytes": 36025547,
+        "instructions": 8437680,
+        "overlap_coeff_pct": 80.86
+      },
+      {
+        "a": "simd_scalar_fp",
+        "b": "simd_vec_128",
+        "ranges": 44572,
+        "ranges_pct": 14.8942,
+        "bytes": 37289192,
+        "instructions": 8118154,
+        "overlap_coeff_pct": 84.59
+      },
+      {
+        "a": "non_stack_ptr_memory",
+        "b": "indirect_call",
+        "ranges": 44318,
+        "ranges_pct": 14.8093,
+        "bytes": 27433196,
+        "instructions": 6471655,
+        "overlap_coeff_pct": 99.5
+      },
+      {
+        "a": "rip_rel_rw_other",
+        "b": "simd_vec_128",
+        "ranges": 44137,
+        "ranges_pct": 14.7489,
+        "bytes": 38292009,
+        "instructions": 8517736,
+        "overlap_coeff_pct": 47.9
+      },
+      {
+        "a": "rip_rel_rw_other",
+        "b": "other_isa_or_prefix_or_seg_or_sys",
+        "ranges": 43278,
+        "ranges_pct": 14.4618,
+        "bytes": 32822994,
+        "instructions": 7621523,
+        "overlap_coeff_pct": 75.71
+      },
+      {
+        "a": "direct_call_internal_start",
+        "b": "simd_scalar_fp",
+        "ranges": 43100,
+        "ranges_pct": 14.4023,
+        "bytes": 35607912,
+        "instructions": 7822242,
+        "overlap_coeff_pct": 81.8
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "other_isa_or_prefix_or_seg_or_sys",
+        "ranges": 40854,
+        "ranges_pct": 13.6518,
+        "bytes": 34018069,
+        "instructions": 7873931,
+        "overlap_coeff_pct": 71.47
+      },
+      {
+        "a": "direct_call_unresolved",
+        "b": "ctrl_oor_or_indirect_jmp",
+        "ranges": 39890,
+        "ranges_pct": 13.3297,
+        "bytes": 14302910,
+        "instructions": 3556832,
+        "overlap_coeff_pct": 60.52
+      }
+    ]
+  },
+  "pilot_unlock_ladder_opportunity_bounds": [
+    {
+      "stage": "0_pilot_baseline_exact",
+      "newly_assumed_features": [],
+      "cumulative_ranges": 927,
+      "cumulative_ranges_pct": 0.3098,
+      "delta_ranges": 927,
+      "cumulative_bytes": 173446,
+      "cumulative_bytes_pct": 0.1878,
+      "delta_bytes": 173446,
+      "cumulative_instructions": 53235,
+      "cumulative_instructions_pct": 0.2373,
+      "delta_instructions": 53235
+    },
+    {
+      "stage": "1_plus_direct_call_internal_pdata_start",
+      "newly_assumed_features": [
+        "direct_call_internal_start"
+      ],
+      "cumulative_ranges": 16752,
+      "cumulative_ranges_pct": 5.5979,
+      "delta_ranges": 15825,
+      "cumulative_bytes": 1412375,
+      "cumulative_bytes_pct": 1.5293,
+      "delta_bytes": 1238929,
+      "cumulative_instructions": 435756,
+      "cumulative_instructions_pct": 1.9424,
+      "delta_instructions": 382521
+    },
+    {
+      "stage": "2_plus_rip_rel_rdata",
+      "newly_assumed_features": [
+        "rip_rel_rdata"
+      ],
+      "cumulative_ranges": 20809,
+      "cumulative_ranges_pct": 6.9536,
+      "delta_ranges": 4057,
+      "cumulative_bytes": 1711669,
+      "cumulative_bytes_pct": 1.8534,
+      "delta_bytes": 299294,
+      "cumulative_instructions": 517210,
+      "cumulative_instructions_pct": 2.3055,
+      "delta_instructions": 81454
+    },
+    {
+      "stage": "3_plus_rip_rel_other_data_bss_etc",
+      "newly_assumed_features": [
+        "rip_rel_other"
+      ],
+      "cumulative_ranges": 28092,
+      "cumulative_ranges_pct": 9.3872,
+      "delta_ranges": 7283,
+      "cumulative_bytes": 2724676,
+      "cumulative_bytes_pct": 2.9503,
+      "delta_bytes": 1013007,
+      "cumulative_instructions": 782366,
+      "cumulative_instructions_pct": 3.4874,
+      "delta_instructions": 265156
+    },
+    {
+      "stage": "4_plus_direct_call_unresolved",
+      "newly_assumed_features": [
+        "direct_call_unresolved"
+      ],
+      "cumulative_ranges": 115493,
+      "cumulative_ranges_pct": 38.5932,
+      "delta_ranges": 87401,
+      "cumulative_bytes": 13337473,
+      "cumulative_bytes_pct": 14.4418,
+      "delta_bytes": 10612797,
+      "cumulative_instructions": 3663661,
+      "cumulative_instructions_pct": 16.3308,
+      "delta_instructions": 2881295
+    },
+    {
+      "stage": "5_plus_indirect_call",
+      "newly_assumed_features": [
+        "indirect_call"
+      ],
+      "cumulative_ranges": 129010,
+      "cumulative_ranges_pct": 43.1101,
+      "delta_ranges": 13517,
+      "cumulative_bytes": 16500119,
+      "cumulative_bytes_pct": 17.8663,
+      "delta_bytes": 3162646,
+      "cumulative_instructions": 4543444,
+      "cumulative_instructions_pct": 20.2524,
+      "delta_instructions": 879783
+    },
+    {
+      "stage": "6_plus_branch_oor_and_indirect_jmp",
+      "newly_assumed_features": [
+        "branch_out_of_range_or_mid_insn",
+        "indirect_jmp"
+      ],
+      "cumulative_ranges": 170550,
+      "cumulative_ranges_pct": 56.9911,
+      "delta_ranges": 41540,
+      "cumulative_bytes": 22185319,
+      "cumulative_bytes_pct": 24.0223,
+      "delta_bytes": 5685200,
+      "cumulative_instructions": 6159295,
+      "cumulative_instructions_pct": 27.4551,
+      "delta_instructions": 1615851
+    },
+    {
+      "stage": "7_plus_simd_scalar_fp",
+      "newly_assumed_features": [
+        "simd_scalar_fp"
+      ],
+      "cumulative_ranges": 177185,
+      "cumulative_ranges_pct": 59.2083,
+      "delta_ranges": 6635,
+      "cumulative_bytes": 23369017,
+      "cumulative_bytes_pct": 25.304,
+      "delta_bytes": 1183698,
+      "cumulative_instructions": 6478233,
+      "cumulative_instructions_pct": 28.8767,
+      "delta_instructions": 318938
+    },
+    {
+      "stage": "8_plus_simd_vec_128",
+      "newly_assumed_features": [
+        "simd_vec_128"
+      ],
+      "cumulative_ranges": 217160,
+      "cumulative_ranges_pct": 72.5664,
+      "delta_ranges": 39975,
+      "cumulative_bytes": 34215737,
+      "cumulative_bytes_pct": 37.0488,
+      "delta_bytes": 10846720,
+      "cumulative_instructions": 9199656,
+      "cumulative_instructions_pct": 41.0075,
+      "delta_instructions": 2721423
+    },
+    {
+      "stage": "9_plus_simd_vec_256_fma_512",
+      "newly_assumed_features": [
+        "simd_vec_256_fma_512"
+      ],
+      "cumulative_ranges": 242092,
+      "cumulative_ranges_pct": 80.8977,
+      "delta_ranges": 24932,
+      "cumulative_bytes": 52753336,
+      "cumulative_bytes_pct": 57.1213,
+      "delta_bytes": 18537599,
+      "cumulative_instructions": 13097566,
+      "cumulative_instructions_pct": 58.3824,
+      "delta_instructions": 3897910
+    },
+    {
+      "stage": "10_plus_unsupported_gpr_misc",
+      "newly_assumed_features": [
+        "unsupported_gpr_or_misc"
+      ],
+      "cumulative_ranges": 269680,
+      "cumulative_ranges_pct": 90.1165,
+      "delta_ranges": 27588,
+      "cumulative_bytes": 71008669,
+      "cumulative_bytes_pct": 76.8882,
+      "delta_bytes": 18255333,
+      "cumulative_instructions": 17524386,
+      "cumulative_instructions_pct": 78.115,
+      "delta_instructions": 4426820
+    },
+    {
+      "stage": "11_plus_lock_rep_and_segment_override",
+      "newly_assumed_features": [
+        "lock_or_rep_prefix",
+        "segment_override"
+      ],
+      "cumulative_ranges": 290420,
+      "cumulative_ranges_pct": 97.047,
+      "delta_ranges": 20740,
+      "cumulative_bytes": 85363925,
+      "cumulative_bytes_pct": 92.432,
+      "delta_bytes": 14355256,
+      "cumulative_instructions": 20733993,
+      "cumulative_instructions_pct": 92.4218,
+      "delta_instructions": 3209607
+    },
+    {
+      "stage": "12_plus_system_fence_trap_and_decode_gap",
+      "newly_assumed_features": [
+        "system_or_fence_or_trap",
+        "decode_invalid_or_gap"
+      ],
+      "cumulative_ranges": 299257,
+      "cumulative_ranges_pct": 100.0,
+      "delta_ranges": 8837,
+      "cumulative_bytes": 92353193,
+      "cumulative_bytes_pct": 100.0,
+      "delta_bytes": 6989268,
+      "cumulative_instructions": 22434097,
+      "cumulative_instructions_pct": 100.0,
+      "delta_instructions": 1700104
+    }
+  ],
+  "planner_unlock_ladder_opportunity_bounds": [
+    {
+      "stage": "0_stack_reg_imm_only_no_calls",
+      "newly_assumed_features": [],
+      "cumulative_ranges": 135,
+      "cumulative_ranges_pct": 0.0451,
+      "delta_ranges": 135,
+      "cumulative_bytes": 1449,
+      "cumulative_bytes_pct": 0.0016,
+      "delta_bytes": 1449,
+      "cumulative_instructions": 517,
+      "cumulative_instructions_pct": 0.0023,
+      "delta_instructions": 517
+    },
+    {
+      "stage": "1_plus_non_stack_ptr_memory",
+      "newly_assumed_features": [
+        "non_stack_ptr_memory"
+      ],
+      "cumulative_ranges": 927,
+      "cumulative_ranges_pct": 0.3098,
+      "delta_ranges": 792,
+      "cumulative_bytes": 173446,
+      "cumulative_bytes_pct": 0.1878,
+      "delta_bytes": 171997,
+      "cumulative_instructions": 53235,
+      "cumulative_instructions_pct": 0.2373,
+      "delta_instructions": 52718
+    },
+    {
+      "stage": "2_plus_direct_call_internal_pdata_start",
+      "newly_assumed_features": [
+        "direct_call_internal_start"
+      ],
+      "cumulative_ranges": 16752,
+      "cumulative_ranges_pct": 5.5979,
+      "delta_ranges": 15825,
+      "cumulative_bytes": 1412375,
+      "cumulative_bytes_pct": 1.5293,
+      "delta_bytes": 1238929,
+      "cumulative_instructions": 435756,
+      "cumulative_instructions_pct": 1.9424,
+      "delta_instructions": 382521
+    },
+    {
+      "stage": "3_plus_rip_rel_rdata",
+      "newly_assumed_features": [
+        "rip_rel_rdata"
+      ],
+      "cumulative_ranges": 20809,
+      "cumulative_ranges_pct": 6.9536,
+      "delta_ranges": 4057,
+      "cumulative_bytes": 1711669,
+      "cumulative_bytes_pct": 1.8534,
+      "delta_bytes": 299294,
+      "cumulative_instructions": 517210,
+      "cumulative_instructions_pct": 2.3055,
+      "delta_instructions": 81454
+    },
+    {
+      "stage": "4_plus_rip_rel_rw_other",
+      "newly_assumed_features": [
+        "rip_rel_rw_other"
+      ],
+      "cumulative_ranges": 28092,
+      "cumulative_ranges_pct": 9.3872,
+      "delta_ranges": 7283,
+      "cumulative_bytes": 2724676,
+      "cumulative_bytes_pct": 2.9503,
+      "delta_bytes": 1013007,
+      "cumulative_instructions": 782366,
+      "cumulative_instructions_pct": 3.4874,
+      "delta_instructions": 265156
+    },
+    {
+      "stage": "5_plus_direct_call_unresolved",
+      "newly_assumed_features": [
+        "direct_call_unresolved"
+      ],
+      "cumulative_ranges": 115493,
+      "cumulative_ranges_pct": 38.5932,
+      "delta_ranges": 87401,
+      "cumulative_bytes": 13337473,
+      "cumulative_bytes_pct": 14.4418,
+      "delta_bytes": 10612797,
+      "cumulative_instructions": 3663661,
+      "cumulative_instructions_pct": 16.3308,
+      "delta_instructions": 2881295
+    },
+    {
+      "stage": "6_plus_indirect_call",
+      "newly_assumed_features": [
+        "indirect_call"
+      ],
+      "cumulative_ranges": 129010,
+      "cumulative_ranges_pct": 43.1101,
+      "delta_ranges": 13517,
+      "cumulative_bytes": 16500119,
+      "cumulative_bytes_pct": 17.8663,
+      "delta_bytes": 3162646,
+      "cumulative_instructions": 4543444,
+      "cumulative_instructions_pct": 20.2524,
+      "delta_instructions": 879783
+    },
+    {
+      "stage": "7_plus_simd_scalar_fp",
+      "newly_assumed_features": [
+        "simd_scalar_fp"
+      ],
+      "cumulative_ranges": 133725,
+      "cumulative_ranges_pct": 44.6857,
+      "delta_ranges": 4715,
+      "cumulative_bytes": 17360446,
+      "cumulative_bytes_pct": 18.7979,
+      "delta_bytes": 860327,
+      "cumulative_instructions": 4774207,
+      "cumulative_instructions_pct": 21.281,
+      "delta_instructions": 230763
+    },
+    {
+      "stage": "8_plus_simd_vec_128",
+      "newly_assumed_features": [
+        "simd_vec_128"
+      ],
+      "cumulative_ranges": 165265,
+      "cumulative_ranges_pct": 55.2251,
+      "delta_ranges": 31540,
+      "cumulative_bytes": 26167349,
+      "cumulative_bytes_pct": 28.334,
+      "delta_bytes": 8806903,
+      "cumulative_instructions": 6976980,
+      "cumulative_instructions_pct": 31.0999,
+      "delta_instructions": 2202773
+    },
+    {
+      "stage": "9_plus_simd_vec_256_fma_512",
+      "newly_assumed_features": [
+        "simd_vec_256_fma_512"
+      ],
+      "cumulative_ranges": 187733,
+      "cumulative_ranges_pct": 62.733,
+      "delta_ranges": 22468,
+      "cumulative_bytes": 42560914,
+      "cumulative_bytes_pct": 46.0849,
+      "delta_bytes": 16393565,
+      "cumulative_instructions": 10427834,
+      "cumulative_instructions_pct": 46.4821,
+      "delta_instructions": 3450854
+    },
+    {
+      "stage": "10_plus_ctrl_oor_or_indirect_jmp",
+      "newly_assumed_features": [
+        "ctrl_oor_or_indirect_jmp"
+      ],
+      "cumulative_ranges": 242092,
+      "cumulative_ranges_pct": 80.8977,
+      "delta_ranges": 54359,
+      "cumulative_bytes": 52753336,
+      "cumulative_bytes_pct": 57.1213,
+      "delta_bytes": 10192422,
+      "cumulative_instructions": 13097566,
+      "cumulative_instructions_pct": 58.3824,
+      "delta_instructions": 2669732
+    },
+    {
+      "stage": "11_plus_other_isa_prefix_seg_sys",
+      "newly_assumed_features": [
+        "other_isa_or_prefix_or_seg_or_sys"
+      ],
+      "cumulative_ranges": 299257,
+      "cumulative_ranges_pct": 100.0,
+      "delta_ranges": 57165,
+      "cumulative_bytes": 92353193,
+      "cumulative_bytes_pct": 100.0,
+      "delta_bytes": 39599857,
+      "cumulative_instructions": 22434097,
+      "cumulative_instructions_pct": 100.0,
+      "delta_instructions": 9336531
+    }
+  ],
+  "direct_calls_and_branches": {
+    "direct_call_sites": {
+      "pdata_start": 788229,
+      "pdata_interior": 0,
+      "exec_outside_pdata": 653654,
+      "nonexec_or_oob": 0
+    },
+    "direct_call_ranges_with": {
+      "pdata_start": 219083,
+      "pdata_interior": 0,
+      "exec_outside_pdata": 206449,
+      "nonexec_or_oob": 0
+    },
+    "direct_call_unique_targets": {
+      "pdata_start": 167227,
+      "pdata_interior": 0,
+      "exec_outside_pdata": 57384,
+      "nonexec_or_oob": 0,
+      "any_overflow": false
+    },
+    "direct_jmp_oor_sites": {
+      "pdata_start": 36747,
+      "pdata_interior": 35,
+      "exec_outside_pdata": 27395,
+      "nonexec_or_oob": 0,
+      "mid_insn_in_range": 0
+    },
+    "direct_jmp_oor_unique_targets": {
+      "pdata_start": 20943,
+      "other_in_image": 6662,
+      "any_overflow": false
+    },
+    "direct_jcc_oor_sites": {
+      "pdata_start": 279,
+      "pdata_interior": 46,
+      "exec_outside_pdata": 0,
+      "nonexec_or_oob": 0,
+      "mid_insn_in_range": 0
+    },
+    "intra_range_direct_branches": {
+      "jmp": 519964,
+      "jcc": 1974502
+    },
+    "indirect_call_sites": {
+      "rip_rel_iat": 3432,
+      "rip_rel_rdata_non_iat": 1230,
+      "rip_rel_data_or_other": 348,
+      "mem_non_rip_vtable_or_ptr": 87326,
+      "reg_indirect": 16795
+    },
+    "indirect_jmp_sites": {
+      "rip_rel_iat_thunk": 76,
+      "rip_rel_other": 9,
+      "indexed_mem_jumptable_like": 15,
+      "mem_non_rip_unindexed": 1105,
+      "reg_indirect": 7020
+    }
+  },
+  "rip_relative_data": {
+    "ranges_any": 181620,
+    "ranges_rdata_only": 51328,
+    "ranges_has_data_or_bss": 123093,
+    "ranges_has_bss": 100297,
+    "ranges_has_iat": 2456,
+    "ranges_has_tls_section": 0,
+    "ranges_has_text_exec": 33337,
+    "by_access_kind": {
+      "lea": 379563,
+      "load": 612906,
+      "store": 160264,
+      "rmw": 3311,
+      "indirect_call_or_jmp": 5095
+    },
+    "by_section_sites": {
+      "iat_slot": 4023,
+      "rdata": 350207,
+      "data_backed": 68147,
+      "data_bss_unbacked": 573246,
+      "text_exec": 165471,
+      "tls": 0,
+      "pdata": 0,
+      "other_section": 0,
+      "out_of_image": 45
+    },
+    "by_section_ranges": {
+      "iat_slot": 2456,
+      "rdata": 83359,
+      "data_backed": 26906,
+      "data_bss_unbacked": 100297,
+      "text_exec": 33337,
+      "tls": 0,
+      "pdata": 0,
+      "other_section": 0,
+      "out_of_image": 30
+    },
+    "unique_targets": {
+      "rdata": 45685,
+      "data_backed": 34220,
+      "data_bss_unbacked": 164087,
+      "iat_slot": 360,
+      "other_in_image": 89639,
+      "any_overflow": false
+    }
+  },
+  "memory_profile_non_rip": {
+    "insns_stack_deref": 1146581,
+    "insns_general_ptr_deref": 4172420,
+    "insns_indexed_deref": 583868,
+    "insns_lea_stack": 416544,
+    "insns_lea_non_stack": 402075,
+    "ranges_with_stack_deref": 94606,
+    "ranges_with_general_ptr_deref": 246768,
+    "ranges_with_indexed_deref": 95358,
+    "ranges_no_explicit_non_rip_deref": 49277
+  },
+  "simd_taxonomy": {
+    "scalar_fp_sse": {
+      "insns": 188,
+      "ranges": 43,
+      "bytes": 48312
+    },
+    "scalar_fp_avx": {
+      "insns": 543288,
+      "ranges": 52647,
+      "bytes": 39104302
+    },
+    "packed_fp_128_sse": {
+      "insns": 1631,
+      "ranges": 229,
+      "bytes": 144394
+    },
+    "packed_fp_128_avx": {
+      "insns": 1829514,
+      "ranges": 83354,
+      "bytes": 54570074
+    },
+    "packed_fp_256_avx": {
+      "insns": 170084,
+      "ranges": 18596,
+      "bytes": 19433221
+    },
+    "packed_int_128_sse": {
+      "insns": 232,
+      "ranges": 91,
+      "bytes": 82092
+    },
+    "packed_int_128_avx": {
+      "insns": 292142,
+      "ranges": 24562,
+      "bytes": 28784570
+    },
+    "packed_int_256_avx2": {
+      "insns": 71533,
+      "ranges": 3532,
+      "bytes": 6372059
+    },
+    "fma_128": {
+      "insns": 197428,
+      "ranges": 19092,
+      "bytes": 22693416
+    },
+    "fma_256": {
+      "insns": 3496,
+      "ranges": 200,
+      "bytes": 432750
+    },
+    "avx512_zmm_or_mask": {
+      "insns": 0,
+      "ranges": 0,
+      "bytes": 0
+    },
+    "crypto_crc_aes_sha_pclmul": {
+      "insns": 13,
+      "ranges": 1,
+      "bytes": 2799
+    },
+    "sse4a_zen2": {
+      "insns": 17,
+      "ranges": 11,
+      "bytes": 31633
+    },
+    "simd_state_misc": {
+      "insns": 49565,
+      "ranges": 20631,
+      "bytes": 22187841
+    },
+    "x87_mmx": {
+      "insns": 0,
+      "ranges": 0,
+      "bytes": 0
+    },
+    "simd_other": {
+      "insns": 0,
+      "ranges": 0,
+      "bytes": 0
+    }
+  },
+  "segments_and_prefixes": {
+    "seg_gs_0x58_tls_sites": 53051,
+    "seg_gs_0x58_tls_ranges": 12613,
+    "seg_gs_other_sites": 2,
+    "seg_gs_other_ranges": 2,
+    "seg_fs_sites": 0,
+    "seg_fs_ranges": 0,
+    "seg_other_sites": 0,
+    "lock_prefix_sites": 51237,
+    "lock_prefix_ranges": 16121,
+    "rep_prefix_sites": 6,
+    "repne_prefix_sites": 0,
+    "rep_or_repne_ranges": 5
+  },
+  "gpr_misc_subcategories": {
+    "ret_imm16": 0,
+    "bmi_and_bitmanip": 92035,
+    "x87_and_mmx": 0,
+    "atomic_rmw_no_lock": 4189,
+    "string_ops_no_rep": 0,
+    "other_gpr_mnemonics": 74,
+    "unsupported_operand_form_on_pilot_mnem": 0
+  },
+  "size_buckets": {
+    "all_ranges": {
+      "1-15": 187,
+      "16-31": 11289,
+      "32-63": 60605,
+      "64-127": 86277,
+      "128-255": 60220,
+      "256-511": 39106,
+      "512-1023": 24564,
+      "1024-4095": 15617,
+      "4096+": 1392
+    },
+    "pilot_accepted": {
+      "1-15": 93,
+      "16-31": 50,
+      "32-63": 39,
+      "64-127": 300,
+      "128-255": 274,
+      "256-511": 124,
+      "512-1023": 33,
+      "1024-4095": 13,
+      "4096+": 1
+    },
+    "pilot_accepted_stack_only": {
+      "1-15": 92,
+      "16-31": 43,
+      "32-63": 0,
+      "64-127": 0,
+      "128-255": 0,
+      "256-511": 0,
+      "512-1023": 0,
+      "1024-4095": 0,
+      "4096+": 0
+    }
+  },
+  "top_mnemonics": {
+    "accepted": {
+      "mov": 6159418,
+      "test": 1022323,
+      "je": 1001808,
+      "pop": 952347,
+      "cmp": 865931,
+      "push": 833163,
+      "lea": 818619,
+      "add": 673862,
+      "jne": 658765,
+      "jmp": 519964,
+      "xor": 469363,
+      "sub": 362796,
+      "and": 286063,
+      "ret": 271523,
+      "movzx": 221482,
+      "shl": 180613,
+      "or": 170469,
+      "shr": 140255,
+      "imul": 116135,
+      "inc": 102406,
+      "dec": 56935,
+      "movabs": 55611,
+      "sete": 55122,
+      "jb": 48510,
+      "jae": 44730,
+      "ja": 44080,
+      "nop": 43853,
+      "jbe": 40592,
+      "setne": 36793,
+      "movsxd": 31508,
+      "jo": 30130,
+      "jle": 21675,
+      "js": 18438,
+      "cmove": 17870,
+      "cmovne": 16998
+    },
+    "simd": {
+      "vmovaps": 688607,
+      "vmovss": 247457,
+      "vmovups": 221714,
+      "vbroadcastss": 177366,
+      "vmulps": 171095,
+      "vxorps": 139028,
+      "vshufps": 84920,
+      "vhaddps": 80626,
+      "vblendps": 75854,
+      "vucomiss": 75839,
+      "vmulss": 56810,
+      "vzeroupper": 49563,
+      "vfmadd213ps": 46553,
+      "vfmadd231ps": 45207,
+      "vblendvps": 42301,
+      "vmovdqa": 41314,
+      "vaddps": 37253,
+      "vandps": 36676,
+      "vsubps": 36284,
+      "vpxor": 30724,
+      "vmovsd": 27947,
+      "vaddss": 25926,
+      "vfmadd132ps": 24909,
+      "vpackssdw": 23357,
+      "vsubss": 23292,
+      "vmovdqu": 22209,
+      "vmovd": 21274,
+      "vfmsub213ps": 20339,
+      "vcmpltps": 19498,
+      "vmovq": 17927,
+      "vpmovmskb": 17440,
+      "vrsqrtps": 17035,
+      "vinsertps": 16476,
+      "vpcmpeqd": 15402,
+      "vfmadd213ss": 14641,
+      "vshufpd": 13699,
+      "vmaxss": 13673,
+      "vcvtsi2ss": 13123,
+      "vminss": 12496,
+      "vcmpless": 12074
+    },
+    "gpr_misc": {
+      "bextr": 21546,
+      "bt": 18639,
+      "andn": 17585,
+      "tzcnt": 11827,
+      "shlx": 7581,
+      "blsr": 7301,
+      "xchg": 4189,
+      "mulx": 1612,
+      "shrx": 1309,
+      "bts": 1123,
+      "rorx": 1064,
+      "bzhi": 808,
+      "btr": 484,
+      "popcnt": 442,
+      "lzcnt": 294,
+      "movbe": 195,
+      "blsi": 139,
+      "shld": 57,
+      "bswap": 42,
+      "sarx": 29,
+      "shrd": 17,
+      "btc": 12,
+      "bsr": 3
+    },
+    "system_fence_trap": {
+      "int3": 8514,
+      "pause": 2593,
+      "prefetcht1": 75,
+      "prefetchnta": 37,
+      "mfence": 29,
+      "sfence": 15,
+      "prefetcht0": 12,
+      "cpuid": 9,
+      "lfence": 8,
+      "clwb": 6,
+      "prefetchw": 5,
+      "int": 3,
+      "monitorx": 2,
+      "mwaitx": 2,
+      "xgetbv": 2
+    },
+    "lock_or_rep": {
+      "lock cmpxchg": 27930,
+      "lock dec": 10493,
+      "lock inc": 7427,
+      "lock or": 2220,
+      "lock xadd": 2129,
+      "lock and": 587,
+      "lock add": 203,
+      "lock btr": 158,
+      "lock cmpxchg16b": 56,
+      "lock bts": 26,
+      "lock sub": 6,
+      "rep stosw": 5,
+      "lock xor": 2,
+      "rep stosq": 1
+    },
+    "segment_override": {
+      "mov": 53053
+    },
+    "rip_relative": {
+      "mov": 405896,
+      "lea": 379563,
+      "cmp": 24763,
+      "movzx": 15232,
+      "sub": 3919,
+      "add": 2593,
+      "imul": 1921,
+      "test": 1827,
+      "or": 1216,
+      "movsxd": 1212,
+      "inc": 655,
+      "dec": 559,
+      "and": 310,
+      "div": 283,
+      "movsx": 212,
+      "setne": 43,
+      "xor": 43,
+      "seta": 35,
+      "sete": 21,
+      "setae": 9
+    }
+  },
+  "limitations": [
+    "Read-only census of PE32+ .pdata valid executable ranges (299,257 entries, 92.47% of .text virtual size). Leaves without unwind info, padding, embedded jump tables, and 7,521,981 B outside .pdata are not covered.",
+    "Direct call/branch classification uses exact .pdata begin_rva membership only; calls targeting executable bytes outside .pdata (leaf functions, thunks, cold chunks) are counted separately as exec_outside_pdata rather than proven external.",
+    "IAT slot classification checks RIP-relative target RVAs against PE IMAGE_DIRECTORY_ENTRY_IAT only; dynamic GetProcAddress/COM vtable calls appear as indirect register/memory calls.",
+    "Unlock ladders and combo counts are syntactic instruction-class opportunity bounds, NOT implemented translator support and NOT runtime semantic equivalence.",
+    "Non-stack pointer memory (non-rsp/rbp base or indexed dereference) is counted separately in planner_axis_combinations because pilot/lift_x86_64.py accepts those syntactically yet provides only a 64 KiB stack buffer.",
+    "Zero game bytes, addresses, RVAs, file offsets, operands, disassembly lines, or translated code were retained or executed."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}

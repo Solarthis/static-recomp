@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "report_kind": "mutable_view_sparse_v1_1_retest",
+  "mutable_api_version": "1.1",
+  "limits_unchanged": {
+    "max_mutable_page_budget_bytes": 16777216,
+    "max_mutable_virtual_bytes_cap": 536870912,
+    "sparse_page_size_bytes": 4096,
+    "overridden": false
+  },
+  "target_identity": {
+    "basename": "game_scarlett_master.exe",
+    "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+    "matches_coverage_report": true,
+    "matches_launcher_state_path": true
+  },
+  "execution_metadata": {
+    "pe_image_load_seconds": 0.327,
+    "metadata_cache_build_seconds": 0.208,
+    "total_elapsed_seconds": 124.416,
+    "max_rss_bytes": 825278464,
+    "max_rss_mib": 787.05,
+    "threads": 1,
+    "memoized_functions_analyzed": 55073
+  },
+  "sampling": {
+    "method": "deterministic_even_stride_over_sorted_pdata",
+    "matches_coverage_check_py": true,
+    "sampled_ranges": 5000,
+    "sampled_bytes": 1687835,
+    "sampled_instructions": 397906,
+    "mutable_self_compatible_ranges": 2079,
+    "mutable_self_compatible_bytes": 226981,
+    "mutable_full_closure_ranges": 275,
+    "mutable_full_closure_bytes": 20587
+  },
+  "budget_precheck_over_158_incremental": {
+    "exceeds_16mib_raw_data_page_budget": 0,
+    "exceeds_512mib_virtual_span_cap": 0
+  },
+  "carried_forward_baseline_NOT_recompiled_in_this_run": {
+    "source_report": "aggregate_report_region_view.json",
+    "description": "91 linked (8 MiB embedded cap) + 26 region-view fallback (0 embedded payload).",
+    "ranges": 117,
+    "bytes": 8649,
+    "instructions": 2682
+  },
+  "prior_v1_0_mutable_view_comparison": {
+    "source_report": "aggregate_report_mutable_view.json",
+    "combined_ranges": 153,
+    "combined_bytes": 9853,
+    "delta_ranges_v1_1_vs_v1_0": 122,
+    "delta_bytes_v1_1_vs_v1_0": 10734
+  },
+  "retested_158_incremental_all": {
+    "attempted_ranges": 158,
+    "attempted_bytes": 11938,
+    "attempted_instructions": 3619,
+    "lifted_ok_ranges": 158,
+    "lift_failed_ranges": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok_ranges": 158,
+    "compiled_arm64_obj_ok_bytes": 11938,
+    "compiled_arm64_obj_ok_instructions": 3619,
+    "arch_verified_arm64_mh_object": 158,
+    "arch_mismatch_ranges": 0,
+    "compile_failed_ranges": 0,
+    "compile_fail_reasons": {},
+    "manifest_checks": {
+      "zero_embedded_ok": 158,
+      "zero_embedded_fail": 0,
+      "pe_sha256_match_ok": 158,
+      "page_budget_16mib_ok": 158,
+      "virtual_cap_512mib_ok": 158,
+      "within_both_budgets_ok": 158
+    },
+    "mutable_raw_bytes_min_max": {
+      "min": 16,
+      "max": 536
+    },
+    "mutable_virtual_bytes_min_max": {
+      "min": 16,
+      "max": 64788400
+    },
+    "mutable_slice_count_min_max": {
+      "min": 1,
+      "max": 5
+    },
+    "generated_c_source_bytes_min_max": {
+      "min": 35180,
+      "max": 71172
+    }
+  },
+  "retested_122_former_mutable_limit_subset": {
+    "attempted_ranges": 122,
+    "attempted_bytes": 10734,
+    "attempted_instructions": 3171,
+    "lifted_ok_ranges": 122,
+    "lift_failed_ranges": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok_ranges": 122,
+    "compiled_arm64_obj_ok_bytes": 10734,
+    "compiled_arm64_obj_ok_instructions": 3171,
+    "arch_verified_arm64_mh_object": 122,
+    "arch_mismatch_ranges": 0,
+    "compile_failed_ranges": 0,
+    "compile_fail_reasons": {},
+    "manifest_checks": {
+      "zero_embedded_ok": 122,
+      "zero_embedded_fail": 0,
+      "pe_sha256_match_ok": 122,
+      "page_budget_16mib_ok": 122,
+      "virtual_cap_512mib_ok": 122,
+      "within_both_budgets_ok": 122
+    },
+    "mutable_raw_bytes_min_max": {
+      "min": 120,
+      "max": 536
+    },
+    "mutable_virtual_bytes_min_max": {
+      "min": 64787984,
+      "max": 64788400
+    },
+    "mutable_slice_count_min_max": {
+      "min": 1,
+      "max": 2
+    },
+    "generated_c_source_bytes_min_max": {
+      "min": 35180,
+      "max": 71172
+    }
+  },
+  "retested_36_prior_backed_ok_subset": {
+    "attempted_ranges": 36,
+    "attempted_bytes": 1204,
+    "attempted_instructions": 448,
+    "lifted_ok_ranges": 36,
+    "lift_failed_ranges": 0,
+    "lift_failed_bytes": 0,
+    "lift_fail_codes": {},
+    "compiled_arm64_obj_ok_ranges": 36,
+    "compiled_arm64_obj_ok_bytes": 1204,
+    "compiled_arm64_obj_ok_instructions": 448,
+    "arch_verified_arm64_mh_object": 36,
+    "arch_mismatch_ranges": 0,
+    "compile_failed_ranges": 0,
+    "compile_fail_reasons": {},
+    "manifest_checks": {
+      "zero_embedded_ok": 36,
+      "zero_embedded_fail": 0,
+      "pe_sha256_match_ok": 36,
+      "page_budget_16mib_ok": 36,
+      "virtual_cap_512mib_ok": 36,
+      "within_both_budgets_ok": 36
+    },
+    "mutable_raw_bytes_min_max": {
+      "min": 16,
+      "max": 242
+    },
+    "mutable_virtual_bytes_min_max": {
+      "min": 16,
+      "max": 242
+    },
+    "mutable_slice_count_min_max": {
+      "min": 1,
+      "max": 5
+    },
+    "generated_c_source_bytes_min_max": {
+      "min": 35261,
+      "max": 50574
+    }
+  },
+  "combined_with_carried_forward_baseline": {
+    "compiled_arm64_obj_ok_ranges": 275,
+    "compiled_arm64_obj_ok_pct_of_sampled_ranges": 5.5,
+    "compiled_arm64_obj_ok_bytes": 20587,
+    "compiled_arm64_obj_ok_pct_of_sampled_bytes": 1.2197,
+    "compiled_arm64_obj_ok_instructions": 6301,
+    "compiled_arm64_obj_ok_pct_of_sampled_instructions": 1.5835,
+    "includes_carried_forward_baseline_ranges": 117,
+    "includes_carried_forward_baseline_bytes": 8649
+  },
+  "artifacts_policy": {
+    "linked_or_executed": false,
+    "retained_translated_code_or_data": false,
+    "retained_addresses_or_diagnostics": false
+  },
+  "limitations": [
+    "The 117 baseline ranges (91 linked + 26 region-view, 8,649 B) are carried forward from aggregate_report_region_view.json and were not recompiled in this run.",
+    "Existing sparse mutable-view limits (16 MiB allocated data-page budget, 512 MiB virtual span cap, 4 KiB lazy pages) were enforced untouched.",
+    "Compile-only arm64 -c success with verified Mach-O MH_OBJECT header and zero embedded payload does NOT imply runtime execution, linking, or full-title semantics.",
+    "Zero game bytes, addresses, RVAs, slice offsets, Issue.detail strings, disassembly, or translated code were retained."
+  ],
+  "hygiene_check": {
+    "hex_tokens_found": 0,
+    "image_base_present": false,
+    "local_path_present": false,
+    "passed": true
+  }
+}
